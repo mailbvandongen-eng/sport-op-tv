@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "fetchedAt": "2026-11-28T19:37:01.304Z",
+  "fetchedAt": "2026-11-28T20:18:56.549Z",
   "days": {
     "2026-11-27": {
       "source": "https://www.pdc.tv/news/2026/november/27/Coates-stuns-top-seed-Nijman-on-day-shocks-Minehead/",
@@ -299,8 +299,8 @@
           "session": "afternoon"
         },
         {
-          "home": "Beau Greaves",
-          "away": "Niels Zonneveld",
+          "home": "Niels Zonneveld",
+          "away": "Beau Greaves",
           "stage": "Main Stage",
           "session": "evening"
         },
@@ -323,8 +323,8 @@
           "session": "evening"
         },
         {
-          "home": "Kim Huybrechts",
-          "away": "Mickey Mansell",
+          "home": "Mickey Mansell",
+          "away": "Kim Huybrechts",
           "stage": "Stage Two",
           "session": "evening"
         },
