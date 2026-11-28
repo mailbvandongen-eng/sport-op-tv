@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "fetchedAt": "2026-11-28T03:21:57.236Z",
+  "fetchedAt": "2026-11-28T19:37:01.304Z",
   "days": {
     "2026-11-27": {
       "source": "https://www.pdc.tv/news/2026/november/27/Coates-stuns-top-seed-Nijman-on-day-shocks-Minehead/",
@@ -200,17 +200,17 @@
       ]
     },
     "2026-11-28": {
-      "source": "https://www.pdc.tv/news/2026/november/27/Coates-stuns-top-seed-Nijman-on-day-shocks-Minehead/",
+      "source": "https://www.pdc.tv/news/2026/november/28/2026-ladbrokes-players-championship-finals---day-two-latest/",
       "matches": [
         {
-          "home": "Michael Smith",
-          "away": "Niels Zonneveld",
+          "home": "Niels Zonneveld",
+          "away": "Michael Smith",
           "stage": "Main Stage",
           "session": "afternoon"
         },
         {
-          "home": "Henry Coates",
-          "away": "Gabriel Clemens",
+          "home": "Gabriel Clemens",
+          "away": "Henry Coates",
           "stage": "Main Stage",
           "session": "afternoon"
         },
@@ -227,8 +227,8 @@
           "session": "afternoon"
         },
         {
-          "home": "Darius Labanauskas",
-          "away": "Michael van Gerwen",
+          "home": "Michael van Gerwen",
+          "away": "Darius Labanauskas",
           "stage": "Main Stage",
           "session": "afternoon"
         },
@@ -239,26 +239,26 @@
           "session": "afternoon"
         },
         {
-          "home": "Luke Woodhouse",
-          "away": "Stephen Bunting",
+          "home": "Stephen Bunting",
+          "away": "Luke Woodhouse",
           "stage": "Main Stage",
           "session": "afternoon"
         },
         {
-          "home": "Danny Noppert",
-          "away": "Jonny Clayton",
+          "home": "Jonny Clayton",
+          "away": "Danny Noppert",
           "stage": "Main Stage",
           "session": "afternoon"
         },
         {
-          "home": "Bradley Brooks",
-          "away": "Kim Huybrechts",
+          "home": "Kim Huybrechts",
+          "away": "Bradley Brooks",
           "stage": "Stage Two",
           "session": "afternoon"
         },
         {
-          "home": "Karel Sedlacek",
-          "away": "Mickey Mansell",
+          "home": "Mickey Mansell",
+          "away": "Karel Sedlacek",
           "stage": "Stage Two",
           "session": "afternoon"
         },
@@ -275,8 +275,8 @@
           "session": "afternoon"
         },
         {
-          "home": "James Hurrell",
-          "away": "Tommy Morris",
+          "home": "Tommy Morris",
+          "away": "James Hurrell",
           "stage": "Stage Two",
           "session": "afternoon"
         },
@@ -287,16 +287,64 @@
           "session": "afternoon"
         },
         {
-          "home": "Dirk van Duijvenbode",
-          "away": "Maik Kuivenhoven",
+          "home": "Maik Kuivenhoven",
+          "away": "Dirk van Duijvenbode",
           "stage": "Stage Two",
           "session": "afternoon"
         },
         {
-          "home": "Jermaine Wattimena",
-          "away": "Ryan Searle",
+          "home": "Ryan Searle",
+          "away": "Jermaine Wattimena",
           "stage": "Stage Two",
           "session": "afternoon"
+        },
+        {
+          "home": "Beau Greaves",
+          "away": "Niels Zonneveld",
+          "stage": "Main Stage",
+          "session": "evening"
+        },
+        {
+          "home": "Chris Dobey",
+          "away": "Michael van Gerwen",
+          "stage": "Main Stage",
+          "session": "evening"
+        },
+        {
+          "home": "Luke Humphries",
+          "away": "Jonny Clayton",
+          "stage": "Main Stage",
+          "session": "evening"
+        },
+        {
+          "home": "Ryan Searle",
+          "away": "Tommy Morris",
+          "stage": "Main Stage",
+          "session": "evening"
+        },
+        {
+          "home": "Kim Huybrechts",
+          "away": "Mickey Mansell",
+          "stage": "Stage Two",
+          "session": "evening"
+        },
+        {
+          "home": "Gabriel Clemens",
+          "away": "Martin Schindler",
+          "stage": "Stage Two",
+          "session": "evening"
+        },
+        {
+          "home": "Stephen Bunting",
+          "away": "Sebastian Bialecki",
+          "stage": "Stage Two",
+          "session": "evening"
+        },
+        {
+          "home": "Kevin Doets",
+          "away": "Maik Kuivenhoven",
+          "stage": "Stage Two",
+          "session": "evening"
         }
       ]
     }
