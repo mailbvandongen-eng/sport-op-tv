@@ -50,6 +50,26 @@
             },
             {
               "rank": 5,
+              "name": "Brentford",
+              "played": 12,
+              "wins": 5,
+              "draws": 5,
+              "losses": 2,
+              "diff": 13,
+              "points": 20
+            },
+            {
+              "rank": 6,
+              "name": "Leeds United",
+              "played": 12,
+              "wins": 5,
+              "draws": 5,
+              "losses": 2,
+              "diff": 8,
+              "points": 20
+            },
+            {
+              "rank": 7,
               "name": "AFC Bournemouth",
               "played": 11,
               "wins": 5,
@@ -57,26 +77,6 @@
               "losses": 3,
               "diff": 4,
               "points": 18
-            },
-            {
-              "rank": 6,
-              "name": "Brentford",
-              "played": 11,
-              "wins": 4,
-              "draws": 5,
-              "losses": 2,
-              "diff": 9,
-              "points": 17
-            },
-            {
-              "rank": 7,
-              "name": "Leeds United",
-              "played": 11,
-              "wins": 4,
-              "draws": 5,
-              "losses": 2,
-              "diff": 5,
-              "points": 17
             },
             {
               "rank": 8,
@@ -110,22 +110,22 @@
             },
             {
               "rank": 11,
+              "name": "Aston Villa",
+              "played": 12,
+              "wins": 3,
+              "draws": 6,
+              "losses": 3,
+              "diff": -3,
+              "points": 15
+            },
+            {
+              "rank": 12,
               "name": "Hull City",
               "played": 11,
               "wins": 3,
               "draws": 5,
               "losses": 3,
               "diff": 2,
-              "points": 14
-            },
-            {
-              "rank": 12,
-              "name": "Aston Villa",
-              "played": 11,
-              "wins": 3,
-              "draws": 5,
-              "losses": 3,
-              "diff": -3,
               "points": 14
             },
             {
@@ -150,32 +150,32 @@
             },
             {
               "rank": 15,
-              "name": "Coventry City",
-              "played": 11,
-              "wins": 4,
-              "draws": 0,
-              "losses": 7,
-              "diff": -8,
+              "name": "Ipswich Town",
+              "played": 12,
+              "wins": 3,
+              "draws": 3,
+              "losses": 6,
+              "diff": -7,
               "points": 12
             },
             {
               "rank": 16,
+              "name": "Coventry City",
+              "played": 12,
+              "wins": 4,
+              "draws": 0,
+              "losses": 8,
+              "diff": -11,
+              "points": 12
+            },
+            {
+              "rank": 17,
               "name": "Fulham",
               "played": 11,
               "wins": 2,
               "draws": 5,
               "losses": 4,
               "diff": -2,
-              "points": 11
-            },
-            {
-              "rank": 17,
-              "name": "Ipswich Town",
-              "played": 11,
-              "wins": 3,
-              "draws": 2,
-              "losses": 6,
-              "diff": -7,
               "points": 11
             },
             {
@@ -191,11 +191,11 @@
             {
               "rank": 19,
               "name": "Manchester United",
-              "played": 11,
+              "played": 12,
               "wins": 1,
               "draws": 5,
-              "losses": 5,
-              "diff": -9,
+              "losses": 6,
+              "diff": -13,
               "points": 8
             },
             {
@@ -213,7 +213,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/eng.1",
-      "fetchedAt": "2026-11-28T07:39:30.689Z"
+      "fetchedAt": "2026-11-28T19:56:30.266Z"
     },
     "eredivisie": {
       "season": "2026-27 VriendenLoterij Eredivisie",
@@ -225,12 +225,12 @@
             {
               "rank": 1,
               "name": "PSV",
-              "played": 13,
-              "wins": 9,
+              "played": 14,
+              "wins": 10,
               "draws": 2,
               "losses": 2,
-              "diff": 28,
-              "points": 29
+              "diff": 32,
+              "points": 32
             },
             {
               "rank": 2,
@@ -305,15 +305,25 @@
             {
               "rank": 9,
               "name": "Go Ahead Eagles",
-              "played": 13,
+              "played": 14,
               "wins": 4,
               "draws": 5,
-              "losses": 4,
-              "diff": -4,
+              "losses": 5,
+              "diff": -8,
               "points": 17
             },
             {
               "rank": 10,
+              "name": "Excelsior",
+              "played": 14,
+              "wins": 5,
+              "draws": 2,
+              "losses": 7,
+              "diff": -11,
+              "points": 17
+            },
+            {
+              "rank": 11,
               "name": "FC Groningen",
               "played": 14,
               "wins": 4,
@@ -323,7 +333,7 @@
               "points": 16
             },
             {
-              "rank": 11,
+              "rank": 12,
               "name": "PEC Zwolle",
               "played": 13,
               "wins": 4,
@@ -333,23 +343,13 @@
               "points": 15
             },
             {
-              "rank": 12,
+              "rank": 13,
               "name": "N.E.C.",
               "played": 13,
               "wins": 3,
               "draws": 5,
               "losses": 5,
               "diff": -4,
-              "points": 14
-            },
-            {
-              "rank": 13,
-              "name": "Excelsior",
-              "played": 13,
-              "wins": 4,
-              "draws": 2,
-              "losses": 7,
-              "diff": -12,
               "points": 14
             },
             {
@@ -375,11 +375,11 @@
             {
               "rank": 16,
               "name": "Telstar",
-              "played": 13,
+              "played": 14,
               "wins": 2,
               "draws": 4,
-              "losses": 7,
-              "diff": -9,
+              "losses": 8,
+              "diff": -10,
               "points": 10
             },
             {
@@ -407,7 +407,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/ned.1",
-      "fetchedAt": "2026-11-28T07:39:30.664Z"
+      "fetchedAt": "2026-11-28T19:56:30.244Z"
     },
     "champions": {
       "season": "2026-27 UEFA Champions League",
@@ -781,7 +781,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.champions",
-      "fetchedAt": "2026-11-28T07:39:30.681Z"
+      "fetchedAt": "2026-11-28T19:56:30.229Z"
     },
     "europa": {
       "season": "2026-27 UEFA Europa League",
@@ -1155,7 +1155,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.europa",
-      "fetchedAt": "2026-11-28T07:39:30.701Z"
+      "fetchedAt": "2026-11-28T19:56:30.246Z"
     },
     "conference": {
       "season": "2026-27 UEFA Conference League",
@@ -1529,7 +1529,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.europa.conf",
-      "fetchedAt": "2026-11-28T07:39:30.787Z"
+      "fetchedAt": "2026-11-28T19:56:30.332Z"
     },
     "wk": {
       "season": "2026 Wereldkampioenschap",
@@ -3121,7 +3121,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/fifa.world",
-      "fetchedAt": "2026-11-28T07:39:30.890Z"
+      "fetchedAt": "2026-11-28T19:56:30.553Z"
     },
     "ek": {
       "season": "2024 UEFA Europees Kampioenschap",
@@ -3913,7 +3913,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.euro",
-      "fetchedAt": "2026-11-28T07:39:30.859Z"
+      "fetchedAt": "2026-11-28T19:56:30.703Z"
     },
     "nations": {
       "season": "2026 UEFA Nations League",
@@ -6135,7 +6135,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.nations",
-      "fetchedAt": "2026-11-28T07:39:30.913Z"
+      "fetchedAt": "2026-11-28T19:56:30.508Z"
     },
     "wk-vrouwen": {
       "season": "2023 FIFA Wereldkampioenschap Vrouwen",
@@ -7147,7 +7147,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/fifa.wwc",
-      "fetchedAt": "2026-11-28T07:39:31.156Z"
+      "fetchedAt": "2026-11-28T19:56:30.847Z"
     },
     "nations-vrouwen": {
       "season": "2027 UEFA Women's Nations League",
@@ -9329,7 +9329,7 @@
       "archived": false,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.w.nations",
-      "fetchedAt": "2026-11-28T07:39:31.057Z"
+      "fetchedAt": "2026-11-28T19:56:30.934Z"
     },
     "ek-vrouwen": {
       "season": "2025 Europees Kampioenschap Voetbal Vrouwen",
@@ -9831,7 +9831,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.weuro",
-      "fetchedAt": "2026-11-28T07:39:31.062Z"
+      "fetchedAt": "2026-11-28T19:56:30.929Z"
     },
     "f1-drivers": {
       "season": "2026",
@@ -10184,7 +10184,7 @@
       ],
       "source": "Jolpica",
       "sourceUrl": "https://api.jolpi.ca/ergast/f1/current/driverStandings.json",
-      "fetchedAt": "2026-11-28T07:39:31.365Z"
+      "fetchedAt": "2026-11-28T19:56:30.784Z"
     },
     "f1-constructors": {
       "season": "2026",
@@ -10439,7 +10439,7 @@
       ],
       "source": "Jolpica",
       "sourceUrl": "https://api.jolpi.ca/ergast/f1/current/constructorStandings.json",
-      "fetchedAt": "2026-11-28T07:39:31.398Z"
+      "fetchedAt": "2026-11-28T19:56:31.458Z"
     },
     "darts-premier": {
       "season": "2026",
@@ -10528,7 +10528,9 @@
       "archived": true,
       "source": "Mastercaller",
       "sourceUrl": "https://mastercaller.nl/toernooien/premier-league/2026/stand",
-      "fetchedAt": "2026-11-28T07:39:32.255Z"
+      "fetchedAt": "2026-11-28T07:39:32.255Z",
+      "error": "Bron tijdelijk niet beschikbaar",
+      "attemptedAt": "2026-11-28T19:56:31.774Z"
     },
     "darts-merit": {
       "season": "2026",
@@ -11690,7 +11692,7 @@
       "archived": false,
       "source": "Darts Rankings",
       "sourceUrl": "https://www.dartsrankings.com/lastranking",
-      "fetchedAt": "2026-11-28T07:39:32.368Z"
+      "fetchedAt": "2026-11-28T19:56:32.110Z"
     },
     "motogp-riders": {
       "season": "2026",
@@ -11707,33 +11709,33 @@
             },
             {
               "rank": 2,
-              "name": "Jorge Martin",
+              "name": "Marco Bezzecchi",
               "team": "Aprilia Racing",
-              "points": 396
+              "points": 406
             },
             {
               "rank": 3,
-              "name": "Marco Bezzecchi",
+              "name": "Jorge Martin",
               "team": "Aprilia Racing",
-              "points": 394
+              "points": 405
             },
             {
               "rank": 4,
               "name": "Pedro Acosta",
               "team": "Red Bull KTM Factory Racing",
-              "points": 315
+              "points": 318
             },
             {
               "rank": 5,
               "name": "Ai Ogura",
               "team": "SuperFile Trackhouse MotoGP Team",
-              "points": 309
+              "points": 315
             },
             {
               "rank": 6,
               "name": "Fabio Di Giannantonio",
               "team": "Pertamina Enduro VR46 Racing Team",
-              "points": 298
+              "points": 303
             },
             {
               "rank": 7,
@@ -11745,7 +11747,7 @@
               "rank": 8,
               "name": "Alex Marquez",
               "team": "BK8 Gresini Racing MotoGP",
-              "points": 204
+              "points": 208
             },
             {
               "rank": 9,
@@ -11757,7 +11759,7 @@
               "rank": 10,
               "name": "Enea Bastianini",
               "team": "Red Bull KTM Tech3",
-              "points": 152
+              "points": 159
             },
             {
               "rank": 11,
@@ -11769,7 +11771,7 @@
               "rank": 12,
               "name": "Brad Binder",
               "team": "Red Bull KTM Factory Racing",
-              "points": 127
+              "points": 129
             },
             {
               "rank": 13,
@@ -11839,15 +11841,15 @@
             },
             {
               "rank": 24,
-              "name": "Augusto Fernandez",
-              "team": "Prima Pramac Yamaha MotoGP",
+              "name": "Pol Espargaro",
+              "team": "Red Bull KTM Tech3",
               "points": 6
             },
             {
               "rank": 25,
-              "name": "Pol Espargaro",
-              "team": "Red Bull KTM Tech3",
-              "points": 5
+              "name": "Augusto Fernandez",
+              "team": "Prima Pramac Yamaha MotoGP",
+              "points": 6
             },
             {
               "rank": 26,
@@ -11905,7 +11907,7 @@
       "archived": false,
       "source": "MotoGP",
       "sourceUrl": "https://stats.motogp.com/en/world-standing",
-      "fetchedAt": "2026-11-28T07:39:32.549Z"
+      "fetchedAt": "2026-11-28T19:56:32.041Z"
     },
     "handbal-men": {
       "season": "2026/27",
@@ -12317,7 +12319,7 @@
       "archived": false,
       "source": "EHF",
       "sourceUrl": "https://ehfcl.eurohandball.com/men/2026-27/standings/",
-      "fetchedAt": "2026-11-28T07:39:34.387Z"
+      "fetchedAt": "2026-11-28T19:56:33.587Z"
     },
     "handbal-women": {
       "season": "2026/27",
@@ -12499,7 +12501,7 @@
       "archived": false,
       "source": "EHF",
       "sourceUrl": "https://ehfcl.eurohandball.com/women/2026-27/standings/",
-      "fetchedAt": "2026-11-28T07:39:35.261Z"
+      "fetchedAt": "2026-11-28T19:56:34.879Z"
     },
     "handbal-euro-men": {
       "season": "2026",
@@ -12911,7 +12913,7 @@
       "archived": true,
       "source": "EHF",
       "sourceUrl": "https://ehfeuro.eurohandball.com/men/2026/standings/Xg2Ubz1_S9dxy0p0unxCBg/final-tournament/",
-      "fetchedAt": "2026-11-28T07:39:34.152Z"
+      "fetchedAt": "2026-11-28T19:56:33.976Z"
     },
     "handbal-euro-women": {
       "season": "2024",
@@ -13323,7 +13325,7 @@
       "archived": true,
       "source": "EHF",
       "sourceUrl": "https://ehfeuro.eurohandball.com/women/2024/standings/R-saEwRJFutIKedhnRuDpg/FinalTournament/",
-      "fetchedAt": "2026-11-28T07:39:34.572Z"
+      "fetchedAt": "2026-11-28T19:56:34.071Z"
     },
     "handbal-world-men": {
       "season": "2025",
@@ -13500,7 +13502,7 @@
       "archived": true,
       "source": "IHF",
       "sourceUrl": "https://www.ihf.info/media-center/events/29th-ihf-mens-world-championship",
-      "fetchedAt": "2026-11-28T07:39:34.248Z"
+      "fetchedAt": "2026-11-28T19:56:33.653Z"
     },
     "handbal-world-women": {
       "season": "2025",
@@ -13677,7 +13679,7 @@
       "archived": true,
       "source": "IHF",
       "sourceUrl": "https://www.ihf.info/index.php/media-center/events/27th-ihf-womens-world-championship",
-      "fetchedAt": "2026-11-28T07:39:35.174Z"
+      "fetchedAt": "2026-11-28T19:56:35.079Z"
     }
   }
 }
