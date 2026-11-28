@@ -1,3 +1,9 @@
+## 3.20.1 — 28 november 2026
+
+- Het dartsschema verdween na ~15 seconden: de PDC-feed gaf een 502 (zonder CORS-kop, dus in de browser een CORS-fout) en de app verving het bewaarde schema dan door een lege lijst. Nu blijft bij een mislukte feed het laatst bekende schema staan.
+- Nieuw vangnet: `scripts/update-darts-pdc.cjs` zet elk uur een slanke kopie van de PDC-feed in `data/darts-pdc.json` (~100 kB, zelfde workflow als de podia). De app gebruikt die als de feed faalt, en meteen bij een eerste bezoek zonder bewaard schema.
+- Test `scripts/test-darts-feed-down.cjs`.
+
 ## 3.20.0 — 27 november 2026
 
 - Darts per podium: bij de Players Championship Finals (en andere toernooien met twee podia) staan de partijen per sessie gesplitst in "Main Stage (tv)" en "Stage Two (alleen PDCTV)". De PDC-feed zet overal "Board 1", dus de indeling komt uit de speelschema's in het PDC-nieuws (`scripts/update-darts-stages.cjs` → `data/darts-stages.json`, elk uur via een workflow). Latere artikelen gaan voor, zodat verplaatste partijen kloppen. Partijen zonder bekend podium blijven gewoon in de sessie staan.

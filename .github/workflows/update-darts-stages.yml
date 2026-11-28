@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [master]
-    paths: [scripts/update-darts-stages.cjs, .github/workflows/update-darts-stages.yml]
+    paths: [scripts/update-darts-stages.cjs, scripts/update-darts-pdc.cjs, .github/workflows/update-darts-stages.yml]
 permissions:
   contents: write
   pages: write
@@ -21,16 +21,24 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/update-darts-stages.cjs
+      - run: node scripts/update-darts-pdc.cjs
       - name: Save schedule
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           # Alleen committen als de podia veranderen, niet bij alleen een nieuwe fetchedAt.
-          if git diff -U0 -- data/darts-stages.json | grep '^[-+] ' | grep -qv '"fetchedAt"' || ! git ls-files --error-unmatch data/darts-stages.json >/dev/null 2>&1; then
+          # darts-pdc.json staat op één regel: vergelijk zonder fetchedAt.
+          strip() { sed 's/"fetchedAt":"[^"]*"//; s/"fetchedAt": "[^"]*"//' "$1"; }
+          changed=0
+          for f in data/darts-stages.json data/darts-pdc.json; do
+            git ls-files --error-unmatch "$f" >/dev/null 2>&1 || { changed=1; continue; }
+            cmp -s <(git show "HEAD:$f" > /tmp/old.json; strip /tmp/old.json) <(strip "$f") || changed=1
+          done
+          if [ "$changed" = 1 ]; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add data/darts-stages.json
-            git commit -m 'Update darts stages schedule'
+            git add data/darts-stages.json data/darts-pdc.json
+            git commit -m 'Update darts stages and PDC copy'
             git pull --rebase origin master
             git push origin HEAD:master
             gh api --method POST repos/${{ github.repository }}/pages/builds

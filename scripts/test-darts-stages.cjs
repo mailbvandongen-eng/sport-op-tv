@@ -87,7 +87,7 @@ class Local extends ResourceLoader {
 
   w.document.querySelector('.sport-filter-btn[data-sport="darts"]').click();
   await wait(800);
-  const event = w.eval('cachedData.darts').find(e => /Players Championship Finals/.test(e.title));
+  const event = w.eval('cachedData.darts').find(e => e.isPdcDynamic && /Players Championship Finals/.test(e.title));
   assert.ok(event, 'Finals in de dartsagenda');
   const labels = event.matches.map(m => m.label);
   assert.ok(labels.some(l => /Middagsessie - Main Stage \(tv\)/.test(l)), labels.join(' | '));

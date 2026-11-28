@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
-    <script src="football-policy.js?v=3.20.0"></script>
+    <script src="football-policy.js?v=3.20.1"></script>
     <style>
         * {
             margin: 0;
@@ -2834,10 +2834,10 @@
             background: var(--text-secondary);
         }
     </style>
-    <link rel="stylesheet" href="search-ui.css?v=3.20.0">
-    <link rel="stylesheet" href="guide-ui.css?v=3.20.0">
-    <script src="search-enhancements.js?v=3.20.0"></script>
-    <link rel="stylesheet" href="standings-menu.css?v=3.20.0">
+    <link rel="stylesheet" href="search-ui.css?v=3.20.1">
+    <link rel="stylesheet" href="guide-ui.css?v=3.20.1">
+    <script src="search-enhancements.js?v=3.20.1"></script>
+    <link rel="stylesheet" href="standings-menu.css?v=3.20.1">
 </head>
 <body>
     <a class="skip-link" href="#events-container">Naar wedstrijden</a>
@@ -5854,10 +5854,27 @@
                 }
                 return cachedData.dartsFixtures;
             } catch (error) {
+                // Ligt de PDC-feed plat, dan nooit een leeg schema teruggeven: eerst wat we
+                // al hebben, dan de kopie op de eigen site, dan het schema op het toestel.
                 console.warn('Could not fetch PDC darts fixtures:', error);
-                return Array.isArray(cachedData.dartsFixtures) ? cachedData.dartsFixtures : [];
+                if (Array.isArray(cachedData.dartsFixtures)) return cachedData.dartsFixtures;
+                const mirror = await fetchPdcMirror();
+                if (mirror) return mirror;
+                return readDartsSnapshots() || [];
             } finally {
                 clearTimeout(timeoutId);
+            }
+        }
+
+        // Kopie van de PDC-feed op de eigen site (scripts/update-darts-pdc.cjs, elk uur).
+        async function fetchPdcMirror() {
+            try {
+                const response = await fetch('data/darts-pdc.json', { cache: 'no-store', signal: AbortSignal.timeout(8000) });
+                if (!response.ok) return null;
+                const data = await response.json();
+                return data.schema === 1 && Array.isArray(data.fixtures) && data.fixtures.length ? data.fixtures : null;
+            } catch (_) {
+                return null;
             }
         }
 
@@ -6335,10 +6352,10 @@
 
             if (sport === 'darts') {
                 // Met een bewaard schema verschijnt darts meteen en ververst de feed op de
-                // achtergrond. Zonder schema wacht de zandloper op de feed (max. 6 s),
+                // achtergrond; zonder eigen schema eerst de kopie op de site. Zonder beide wacht de zandloper op de feed (max. 6 s),
                 // zodat er niet eerst een lege agenda staat; komt de feed later, dan
                 // verschijnt hij alsnog.
-                const fixtures = readDartsSnapshots();
+                const fixtures = readDartsSnapshots() || await fetchPdcMirror();
                 if (Array.isArray(fixtures)) {
                     cachedData.darts = buildDartsEvents(fixtures);
                     startDartsFeedRefresh(force);
@@ -7367,9 +7384,9 @@
         // op verzoek van de gebruiker; zo springt of knippert de agenda niet
         // tijdens lezen en lijkt de app niet spontaan te herstarten.
     </script>
-    <script src="standings-config.js?v=3.20.0" defer></script>
-    <script src="standings-menu.js?v=3.20.0" defer></script>
-    <script src="release-notes.js?v=3.20.0" defer></script>
+    <script src="standings-config.js?v=3.20.1" defer></script>
+    <script src="standings-menu.js?v=3.20.1" defer></script>
+    <script src="release-notes.js?v=3.20.1" defer></script>
 </body>
 </html>
 
