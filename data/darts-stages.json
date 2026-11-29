@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "fetchedAt": "2026-11-28T20:18:56.549Z",
+  "fetchedAt": "2026-11-29T01:24:50.093Z",
   "days": {
     "2026-11-27": {
       "source": "https://www.pdc.tv/news/2026/november/27/Coates-stuns-top-seed-Nijman-on-day-shocks-Minehead/",
@@ -200,7 +200,7 @@
       ]
     },
     "2026-11-28": {
-      "source": "https://www.pdc.tv/news/2026/november/28/2026-ladbrokes-players-championship-finals---day-two-latest/",
+      "source": "https://www.pdc.tv/news/2026/november/28/Clayton-dumps-out-Humphries-to-set-up-Van-Gerwen-clash/",
       "matches": [
         {
           "home": "Niels Zonneveld",
@@ -305,20 +305,20 @@
           "session": "evening"
         },
         {
-          "home": "Chris Dobey",
-          "away": "Michael van Gerwen",
+          "home": "Michael van Gerwen",
+          "away": "Chris Dobey",
           "stage": "Main Stage",
           "session": "evening"
         },
         {
-          "home": "Luke Humphries",
-          "away": "Jonny Clayton",
+          "home": "Jonny Clayton",
+          "away": "Luke Humphries",
           "stage": "Main Stage",
           "session": "evening"
         },
         {
-          "home": "Ryan Searle",
-          "away": "Tommy Morris",
+          "home": "Tommy Morris",
+          "away": "Ryan Searle",
           "stage": "Main Stage",
           "session": "evening"
         },
@@ -329,8 +329,8 @@
           "session": "evening"
         },
         {
-          "home": "Gabriel Clemens",
-          "away": "Martin Schindler",
+          "home": "Martin Schindler",
+          "away": "Gabriel Clemens",
           "stage": "Stage Two",
           "session": "evening"
         },
