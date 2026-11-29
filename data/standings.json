@@ -11,45 +11,55 @@
             {
               "rank": 1,
               "name": "Arsenal",
-              "played": 11,
+              "played": 12,
               "wins": 9,
-              "draws": 1,
+              "draws": 2,
               "losses": 1,
               "diff": 10,
-              "points": 28
+              "points": 29
             },
             {
               "rank": 2,
-              "name": "Brighton & Hove Albion",
-              "played": 11,
+              "name": "Manchester City",
+              "played": 12,
               "wins": 7,
-              "draws": 1,
+              "draws": 2,
               "losses": 3,
-              "diff": 17,
-              "points": 22
+              "diff": 8,
+              "points": 23
             },
             {
               "rank": 3,
-              "name": "Manchester City",
-              "played": 11,
+              "name": "Brighton & Hove Albion",
+              "played": 12,
               "wins": 7,
               "draws": 1,
-              "losses": 3,
-              "diff": 8,
+              "losses": 4,
+              "diff": 16,
               "points": 22
             },
             {
               "rank": 4,
               "name": "Liverpool",
-              "played": 11,
+              "played": 12,
               "wins": 6,
-              "draws": 3,
+              "draws": 4,
               "losses": 2,
               "diff": 8,
-              "points": 21
+              "points": 22
             },
             {
               "rank": 5,
+              "name": "AFC Bournemouth",
+              "played": 12,
+              "wins": 6,
+              "draws": 3,
+              "losses": 3,
+              "diff": 5,
+              "points": 21
+            },
+            {
+              "rank": 6,
               "name": "Brentford",
               "played": 12,
               "wins": 5,
@@ -59,7 +69,7 @@
               "points": 20
             },
             {
-              "rank": 6,
+              "rank": 7,
               "name": "Leeds United",
               "played": 12,
               "wins": 5,
@@ -69,17 +79,37 @@
               "points": 20
             },
             {
-              "rank": 7,
-              "name": "AFC Bournemouth",
-              "played": 11,
+              "rank": 8,
+              "name": "Tottenham Hotspur",
+              "played": 12,
               "wins": 5,
               "draws": 3,
-              "losses": 3,
-              "diff": 4,
+              "losses": 4,
+              "diff": 3,
               "points": 18
             },
             {
-              "rank": 8,
+              "rank": 9,
+              "name": "Hull City",
+              "played": 12,
+              "wins": 4,
+              "draws": 5,
+              "losses": 3,
+              "diff": 3,
+              "points": 17
+            },
+            {
+              "rank": 10,
+              "name": "Everton",
+              "played": 12,
+              "wins": 4,
+              "draws": 5,
+              "losses": 3,
+              "diff": -2,
+              "points": 17
+            },
+            {
+              "rank": 11,
               "name": "Chelsea",
               "played": 12,
               "wins": 5,
@@ -89,27 +119,17 @@
               "points": 16
             },
             {
-              "rank": 9,
-              "name": "Everton",
-              "played": 11,
+              "rank": 12,
+              "name": "Newcastle United",
+              "played": 12,
               "wins": 4,
               "draws": 4,
-              "losses": 3,
+              "losses": 4,
               "diff": -2,
               "points": 16
             },
             {
-              "rank": 10,
-              "name": "Tottenham Hotspur",
-              "played": 11,
-              "wins": 4,
-              "draws": 3,
-              "losses": 4,
-              "diff": 1,
-              "points": 15
-            },
-            {
-              "rank": 11,
+              "rank": 13,
               "name": "Aston Villa",
               "played": 12,
               "wins": 3,
@@ -117,26 +137,6 @@
               "losses": 3,
               "diff": -3,
               "points": 15
-            },
-            {
-              "rank": 12,
-              "name": "Hull City",
-              "played": 11,
-              "wins": 3,
-              "draws": 5,
-              "losses": 3,
-              "diff": 2,
-              "points": 14
-            },
-            {
-              "rank": 13,
-              "name": "Newcastle United",
-              "played": 11,
-              "wins": 3,
-              "draws": 4,
-              "losses": 4,
-              "diff": -3,
-              "points": 13
             },
             {
               "rank": 14,
@@ -171,21 +171,21 @@
             {
               "rank": 17,
               "name": "Fulham",
-              "played": 11,
+              "played": 12,
               "wins": 2,
               "draws": 5,
-              "losses": 4,
-              "diff": -2,
+              "losses": 5,
+              "diff": -3,
               "points": 11
             },
             {
               "rank": 18,
               "name": "Sunderland",
-              "played": 11,
+              "played": 12,
               "wins": 2,
               "draws": 3,
-              "losses": 6,
-              "diff": -9,
+              "losses": 7,
+              "diff": -11,
               "points": 9
             },
             {
@@ -201,11 +201,11 @@
             {
               "rank": 20,
               "name": "Crystal Palace",
-              "played": 11,
+              "played": 12,
               "wins": 2,
               "draws": 1,
-              "losses": 8,
-              "diff": -15,
+              "losses": 9,
+              "diff": -16,
               "points": 7
             }
           ]
@@ -213,7 +213,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/eng.1",
-      "fetchedAt": "2026-11-29T07:16:46.539Z"
+      "fetchedAt": "2026-11-29T20:26:08.056Z"
     },
     "eredivisie": {
       "season": "2026-27 VriendenLoterij Eredivisie",
@@ -235,12 +235,12 @@
             {
               "rank": 2,
               "name": "Ajax",
-              "played": 13,
+              "played": 14,
               "wins": 8,
-              "draws": 4,
+              "draws": 5,
               "losses": 1,
               "diff": 20,
-              "points": 28
+              "points": 29
             },
             {
               "rank": 3,
@@ -255,41 +255,41 @@
             {
               "rank": 4,
               "name": "AZ",
-              "played": 13,
+              "played": 14,
               "wins": 8,
-              "draws": 2,
+              "draws": 3,
               "losses": 3,
               "diff": 12,
-              "points": 26
+              "points": 27
             },
             {
               "rank": 5,
-              "name": "Feyenoord",
-              "played": 13,
-              "wins": 7,
-              "draws": 4,
-              "losses": 2,
-              "diff": 18,
-              "points": 25
+              "name": "sc Heerenveen",
+              "played": 14,
+              "wins": 8,
+              "draws": 3,
+              "losses": 3,
+              "diff": 11,
+              "points": 27
             },
             {
               "rank": 6,
-              "name": "sc Heerenveen",
-              "played": 13,
+              "name": "Feyenoord",
+              "played": 14,
               "wins": 7,
-              "draws": 3,
-              "losses": 3,
-              "diff": 10,
-              "points": 24
+              "draws": 5,
+              "losses": 2,
+              "diff": 18,
+              "points": 26
             },
             {
               "rank": 7,
               "name": "Fortuna Sittard",
-              "played": 13,
+              "played": 14,
               "wins": 6,
               "draws": 5,
-              "losses": 2,
-              "diff": 1,
+              "losses": 3,
+              "diff": 0,
               "points": 23
             },
             {
@@ -335,15 +335,25 @@
             {
               "rank": 12,
               "name": "PEC Zwolle",
-              "played": 13,
+              "played": 14,
               "wins": 4,
-              "draws": 3,
+              "draws": 4,
               "losses": 6,
               "diff": -9,
-              "points": 15
+              "points": 16
             },
             {
               "rank": 13,
+              "name": "FC Utrecht",
+              "played": 14,
+              "wins": 4,
+              "draws": 3,
+              "losses": 7,
+              "diff": -13,
+              "points": 15
+            },
+            {
+              "rank": 14,
               "name": "N.E.C.",
               "played": 13,
               "wins": 3,
@@ -353,7 +363,7 @@
               "points": 14
             },
             {
-              "rank": 14,
+              "rank": 15,
               "name": "Sparta Rotterdam",
               "played": 14,
               "wins": 3,
@@ -361,16 +371,6 @@
               "losses": 7,
               "diff": -12,
               "points": 13
-            },
-            {
-              "rank": 15,
-              "name": "FC Utrecht",
-              "played": 13,
-              "wins": 3,
-              "draws": 3,
-              "losses": 7,
-              "diff": -14,
-              "points": 12
             },
             {
               "rank": 16,
@@ -385,11 +385,11 @@
             {
               "rank": 17,
               "name": "ADO Den Haag",
-              "played": 13,
+              "played": 14,
               "wins": 2,
               "draws": 3,
-              "losses": 8,
-              "diff": -12,
+              "losses": 9,
+              "diff": -13,
               "points": 9
             },
             {
@@ -407,7 +407,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/ned.1",
-      "fetchedAt": "2026-11-29T07:16:46.522Z"
+      "fetchedAt": "2026-11-29T20:26:08.029Z"
     },
     "champions": {
       "season": "2026-27 UEFA Champions League",
@@ -781,7 +781,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.champions",
-      "fetchedAt": "2026-11-29T07:16:46.526Z"
+      "fetchedAt": "2026-11-29T20:26:08.032Z"
     },
     "europa": {
       "season": "2026-27 UEFA Europa League",
@@ -1155,7 +1155,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.europa",
-      "fetchedAt": "2026-11-29T07:16:46.570Z"
+      "fetchedAt": "2026-11-29T20:26:08.073Z"
     },
     "conference": {
       "season": "2026-27 UEFA Conference League",
@@ -1529,7 +1529,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.europa.conf",
-      "fetchedAt": "2026-11-29T07:16:46.614Z"
+      "fetchedAt": "2026-11-29T20:26:08.259Z"
     },
     "wk": {
       "season": "2026 Wereldkampioenschap",
@@ -3121,7 +3121,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/fifa.world",
-      "fetchedAt": "2026-11-29T07:16:46.736Z"
+      "fetchedAt": "2026-11-29T20:26:08.389Z"
     },
     "ek": {
       "season": "2024 UEFA Europees Kampioenschap",
@@ -3913,7 +3913,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.euro",
-      "fetchedAt": "2026-11-29T07:16:46.706Z"
+      "fetchedAt": "2026-11-29T20:26:08.267Z"
     },
     "nations": {
       "season": "2026 UEFA Nations League",
@@ -6135,7 +6135,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.nations",
-      "fetchedAt": "2026-11-29T07:16:46.721Z"
+      "fetchedAt": "2026-11-29T20:26:08.297Z"
     },
     "wk-vrouwen": {
       "season": "2023 FIFA Wereldkampioenschap Vrouwen",
@@ -7147,7 +7147,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/fifa.wwc",
-      "fetchedAt": "2026-11-29T07:16:46.855Z"
+      "fetchedAt": "2026-11-29T20:26:08.799Z"
     },
     "nations-vrouwen": {
       "season": "2027 UEFA Women's Nations League",
@@ -9329,7 +9329,7 @@
       "archived": false,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.w.nations",
-      "fetchedAt": "2026-11-29T07:16:46.878Z"
+      "fetchedAt": "2026-11-29T20:26:08.710Z"
     },
     "ek-vrouwen": {
       "season": "2025 Europees Kampioenschap Voetbal Vrouwen",
@@ -9831,7 +9831,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.weuro",
-      "fetchedAt": "2026-11-29T07:16:46.860Z"
+      "fetchedAt": "2026-11-29T20:26:08.612Z"
     },
     "f1-drivers": {
       "season": "2026",
@@ -9845,63 +9845,63 @@
               "rank": 1,
               "name": "Andrea Kimi Antonelli",
               "team": "Mercedes",
-              "points": 402,
-              "wins": 9
+              "points": 427,
+              "wins": 10
             },
             {
               "rank": 2,
               "name": "Max Verstappen",
               "team": "Red Bull",
-              "points": 304,
+              "points": 316,
               "wins": 4
             },
             {
               "rank": 3,
-              "name": "Lewis Hamilton",
-              "team": "Ferrari",
-              "points": 267,
-              "wins": 1
+              "name": "George Russell",
+              "team": "Mercedes",
+              "points": 282,
+              "wins": 3
             },
             {
               "rank": 4,
-              "name": "George Russell",
-              "team": "Mercedes",
-              "points": 264,
-              "wins": 3
+              "name": "Lewis Hamilton",
+              "team": "Ferrari",
+              "points": 275,
+              "wins": 1
             },
             {
               "rank": 5,
               "name": "Lando Norris",
               "team": "McLaren",
-              "points": 264,
+              "points": 274,
               "wins": 3
             },
             {
               "rank": 6,
               "name": "Charles Leclerc",
               "team": "Ferrari",
-              "points": 250,
+              "points": 256,
               "wins": 1
             },
             {
               "rank": 7,
               "name": "Oscar Piastri",
               "team": "McLaren",
-              "points": 167,
+              "points": 182,
               "wins": 0
             },
             {
               "rank": 8,
               "name": "Isack Hadjar",
               "team": "Red Bull",
-              "points": 122,
+              "points": 126,
               "wins": 0
             },
             {
               "rank": 9,
               "name": "Liam Lawson",
               "team": "RB F1 Team, Red Bull",
-              "points": 89,
+              "points": 91,
               "wins": 0
             },
             {
@@ -9936,7 +9936,7 @@
               "rank": 14,
               "name": "Gabriel Bortoleto",
               "team": "Audi",
-              "points": 14,
+              "points": 15,
               "wins": 0
             },
             {
@@ -10172,7 +10172,7 @@
           "time": "confirmed",
           "event": "Qatar Grand Prix",
           "round": "Race 22",
-          "completed": false
+          "completed": true
         },
         {
           "date": "2026-12-06T13:00:00Z",
@@ -10184,7 +10184,7 @@
       ],
       "source": "Jolpica",
       "sourceUrl": "https://api.jolpi.ca/ergast/f1/current/driverStandings.json",
-      "fetchedAt": "2026-11-29T07:16:46.813Z"
+      "fetchedAt": "2026-11-29T20:26:09.381Z"
     },
     "f1-constructors": {
       "season": "2026",
@@ -10198,35 +10198,35 @@
               "rank": 1,
               "name": "Mercedes",
               "team": "",
-              "points": 666,
-              "wins": 12
+              "points": 709,
+              "wins": 13
             },
             {
               "rank": 2,
               "name": "Ferrari",
               "team": "",
-              "points": 517,
+              "points": 531,
               "wins": 2
             },
             {
               "rank": 3,
               "name": "Red Bull",
               "team": "",
-              "points": 440,
+              "points": 456,
               "wins": 4
             },
             {
               "rank": 4,
               "name": "McLaren",
               "team": "",
-              "points": 431,
+              "points": 456,
               "wins": 3
             },
             {
               "rank": 5,
               "name": "RB F1 Team",
               "team": "",
-              "points": 114,
+              "points": 116,
               "wins": 0
             },
             {
@@ -10247,7 +10247,7 @@
               "rank": 8,
               "name": "Audi",
               "team": "",
-              "points": 28,
+              "points": 29,
               "wins": 0
             },
             {
@@ -10427,7 +10427,7 @@
           "time": "confirmed",
           "event": "Qatar Grand Prix",
           "round": "Race 22",
-          "completed": false
+          "completed": true
         },
         {
           "date": "2026-12-06T13:00:00Z",
@@ -10439,7 +10439,7 @@
       ],
       "source": "Jolpica",
       "sourceUrl": "https://api.jolpi.ca/ergast/f1/current/constructorStandings.json",
-      "fetchedAt": "2026-11-29T07:16:47.080Z"
+      "fetchedAt": "2026-11-29T20:26:09.573Z"
     },
     "darts-premier": {
       "season": "2026",
@@ -10528,7 +10528,7 @@
       "archived": true,
       "source": "Mastercaller",
       "sourceUrl": "https://mastercaller.nl/toernooien/premier-league/2026/stand",
-      "fetchedAt": "2026-11-29T07:16:47.978Z"
+      "fetchedAt": "2026-11-29T20:26:10.683Z"
     },
     "darts-merit": {
       "season": "2026",
@@ -11690,7 +11690,7 @@
       "archived": false,
       "source": "Darts Rankings",
       "sourceUrl": "https://www.dartsrankings.com/lastranking",
-      "fetchedAt": "2026-11-29T07:16:47.890Z"
+      "fetchedAt": "2026-11-29T20:26:12.382Z"
     },
     "motogp-riders": {
       "season": "2026",
@@ -11703,43 +11703,43 @@
               "rank": 1,
               "name": "Marc Marquez",
               "team": "Ducati Lenovo Team",
-              "points": 439
+              "points": 459
             },
             {
               "rank": 2,
               "name": "Marco Bezzecchi",
               "team": "Aprilia Racing",
-              "points": 406
+              "points": 419
             },
             {
               "rank": 3,
               "name": "Jorge Martin",
               "team": "Aprilia Racing",
-              "points": 405
+              "points": 416
             },
             {
               "rank": 4,
               "name": "Pedro Acosta",
               "team": "Red Bull KTM Factory Racing",
-              "points": 318
+              "points": 334
             },
             {
               "rank": 5,
               "name": "Ai Ogura",
               "team": "SuperFile Trackhouse MotoGP Team",
-              "points": 315
+              "points": 325
             },
             {
               "rank": 6,
               "name": "Fabio Di Giannantonio",
               "team": "Pertamina Enduro VR46 Racing Team",
-              "points": 303
+              "points": 310
             },
             {
               "rank": 7,
               "name": "Raul Fernandez",
               "team": "SuperFile Trackhouse MotoGP Team",
-              "points": 283
+              "points": 308
             },
             {
               "rank": 8,
@@ -11757,13 +11757,13 @@
               "rank": 10,
               "name": "Enea Bastianini",
               "team": "Red Bull KTM Tech3",
-              "points": 159
+              "points": 167
             },
             {
               "rank": 11,
               "name": "Fermin Aldeguer",
               "team": "BK8 Gresini Racing MotoGP",
-              "points": 139
+              "points": 148
             },
             {
               "rank": 12,
@@ -11775,19 +11775,19 @@
               "rank": 13,
               "name": "Luca Marini",
               "team": "Honda HRC Castrol",
-              "points": 124
+              "points": 125
             },
             {
               "rank": 14,
               "name": "Fabio Quartararo",
               "team": "Monster Energy Yamaha MotoGP Team",
-              "points": 85
+              "points": 87
             },
             {
               "rank": 15,
               "name": "Diogo Moreira",
               "team": "Pro Honda LCR",
-              "points": 78
+              "points": 82
             },
             {
               "rank": 16,
@@ -11799,19 +11799,19 @@
               "rank": 17,
               "name": "Johann Zarco",
               "team": "Castrol Honda LCR",
-              "points": 63
+              "points": 66
             },
             {
               "rank": 18,
-              "name": "Jack Miller",
-              "team": "Prima Pramac Yamaha MotoGP",
-              "points": 34
+              "name": "Joan Mir",
+              "team": "Honda HRC Castrol",
+              "points": 39
             },
             {
               "rank": 19,
-              "name": "Joan Mir",
-              "team": "Honda HRC Castrol",
-              "points": 33
+              "name": "Jack Miller",
+              "team": "Prima Pramac Yamaha MotoGP",
+              "points": 34
             },
             {
               "rank": 20,
@@ -11841,7 +11841,7 @@
               "rank": 24,
               "name": "Pol Espargaro",
               "team": "Red Bull KTM Tech3",
-              "points": 6
+              "points": 11
             },
             {
               "rank": 25,
@@ -11905,7 +11905,7 @@
       "archived": false,
       "source": "MotoGP",
       "sourceUrl": "https://stats.motogp.com/en/world-standing",
-      "fetchedAt": "2026-11-29T07:16:47.792Z"
+      "fetchedAt": "2026-11-29T20:26:10.846Z"
     },
     "handbal-men": {
       "season": "2026/27",
@@ -12317,7 +12317,7 @@
       "archived": false,
       "source": "EHF",
       "sourceUrl": "https://ehfcl.eurohandball.com/men/2026-27/standings/",
-      "fetchedAt": "2026-11-29T07:16:49.153Z"
+      "fetchedAt": "2026-11-29T20:26:13.690Z"
     },
     "handbal-women": {
       "season": "2026/27",
@@ -12499,7 +12499,7 @@
       "archived": false,
       "source": "EHF",
       "sourceUrl": "https://ehfcl.eurohandball.com/women/2026-27/standings/",
-      "fetchedAt": "2026-11-29T07:16:50.529Z"
+      "fetchedAt": "2026-11-29T20:26:15.131Z"
     },
     "handbal-euro-men": {
       "season": "2026",
@@ -12911,7 +12911,7 @@
       "archived": true,
       "source": "EHF",
       "sourceUrl": "https://ehfeuro.eurohandball.com/men/2026/standings/Xg2Ubz1_S9dxy0p0unxCBg/final-tournament/",
-      "fetchedAt": "2026-11-29T07:16:49.698Z"
+      "fetchedAt": "2026-11-29T20:26:13.800Z"
     },
     "handbal-euro-women": {
       "season": "2024",
@@ -13323,7 +13323,7 @@
       "archived": true,
       "source": "EHF",
       "sourceUrl": "https://ehfeuro.eurohandball.com/women/2024/standings/R-saEwRJFutIKedhnRuDpg/FinalTournament/",
-      "fetchedAt": "2026-11-29T07:16:49.869Z"
+      "fetchedAt": "2026-11-29T20:26:14.323Z"
     },
     "handbal-world-men": {
       "season": "2025",
@@ -13500,7 +13500,7 @@
       "archived": true,
       "source": "IHF",
       "sourceUrl": "https://www.ihf.info/media-center/events/29th-ihf-mens-world-championship",
-      "fetchedAt": "2026-11-29T07:16:49.463Z"
+      "fetchedAt": "2026-11-29T20:26:13.952Z"
     },
     "handbal-world-women": {
       "season": "2025",
@@ -13677,7 +13677,7 @@
       "archived": true,
       "source": "IHF",
       "sourceUrl": "https://www.ihf.info/index.php/media-center/events/27th-ihf-womens-world-championship",
-      "fetchedAt": "2026-11-29T07:16:50.451Z"
+      "fetchedAt": "2026-11-29T20:26:15.255Z"
     }
   }
 }
