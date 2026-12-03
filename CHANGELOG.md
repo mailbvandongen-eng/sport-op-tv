@@ -1,3 +1,8 @@
+## 3.21.0 — 3 december 2026
+
+- Melding bij een nieuwe versie (zoals Detect): `app-update.js` haalt bij openen, bij terugkomen (visibilitychange) en elk halfuur `release-notes.js` op zonder cache en vergelijkt de nieuwste versie met de geladen versie (`window.SPORT_OP_TV_RELEASE`). Is die nieuwer, dan krijgt de knop Meer een oranje bolletje en staat bovenaan het menu de knop "Nieuwe versie · bijwerken". Tikken herlaadt met `?bijgewerkt=` (omzeilt de HTML-cache van GitHub Pages); die parameter wordt na het laden weer uit de adresbalk gehaald. Nooit automatisch herladen.
+- Test `scripts/test-app-update.cjs`.
+
 ## 3.20.1 — 28 november 2026
 
 - Het dartsschema verdween na ~15 seconden: de PDC-feed gaf een 502 (zonder CORS-kop, dus in de browser een CORS-fout) en de app verving het bewaarde schema dan door een lege lijst. Nu blijft bij een mislukte feed het laatst bekende schema staan.
