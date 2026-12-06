@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "fetchedAt": "2026-12-06T00:14:51.032Z",
+  "fetchedAt": "2026-12-06T17:15:32.755Z",
   "days": {
     "2026-11-27": {
       "source": "https://www.pdc.tv/news/2026/november/27/Coates-stuns-top-seed-Nijman-on-day-shocks-Minehead/",
@@ -44,6 +44,12 @@
         {
           "home": "Justin Hood",
           "away": "James Wade",
+          "stage": "Main Stage",
+          "session": "afternoon"
+        },
+        {
+          "home": "Joe Cullen",
+          "away": "Richard Veenstra",
           "stage": "Main Stage",
           "session": "afternoon"
         },
@@ -96,12 +102,6 @@
           "session": "afternoon"
         },
         {
-          "home": "Joe Cullen",
-          "away": "Richard Veenstra",
-          "stage": "Main Stage",
-          "session": "afternoon"
-        },
-        {
           "home": "Jeffrey de Graaf",
           "away": "Gian van Veen",
           "stage": "Main Stage",
@@ -144,6 +144,12 @@
           "session": "evening"
         },
         {
+          "home": "Darius Labanauskas",
+          "away": "Cristo Reyes",
+          "stage": "Main Stage",
+          "session": "evening"
+        },
+        {
           "home": "Mickey Mansell",
           "away": "Rob Cross",
           "stage": "Stage Two",
@@ -171,12 +177,6 @@
           "home": "Jermaine Wattimena",
           "away": "Keane Barry",
           "stage": "Stage Two",
-          "session": "evening"
-        },
-        {
-          "home": "Darius Labanauskas",
-          "away": "Cristo Reyes",
-          "stage": "Main Stage",
           "session": "evening"
         },
         {
