@@ -15,8 +15,8 @@ function slimFixture(fixture) {
   const attributes = fixture.attributes || fixture;
   return { attributes: {
     ...pick(attributes, ['name', 'status', 'startDate', 'startTime', 'tournamentID', 'tournamentStageID', 'participant1Score', 'participant2Score']),
-    participant1: pick(attributes.participant1, ['firstName', 'lastName', 'nickname']),
-    participant2: pick(attributes.participant2, ['firstName', 'lastName', 'nickname']),
+    participant1: pick(attributes.participant1, ['firstName', 'lastName', 'nickname', 'countryCode']),
+    participant2: pick(attributes.participant2, ['firstName', 'lastName', 'nickname', 'countryCode']),
     stage: pick(attributes.stage, ['name']),
     tournament: pick(attributes.tournament, ['name', 'venue', 'city'])
   } };

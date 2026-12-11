@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
-    <script src="football-policy.js?v=3.21.0"></script>
+    <script src="football-policy.js?v=3.22.0"></script>
     <style>
         * {
             margin: 0;
@@ -2834,10 +2834,12 @@
             background: var(--text-secondary);
         }
     </style>
-    <link rel="stylesheet" href="search-ui.css?v=3.21.0">
-    <link rel="stylesheet" href="guide-ui.css?v=3.21.0">
-    <script src="search-enhancements.js?v=3.21.0"></script>
-    <link rel="stylesheet" href="standings-menu.css?v=3.21.0">
+    <link rel="stylesheet" href="search-ui.css?v=3.22.0">
+    <link rel="stylesheet" href="guide-ui.css?v=3.22.0">
+    <script src="search-enhancements.js?v=3.22.0"></script>
+    <link rel="stylesheet" href="wk-darts.css?v=3.22.0">
+    <script src="wk-darts.js?v=3.22.0"></script>
+    <link rel="stylesheet" href="standings-menu.css?v=3.22.0">
 </head>
 <body>
     <a class="skip-link" href="#events-container">Naar wedstrijden</a>
@@ -4217,52 +4219,51 @@
             { date: '2026-11-29', time: '19:00', event: 'Players Championship Finals - Finale', location: 'Minehead', channel: 'Viaplay', matches: [
                 dartsSession('19:00', 'Halve finales + finale')
             ]},
-            // World Championship 2026/2027
-            { date: '2026-12-15', time: '19:00', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
-                dartsSession('19:00', 'Openingsavond - Eerste ronde')
+            // WK Darts 2026/27 (Alexandra Palace, 11 dec-3 jan). De eerste ronde en elke partij
+            // met een echte aanvangstijd komen uit de PDC-feed; dit is het officiële sessieschema
+            // voor de dagen waarvan de PDC nog geen partijen heeft (Sky Sports, Wikipedia):
+            // middag 12:30 GMT = 13:30, avond 19:00 GMT = 20:00 Nederlandse tijd.
+            { date: '2026-12-20', time: '13:30', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
+                dartsSession('13:30', 'Middagsessie - Tweede ronde'),
+                dartsSession('20:00', 'Avondsessie - Tweede ronde')
             ]},
-            { date: '2026-12-16', time: '13:00', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
-                dartsSession('13:00', 'Middagsessie - Eerste ronde'),
-                dartsSession('19:00', 'Avondsessie - Eerste ronde')
+            { date: '2026-12-21', time: '13:30', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
+                dartsSession('13:30', 'Middagsessie - Tweede ronde'),
+                dartsSession('20:00', 'Avondsessie - Tweede ronde')
             ]},
-            { date: '2026-12-17', time: '13:00', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
-                dartsSession('13:00', 'Middagsessie - Eerste ronde'),
-                dartsSession('19:00', 'Avondsessie - Eerste ronde')
+            { date: '2026-12-22', time: '13:30', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
+                dartsSession('13:30', 'Middagsessie - Tweede ronde'),
+                dartsSession('20:00', 'Avondsessie - Tweede ronde')
             ]},
-            { date: '2026-12-18', time: '13:00', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
-                dartsSession('13:00', 'Middagsessie - Eerste / tweede ronde'),
-                dartsSession('19:00', 'Avondsessie - Tweede ronde')
+            { date: '2026-12-23', time: '13:30', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
+                dartsSession('13:30', 'Middagsessie - Tweede ronde'),
+                dartsSession('20:00', 'Avondsessie - Tweede ronde')
             ]},
-            { date: '2026-12-19', time: '13:00', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
-                dartsSession('13:00', 'Middagsessie - Tweede ronde'),
-                dartsSession('19:00', 'Avondsessie - Tweede ronde')
+            { date: '2026-12-27', time: '13:30', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
+                dartsSession('13:30', 'Middagsessie - Derde ronde'),
+                dartsSession('20:00', 'Avondsessie - Derde ronde')
             ]},
-            { date: '2026-12-20', time: '13:00', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
-                dartsSession('13:00', 'Middagsessie - Tweede ronde'),
-                dartsSession('19:00', 'Avondsessie - Tweede ronde')
+            { date: '2026-12-28', time: '13:30', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
+                dartsSession('13:30', 'Middagsessie - Derde ronde'),
+                dartsSession('20:00', 'Avondsessie - Derde ronde')
             ]},
-            { date: '2026-12-21', time: '13:00', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
-                dartsSession('13:00', 'Middagsessie - Tweede ronde'),
-                dartsSession('19:00', 'Avondsessie - Tweede ronde')
+            { date: '2026-12-29', time: '13:30', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
+                dartsSession('13:30', 'Middagsessie - Derde ronde'),
+                dartsSession('20:00', 'Avondsessie - Derde ronde / Achtste finales')
             ]},
-            { date: '2026-12-22', time: '19:00', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
-                dartsSession('19:00', 'Tweede ronde')
+            { date: '2026-12-30', time: '13:30', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
+                dartsSession('13:30', 'Middagsessie - Achtste finales'),
+                dartsSession('20:00', 'Avondsessie - Achtste finales')
             ]},
-            { date: '2026-12-27', time: '13:00', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
-                dartsSession('13:00', 'Derde ronde'),
-                dartsSession('19:00', 'Derde ronde')
+            { date: '2027-01-01', time: '13:30', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
+                dartsSession('13:30', 'Middagsessie - Kwartfinales'),
+                dartsSession('20:00', 'Avondsessie - Kwartfinales')
             ]},
-            { date: '2026-12-28', time: '13:00', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
-                dartsSession('13:00', 'Derde ronde'),
-                dartsSession('19:00', 'Derde ronde')
+            { date: '2027-01-02', time: '20:30', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
+                dartsSession('20:30', 'Halve finales')
             ]},
-            { date: '2026-12-29', time: '19:00', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
-                dartsSession('13:00', 'Vierde ronde'),
-                dartsSession('19:00', 'Vierde ronde')
-            ]},
-            { date: '2026-12-30', time: '19:00', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
-                dartsSession('13:00', 'Vierde ronde'),
-                dartsSession('19:00', 'Vierde ronde')
+            { date: '2027-01-03', time: '21:00', event: 'World Championship', location: 'Alexandra Palace', channel: 'Viaplay', matches: [
+                dartsSession('21:00', 'Finale')
             ]},
         ];
 
@@ -5573,6 +5574,15 @@
             return labels[normalized] || stageName || '';
         }
 
+        // WK Darts: eigen weergave (wk-darts.js) met Nederlandse rondenamen en Nederlanders gemarkeerd.
+        function isWkFixture(attributes = {}) {
+            return Boolean(window.SPORT_OP_TV_WK?.isWkTournament(attributes.tournament?.name || ''));
+        }
+
+        function getWkAwareStageLabel(attributes = {}) {
+            return (isWkFixture(attributes) && window.SPORT_OP_TV_WK.roundName(attributes.stage?.name || '')) || getDartsStageLabel(attributes.stage?.name || '');
+        }
+
         function getPdcMatchPlayers(attributes = {}) {
             const nameParts = String(attributes.name || '').split(/\s+vs\s+/i);
             const pdcHome = getPdcParticipantName(attributes.participant1);
@@ -5586,6 +5596,7 @@
         }
 
         function formatPdcScheduleItem(attributes = {}) {
+            if (isWkFixture(attributes)) return window.SPORT_OP_TV_WK.scheduleItemHtml(attributes, getPdcFixtureLocalTime(attributes));
             const localTime = isPdcFloorTournament(attributes.tournament?.name || '') ? '' : getPdcFixtureLocalTime(attributes);
             const { home, away } = getPdcMatchPlayers(attributes);
             const stage = getDartsStageLabel(attributes.stage?.name || '');
@@ -5607,10 +5618,14 @@
             const toDateKey = addDaysToDateKey(todayKey, 30);
 
             const sessionGroups = new Map();
+            const wk = window.SPORT_OP_TV_WK;
+            const wkSlots = wk ? wk.placeholderSlots(fixtures.map(fixture => fixture.attributes || fixture).filter(attributes => attributes && isWkFixture(attributes))) : null;
 
             fixtures
                 .map(fixture => fixture.attributes || fixture)
                 .filter(attributes => attributes && isShownPdcTournament(attributes.tournament?.name || ''))
+                // WK: partijen met een voorlopige datum (latere rondes) niet als partij tonen; daar staat het speelschema.
+                .filter(attributes => !(wkSlots && isWkFixture(attributes) && wk.isPlaceholder(attributes, wkSlots)))
                 .forEach(attributes => {
                     const dateObj = getPdcFixtureDate(attributes);
                     if (!isValidDate(dateObj)) return;
@@ -5623,7 +5638,8 @@
                     const tournamentName = cleanDartsTournamentName(attributes.tournament?.name || 'PDC Darts');
                     const isFloor = isPdcFloorTournament(tournamentName);
                     // De PDC-feed geeft bij vloerpartijen meestal geen starttijd; verzin er dan geen.
-                    const sessionStart = isFloor ? 'TBD' : getDartsSessionStartTime(localTime);
+                    // WK: officiële sessietijden (12:30 en 19:00 GMT = 13:30 en 20:00).
+                    const sessionStart = isFloor ? 'TBD' : (isWkFixture(attributes) && localTime ? (localTime < '17:00' ? '13:30' : '20:00') : getDartsSessionStartTime(localTime));
                     // Vloertoernooien groeperen per ronde; tv-toernooien per middag-/avondsessie.
                     const { home, away } = getPdcMatchPlayers(attributes);
                     const scheduled = isFloor ? null : getDartsMatchStage(localDateKey, home, away);
@@ -5657,7 +5673,7 @@
                     const group = sessionGroups.get(sessionKey);
                     group.sessionStart = [group.sessionStart, sessionStart].sort()[0];
                     group.fixtures.push(attributes);
-                    const stage = getDartsStageLabel(attributes.stage?.name || '');
+                    const stage = getWkAwareStageLabel(attributes);
                     if (stage) group.stages.add(stage);
                 });
 
@@ -5821,7 +5837,7 @@
                         score,
                         reason: score ? '' : getPendingResultReason(dateObj, 3, 'PDC'),
                         competition,
-                        stage: attributes.stage?.name || '',
+                        stage: isWkFixture(attributes) ? (window.SPORT_OP_TV_WK.roundName(attributes.stage?.name || '') || attributes.stage?.name || '') : (attributes.stage?.name || ''),
                         location,
                         source: 'PDC',
                         verified: true
@@ -5891,8 +5907,8 @@
                 const attributes = fixture.attributes || fixture;
                 return { attributes: {
                     ...pick(attributes, ['name', 'status', 'startDate', 'startTime', 'tournamentID', 'tournamentStageID', 'participant1Score', 'participant2Score']),
-                    participant1: pick(attributes.participant1, ['firstName', 'lastName', 'nickname']),
-                    participant2: pick(attributes.participant2, ['firstName', 'lastName', 'nickname']),
+                    participant1: pick(attributes.participant1, ['firstName', 'lastName', 'nickname', 'countryCode']),
+                    participant2: pick(attributes.participant2, ['firstName', 'lastName', 'nickname', 'countryCode']),
                     stage: pick(attributes.stage, ['name']),
                     tournament: pick(attributes.tournament, ['name', 'venue', 'city'])
                 } };
@@ -6605,6 +6621,16 @@
 
             let html = '';
 
+            // WK Darts: overzicht met rondes en Nederlanders boven het dagprogramma.
+            if (currentSportFilter === 'darts' && globalThis.SPORT_OP_TV_WK) {
+                html += globalThis.SPORT_OP_TV_WK.renderOverview({
+                    fixtures: cachedData.dartsFixtures || readDartsSnapshots() || [],
+                    todayKey: getLocalDateKey(today),
+                    open: localStorage.getItem('wkDartsDutchOpen') === '1',
+                    availableDates: sortedDates
+                });
+            }
+
             sortedDates.forEach(dateKey => {
                 const events = eventsByDate[dateKey];
                 const eventDate = new Date(dateKey + 'T12:00:00');
@@ -7036,6 +7062,27 @@
         }
 
         // Setup darts accordion click handlers
+        // WK-overzicht: tik op een ronde of partij = naar die dag; open/dicht onthouden.
+        document.getElementById('events-container').addEventListener('click', event => {
+            const target = event.target.closest('[data-wk-date]');
+            if (!target || target.disabled) return;
+            chooseGuideDate(target.dataset.wkDate);
+            // Staat de lijst Nederlanders open, dan het dagprogramma in beeld brengen.
+            if (target.classList.contains('wk-row')) {
+                setTimeout(() => {
+                    const section = document.querySelector('.day-section.current-guide-day');
+                    if (!section) return;
+                    const barBottom = document.querySelector('.guide-date-bar')?.getBoundingClientRect().bottom || 0;
+                    window.scrollTo({ top: Math.max(0, section.getBoundingClientRect().top + window.pageYOffset - barBottom - 8), behavior: 'auto' });
+                }, 60);
+            }
+        });
+        document.getElementById('events-container').addEventListener('toggle', event => {
+            if (event.target.id === 'wk-dutch') {
+                try { localStorage.setItem('wkDartsDutchOpen', event.target.open ? '1' : '0'); } catch (_) { /* Zonder opslag werkt het ook. */ }
+            }
+        }, true);
+
         function setupDartsAccordion() {
             document.querySelectorAll('.darts-expandable').forEach(row => {
                 if (row.dataset.accordionBound) return;
@@ -7384,10 +7431,10 @@
         // op verzoek van de gebruiker; zo springt of knippert de agenda niet
         // tijdens lezen en lijkt de app niet spontaan te herstarten.
     </script>
-    <script src="standings-config.js?v=3.21.0" defer></script>
-    <script src="standings-menu.js?v=3.21.0" defer></script>
-    <script src="release-notes.js?v=3.21.0" defer></script>
-    <script src="app-update.js?v=3.21.0" defer></script>
+    <script src="standings-config.js?v=3.22.0" defer></script>
+    <script src="standings-menu.js?v=3.22.0" defer></script>
+    <script src="release-notes.js?v=3.22.0" defer></script>
+    <script src="app-update.js?v=3.22.0" defer></script>
 </body>
 </html>
 

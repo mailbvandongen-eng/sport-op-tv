@@ -1,0 +1,74 @@
+/* WK Darts-overzicht (wk-darts.js) */
+.wk-overview {
+    margin: 12px 0 16px;
+    padding: 14px 14px 10px;
+    border: 1px solid var(--card-border);
+    border-left: 4px solid var(--darts);
+    border-radius: var(--radius);
+    background: var(--card-bg);
+    box-shadow: var(--shadow);
+}
+.wk-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.wk-title { margin: 0; font-size: 1.15rem; line-height: 1.25; font-weight: 800; color: var(--text); }
+.wk-sub { margin: 2px 0 0; font-size: 0.85rem; color: var(--text-secondary); }
+.wk-channel {
+    flex: none; padding: 4px 10px; border-radius: 999px;
+    background: var(--darts); color: #fff; font-weight: 800; font-size: 0.8rem; letter-spacing: 0.02em;
+}
+.wk-rounds {
+    display: flex; gap: 8px; margin: 12px -14px 4px; padding: 0 14px 6px;
+    overflow-x: auto; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+}
+.wk-rounds::-webkit-scrollbar { display: none; }
+.wk-chip {
+    flex: none; scroll-snap-align: start; min-height: 48px; min-width: 88px; padding: 6px 12px;
+    display: flex; flex-direction: column; align-items: flex-start; justify-content: center;
+    border: 1px solid var(--card-border); border-radius: 10px; background: var(--bg-secondary);
+    color: var(--text); font: inherit; text-align: left; cursor: pointer;
+}
+.wk-chip:disabled { cursor: default; }
+.wk-chip-name { font-weight: 700; font-size: 0.85rem; line-height: 1.2; white-space: nowrap; }
+.wk-chip-date { font-size: 0.75rem; line-height: 1.3; color: var(--text-secondary); white-space: nowrap; }
+.wk-chip.wk-done { opacity: 0.55; }
+.wk-chip.wk-now { border-color: var(--darts); background: var(--darts); color: #fff; opacity: 1; }
+.wk-chip.wk-now .wk-chip-date { color: rgba(255, 255, 255, 0.9); }
+.wk-chip:focus-visible, .wk-row:focus-visible, .wk-dutch summary:focus-visible { outline: 2px solid var(--darts); outline-offset: 2px; }
+
+.wk-dutch { margin-top: 8px; border-top: 1px solid var(--card-border); }
+.wk-dutch summary {
+    list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    min-height: 48px; cursor: pointer; font-weight: 700; color: var(--text);
+}
+.wk-dutch summary::-webkit-details-marker { display: none; }
+.wk-dutch summary::after { content: '›'; font-size: 1.4rem; line-height: 1; color: var(--text-secondary); transition: transform 0.2s ease; }
+.wk-dutch[open] summary::after { transform: rotate(90deg); }
+.wk-dutch-title { display: inline-flex; align-items: center; gap: 8px; }
+.wk-dutch-count { margin-left: auto; font-weight: 600; font-size: 0.85rem; color: var(--darts); }
+.wk-list-title {
+    margin: 8px 0 2px; font-size: 0.75rem; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.06em; color: var(--text-secondary);
+}
+.wk-row {
+    display: block; width: 100%; min-height: 48px; padding: 8px 0; border: 0;
+    border-bottom: 1px solid var(--card-border); background: none; color: var(--text);
+    font: inherit; text-align: left; cursor: pointer;
+}
+.wk-row:last-child { border-bottom: 0; }
+.wk-when { display: flex; justify-content: space-between; gap: 8px; font-size: 0.78rem; color: var(--text-secondary); }
+.wk-round { white-space: nowrap; }
+.wk-line { display: block; margin-top: 2px; font-size: 0.95rem; line-height: 1.35; }
+.wk-side.wk-lost { color: var(--text-secondary); }
+.wk-side.wk-lost .wk-nl { color: var(--text-secondary); }
+.wk-side.wk-won { font-weight: 700; }
+.wk-tbd { color: var(--text-secondary); font-style: italic; }
+.wk-score { display: inline-block; min-width: 2.6em; text-align: center; font-weight: 800; font-variant-numeric: tabular-nums; }
+.wk-live { display: inline-block; padding: 0 6px; border-radius: 4px; background: #dc2626; color: #fff; font-size: 0.72rem; font-weight: 800; }
+.wk-dash { color: var(--text-secondary); }
+
+/* Nederlanders: vlaggetje en vet, ook in het dagprogramma. */
+.wk-nl { display: inline-flex; align-items: center; gap: 5px; font-weight: 700; color: #ea580c; }
+[data-theme="dark"] .wk-nl { color: #fb923c; }
+.wk-flag { width: 16px; height: 11px; border-radius: 2px; object-fit: cover; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15); flex: none; }
+.wk-time { display: inline-block; min-width: 4.2em; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+.darts-session-detail:has(.wk-time) { display: flex; gap: 0.4em; align-items: baseline; }
+.darts-session-detail .wk-time { flex: none; }

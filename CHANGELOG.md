@@ -1,3 +1,13 @@
+## 3.22.0 — 11 december 2026
+
+- WK Darts glashelder (verzoek Bob, na zijn tv-foto "Eerste ronde – Nederlanders"). Nieuw bestand `wk-darts.js` + `wk-darts.css`:
+  - WK-blok boven het dartsprogramma (4 dec t/m 3 jan): data, Alexandra Palace, Viaplay, en een rij rondes (1e ronde 11–19 dec t/m finale 3 jan) met de huidige ronde in oranje. Tik = naar de eerste dag van die ronde.
+  - Uitklapbare lijst Nederlanders (open/dicht onthouden in `wkDartsDutchOpen`): komende partijen met dag en ± tijd, wie door is naar de volgende ronde (tegenstander volgt), gespeelde partijen met uitslag, en "x van y nog in de race". Nederlander = `countryCode: 'NL'` uit de PDC-feed; Cor Dekker (NO) en Vicky Pruim (SE) tellen dus niet mee.
+  - Dagprogramma WK: Nederlandse rondenamen (Eerste ronde … Achtste finales), Nederlanders vet met vlaggetje, "±" voor de tijd, sessietijden 13:30/20:00.
+  - PDC-partijen met een voorlopige datum (latere rondes staan allemaal op één tijdstip) worden niet meer als lege partijen getoond; daar staat nu het officiële sessieschema (Sky Sports/Wikipedia). Het oude vaste WK-schema klopte niet (begon op 15 dec) en is vervangen.
+- `countryCode` toegevoegd aan de slanke PDC-kopie (toestel en `data/darts-pdc.json`).
+- Test `scripts/test-wk-darts.cjs` (in `test:ui`).
+
 ## 3.21.0 — 3 december 2026
 
 - Melding bij een nieuwe versie (zoals Detect): `app-update.js` haalt bij openen, bij terugkomen (visibilitychange) en elk halfuur `release-notes.js` op zonder cache en vergelijkt de nieuwste versie met de geladen versie (`window.SPORT_OP_TV_RELEASE`). Is die nieuwer, dan krijgt de knop Meer een oranje bolletje en staat bovenaan het menu de knop "Nieuwe versie · bijwerken". Tikken herlaadt met `?bijgewerkt=` (omzeilt de HTML-cache van GitHub Pages); die parameter wordt na het laden weer uit de adresbalk gehaald. Nooit automatisch herladen.
