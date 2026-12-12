@@ -21,25 +21,35 @@
             {
               "rank": 2,
               "name": "Manchester City",
-              "played": 14,
+              "played": 15,
               "wins": 8,
-              "draws": 3,
+              "draws": 4,
               "losses": 3,
               "diff": 10,
-              "points": 27
+              "points": 28
             },
             {
               "rank": 3,
               "name": "Liverpool",
-              "played": 14,
+              "played": 15,
               "wins": 7,
-              "draws": 4,
+              "draws": 5,
               "losses": 3,
               "diff": 6,
-              "points": 25
+              "points": 26
             },
             {
               "rank": 4,
+              "name": "Brentford",
+              "played": 15,
+              "wins": 6,
+              "draws": 7,
+              "losses": 2,
+              "diff": 15,
+              "points": 25
+            },
+            {
+              "rank": 5,
               "name": "Brighton & Hove Albion",
               "played": 14,
               "wins": 7,
@@ -49,34 +59,24 @@
               "points": 24
             },
             {
-              "rank": 5,
+              "rank": 6,
               "name": "Leeds United",
-              "played": 14,
+              "played": 15,
               "wins": 6,
-              "draws": 5,
+              "draws": 6,
               "losses": 3,
               "diff": 7,
-              "points": 23
-            },
-            {
-              "rank": 6,
-              "name": "Brentford",
-              "played": 14,
-              "wins": 5,
-              "draws": 7,
-              "losses": 2,
-              "diff": 13,
-              "points": 22
+              "points": 24
             },
             {
               "rank": 7,
               "name": "Chelsea",
-              "played": 14,
+              "played": 15,
               "wins": 7,
-              "draws": 1,
+              "draws": 2,
               "losses": 6,
               "diff": 3,
-              "points": 22
+              "points": 23
             },
             {
               "rank": 8,
@@ -90,6 +90,16 @@
             },
             {
               "rank": 9,
+              "name": "Newcastle United",
+              "played": 15,
+              "wins": 6,
+              "draws": 4,
+              "losses": 5,
+              "diff": 1,
+              "points": 22
+            },
+            {
+              "rank": 10,
               "name": "Hull City",
               "played": 14,
               "wins": 5,
@@ -99,7 +109,7 @@
               "points": 21
             },
             {
-              "rank": 10,
+              "rank": 11,
               "name": "Tottenham Hotspur",
               "played": 14,
               "wins": 5,
@@ -109,22 +119,12 @@
               "points": 20
             },
             {
-              "rank": 11,
+              "rank": 12,
               "name": "Aston Villa",
               "played": 14,
               "wins": 4,
               "draws": 7,
               "losses": 3,
-              "diff": -2,
-              "points": 19
-            },
-            {
-              "rank": 12,
-              "name": "Newcastle United",
-              "played": 14,
-              "wins": 5,
-              "draws": 4,
-              "losses": 5,
               "diff": -2,
               "points": 19
             },
@@ -161,31 +161,31 @@
             {
               "rank": 16,
               "name": "Fulham",
-              "played": 14,
+              "played": 15,
               "wins": 2,
               "draws": 7,
-              "losses": 5,
-              "diff": -3,
+              "losses": 6,
+              "diff": -5,
               "points": 13
             },
             {
               "rank": 17,
-              "name": "Ipswich Town",
-              "played": 14,
-              "wins": 3,
-              "draws": 3,
-              "losses": 8,
-              "diff": -10,
-              "points": 12
-            },
-            {
-              "rank": 18,
               "name": "Sunderland",
               "played": 14,
               "wins": 3,
               "draws": 3,
               "losses": 8,
               "diff": -11,
+              "points": 12
+            },
+            {
+              "rank": 18,
+              "name": "Ipswich Town",
+              "played": 15,
+              "wins": 3,
+              "draws": 3,
+              "losses": 9,
+              "diff": -13,
               "points": 12
             },
             {
@@ -213,7 +213,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/eng.1",
-      "fetchedAt": "2026-12-12T05:48:11.555Z"
+      "fetchedAt": "2026-12-12T21:59:49.019Z"
     },
     "eredivisie": {
       "season": "2026-27 VriendenLoterij Eredivisie",
@@ -234,6 +234,16 @@
             },
             {
               "rank": 2,
+              "name": "sc Heerenveen",
+              "played": 16,
+              "wins": 10,
+              "draws": 3,
+              "losses": 3,
+              "diff": 15,
+              "points": 33
+            },
+            {
+              "rank": 3,
               "name": "Ajax",
               "played": 15,
               "wins": 9,
@@ -243,23 +253,13 @@
               "points": 32
             },
             {
-              "rank": 3,
+              "rank": 4,
               "name": "FC Twente",
               "played": 15,
               "wins": 9,
               "draws": 3,
               "losses": 3,
               "diff": 19,
-              "points": 30
-            },
-            {
-              "rank": 4,
-              "name": "sc Heerenveen",
-              "played": 15,
-              "wins": 9,
-              "draws": 3,
-              "losses": 3,
-              "diff": 12,
               "points": 30
             },
             {
@@ -285,25 +285,35 @@
             {
               "rank": 7,
               "name": "Fortuna Sittard",
-              "played": 15,
+              "played": 16,
               "wins": 6,
               "draws": 6,
-              "losses": 3,
-              "diff": 0,
+              "losses": 4,
+              "diff": -1,
               "points": 24
             },
             {
               "rank": 8,
-              "name": "Go Ahead Eagles",
+              "name": "Excelsior",
               "played": 15,
-              "wins": 5,
-              "draws": 5,
-              "losses": 5,
-              "diff": -7,
+              "wins": 6,
+              "draws": 2,
+              "losses": 7,
+              "diff": -9,
               "points": 20
             },
             {
               "rank": 9,
+              "name": "Go Ahead Eagles",
+              "played": 16,
+              "wins": 5,
+              "draws": 5,
+              "losses": 6,
+              "diff": -10,
+              "points": 20
+            },
+            {
+              "rank": 10,
               "name": "SC Cambuur Leeuwarden",
               "played": 15,
               "wins": 5,
@@ -313,17 +323,17 @@
               "points": 19
             },
             {
-              "rank": 10,
-              "name": "Excelsior",
-              "played": 14,
+              "rank": 11,
+              "name": "FC Utrecht",
+              "played": 16,
               "wins": 5,
-              "draws": 2,
-              "losses": 7,
-              "diff": -11,
-              "points": 17
+              "draws": 3,
+              "losses": 8,
+              "diff": -16,
+              "points": 18
             },
             {
-              "rank": 11,
+              "rank": 12,
               "name": "FC Groningen",
               "played": 15,
               "wins": 4,
@@ -333,7 +343,7 @@
               "points": 17
             },
             {
-              "rank": 12,
+              "rank": 13,
               "name": "N.E.C.",
               "played": 15,
               "wins": 4,
@@ -343,24 +353,14 @@
               "points": 17
             },
             {
-              "rank": 13,
+              "rank": 14,
               "name": "PEC Zwolle",
-              "played": 15,
+              "played": 16,
               "wins": 4,
               "draws": 5,
-              "losses": 6,
-              "diff": -9,
+              "losses": 7,
+              "diff": -11,
               "points": 17
-            },
-            {
-              "rank": 14,
-              "name": "FC Utrecht",
-              "played": 15,
-              "wins": 4,
-              "draws": 3,
-              "losses": 8,
-              "diff": -17,
-              "points": 15
             },
             {
               "rank": 15,
@@ -407,7 +407,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/ned.1",
-      "fetchedAt": "2026-12-12T05:48:11.519Z"
+      "fetchedAt": "2026-12-12T21:59:49.022Z"
     },
     "champions": {
       "season": "2026-27 UEFA Champions League",
@@ -781,7 +781,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.champions",
-      "fetchedAt": "2026-12-12T05:48:11.610Z"
+      "fetchedAt": "2026-12-12T21:59:49.025Z"
     },
     "europa": {
       "season": "2026-27 UEFA Europa League",
@@ -1155,7 +1155,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.europa",
-      "fetchedAt": "2026-12-12T05:48:11.636Z"
+      "fetchedAt": "2026-12-12T21:59:49.082Z"
     },
     "conference": {
       "season": "2026-27 UEFA Conference League",
@@ -1529,7 +1529,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.europa.conf",
-      "fetchedAt": "2026-12-12T05:48:11.716Z"
+      "fetchedAt": "2026-12-12T21:59:49.135Z"
     },
     "wk": {
       "season": "2026 Wereldkampioenschap",
@@ -3121,7 +3121,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/fifa.world",
-      "fetchedAt": "2026-12-12T05:48:11.784Z"
+      "fetchedAt": "2026-12-12T21:59:49.322Z"
     },
     "ek": {
       "season": "2024 UEFA Europees Kampioenschap",
@@ -3913,7 +3913,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.euro",
-      "fetchedAt": "2026-12-12T05:48:11.770Z"
+      "fetchedAt": "2026-12-12T21:59:49.393Z"
     },
     "nations": {
       "season": "2026 UEFA Nations League",
@@ -6135,7 +6135,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.nations",
-      "fetchedAt": "2026-12-12T05:48:11.811Z"
+      "fetchedAt": "2026-12-12T21:59:49.241Z"
     },
     "wk-vrouwen": {
       "season": "2027 FIFA Wereldkampioenschap Vrouwen",
@@ -6475,7 +6475,7 @@
       "matches": [
         {
           "id": "401940797",
-          "date": "2027-06-24T18:00Z",
+          "date": "2027-06-24T19:00Z",
           "round": "group-stage",
           "name": "New Zealand at Brazil",
           "home": "Brazil",
@@ -6485,7 +6485,7 @@
         },
         {
           "id": "401940796",
-          "date": "2027-06-25T18:00Z",
+          "date": "2027-06-25T16:00Z",
           "round": "group-stage",
           "name": "Denmark at Colombia",
           "home": "Colombia",
@@ -6495,7 +6495,7 @@
         },
         {
           "id": "401940763",
-          "date": "2027-06-25T18:00Z",
+          "date": "2027-06-25T19:00Z",
           "round": "group-stage",
           "name": "Morocco at England",
           "home": "England",
@@ -6524,18 +6524,18 @@
           "completed": false
         },
         {
-          "id": "401940774",
+          "id": "401940816",
           "date": "2027-06-26T18:00Z",
           "round": "group-stage",
-          "name": "China at Canada",
-          "home": "Canada",
-          "away": "China",
+          "name": "Australia at Spain",
+          "home": "Spain",
+          "away": "Australia",
           "score": null,
           "completed": false
         },
         {
           "id": "401940775",
-          "date": "2027-06-26T18:00Z",
+          "date": "2027-06-26T21:00Z",
           "round": "group-stage",
           "name": "Argentina at Malawi",
           "home": "Malawi",
@@ -6544,12 +6544,12 @@
           "completed": false
         },
         {
-          "id": "401940816",
-          "date": "2027-06-26T18:00Z",
+          "id": "401940774",
+          "date": "2027-06-27T00:00Z",
           "round": "group-stage",
-          "name": "Australia at Spain",
-          "home": "Spain",
-          "away": "Australia",
+          "name": "China at Canada",
+          "home": "Canada",
+          "away": "China",
           "score": null,
           "completed": false
         },
@@ -6564,18 +6564,8 @@
           "completed": false
         },
         {
-          "id": "401940826",
-          "date": "2027-06-27T18:00Z",
-          "round": "group-stage",
-          "name": "Jamaica at Cameroon",
-          "home": "Cameroon",
-          "away": "Jamaica",
-          "score": null,
-          "completed": false
-        },
-        {
           "id": "401940827",
-          "date": "2027-06-27T18:00Z",
+          "date": "2027-06-27T18:30Z",
           "round": "group-stage",
           "name": "Iceland at France",
           "home": "France",
@@ -6584,22 +6574,22 @@
           "completed": false
         },
         {
-          "id": "401940805",
-          "date": "2027-06-27T18:00Z",
+          "id": "401940826",
+          "date": "2027-06-27T21:00Z",
           "round": "group-stage",
-          "name": "Norway at South Korea",
-          "home": "South Korea",
-          "away": "Norway",
+          "name": "Jamaica at Cameroon",
+          "home": "Cameroon",
+          "away": "Jamaica",
           "score": null,
           "completed": false
         },
         {
-          "id": "401940825",
-          "date": "2027-06-28T18:00Z",
+          "id": "401940805",
+          "date": "2027-06-28T00:00Z",
           "round": "group-stage",
-          "name": "Mexico at Japan",
-          "home": "Japan",
-          "away": "Mexico",
+          "name": "Norway at South Korea",
+          "home": "South Korea",
+          "away": "Norway",
           "score": null,
           "completed": false
         },
@@ -6614,8 +6604,18 @@
           "completed": false
         },
         {
+          "id": "401940825",
+          "date": "2027-06-28T21:00Z",
+          "round": "group-stage",
+          "name": "Mexico at Japan",
+          "home": "Japan",
+          "away": "Mexico",
+          "score": null,
+          "completed": false
+        },
+        {
           "id": "401940840",
-          "date": "2027-06-28T18:00Z",
+          "date": "2027-06-29T00:00Z",
           "round": "group-stage",
           "name": "Philippines at United States",
           "home": "United States",
@@ -6634,22 +6634,22 @@
           "completed": false
         },
         {
-          "id": "401940795",
-          "date": "2027-06-29T18:00Z",
-          "round": "group-stage",
-          "name": "North Korea at Brazil",
-          "home": "Brazil",
-          "away": "North Korea",
-          "score": null,
-          "completed": false
-        },
-        {
           "id": "401940815",
-          "date": "2027-06-29T18:00Z",
+          "date": "2027-06-29T19:00Z",
           "round": "group-stage",
           "name": "Sweden at Republic of Ireland",
           "home": "Republic of Ireland",
           "away": "Sweden",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940795",
+          "date": "2027-06-29T23:00Z",
+          "round": "group-stage",
+          "name": "North Korea at Brazil",
+          "home": "Brazil",
+          "away": "North Korea",
           "score": null,
           "completed": false
         },
@@ -6665,7 +6665,7 @@
         },
         {
           "id": "401940761",
-          "date": "2027-06-30T18:00Z",
+          "date": "2027-06-30T21:00Z",
           "round": "group-stage",
           "name": "Colombia at England",
           "home": "England",
@@ -6674,18 +6674,8 @@
           "completed": false
         },
         {
-          "id": "401940800",
-          "date": "2027-06-30T18:00Z",
-          "round": "group-stage",
-          "name": "Malawi at Spain",
-          "home": "Spain",
-          "away": "Malawi",
-          "score": null,
-          "completed": false
-        },
-        {
           "id": "401940798",
-          "date": "2027-07-01T18:00Z",
+          "date": "2027-07-01T00:00Z",
           "round": "group-stage",
           "name": "Australia at Argentina",
           "home": "Argentina",
@@ -6694,8 +6684,18 @@
           "completed": false
         },
         {
+          "id": "401940800",
+          "date": "2027-07-01T17:00Z",
+          "round": "group-stage",
+          "name": "Malawi at Spain",
+          "home": "Spain",
+          "away": "Malawi",
+          "score": null,
+          "completed": false
+        },
+        {
           "id": "401940799",
-          "date": "2027-07-01T18:00Z",
+          "date": "2027-07-01T20:00Z",
           "round": "group-stage",
           "name": "Italy at Canada",
           "home": "Canada",
@@ -6714,18 +6714,18 @@
           "completed": false
         },
         {
-          "id": "401940823",
-          "date": "2027-07-02T18:00Z",
+          "id": "401940820",
+          "date": "2027-07-02T16:00Z",
           "round": "group-stage",
-          "name": "Cameroon at France",
-          "home": "France",
-          "away": "Cameroon",
+          "name": "Iceland at Jamaica",
+          "home": "Jamaica",
+          "away": "Iceland",
           "score": null,
           "completed": false
         },
         {
           "id": "401940804",
-          "date": "2027-07-02T18:00Z",
+          "date": "2027-07-02T19:00Z",
           "round": "group-stage",
           "name": "South Korea at Germany",
           "home": "Germany",
@@ -6745,7 +6745,7 @@
         },
         {
           "id": "401940803",
-          "date": "2027-07-03T18:00Z",
+          "date": "2027-07-03T16:00Z",
           "round": "group-stage",
           "name": "Mexico at Algeria",
           "home": "Algeria",
@@ -6754,18 +6754,18 @@
           "completed": false
         },
         {
-          "id": "401940820",
-          "date": "2027-07-03T18:00Z",
+          "id": "401940823",
+          "date": "2027-07-03T19:00Z",
           "round": "group-stage",
-          "name": "Iceland at Jamaica",
-          "home": "Jamaica",
-          "away": "Iceland",
+          "name": "Cameroon at France",
+          "home": "France",
+          "away": "Cameroon",
           "score": null,
           "completed": false
         },
         {
           "id": "401940821",
-          "date": "2027-07-03T18:00Z",
+          "date": "2027-07-03T23:00Z",
           "round": "group-stage",
           "name": "Netherlands at Japan",
           "home": "Japan",
@@ -6774,18 +6774,8 @@
           "completed": false
         },
         {
-          "id": "401940760",
-          "date": "2027-07-04T18:00Z",
-          "round": "group-stage",
-          "name": "North Korea at New Zealand",
-          "home": "New Zealand",
-          "away": "North Korea",
-          "score": null,
-          "completed": false
-        },
-        {
           "id": "401940814",
-          "date": "2027-07-04T18:00Z",
+          "date": "2027-07-04T16:00Z",
           "round": "group-stage",
           "name": "Philippines at Sweden",
           "home": "Sweden",
@@ -6795,11 +6785,21 @@
         },
         {
           "id": "401940839",
-          "date": "2027-07-04T18:00Z",
+          "date": "2027-07-04T19:00Z",
           "round": "group-stage",
           "name": "Republic of Ireland at United States",
           "home": "United States",
           "away": "Republic of Ireland",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940760",
+          "date": "2027-07-04T22:00Z",
+          "round": "group-stage",
+          "name": "North Korea at New Zealand",
+          "home": "New Zealand",
+          "away": "North Korea",
           "score": null,
           "completed": false
         },
@@ -6815,7 +6815,7 @@
         },
         {
           "id": "401940768",
-          "date": "2027-07-05T18:00Z",
+          "date": "2027-07-05T19:00Z",
           "round": "group-stage",
           "name": "England at Denmark",
           "home": "Denmark",
@@ -6825,7 +6825,7 @@
         },
         {
           "id": "401940767",
-          "date": "2027-07-05T18:00Z",
+          "date": "2027-07-05T19:00Z",
           "round": "group-stage",
           "name": "Colombia at Morocco",
           "home": "Morocco",
@@ -6855,7 +6855,7 @@
         },
         {
           "id": "401940765",
-          "date": "2027-07-06T18:00Z",
+          "date": "2027-07-06T23:00Z",
           "round": "group-stage",
           "name": "Italy at China",
           "home": "China",
@@ -6874,6 +6874,16 @@
           "completed": false
         },
         {
+          "id": "401940819",
+          "date": "2027-07-07T17:00Z",
+          "round": "group-stage",
+          "name": "Germany at Norway",
+          "home": "Norway",
+          "away": "Germany",
+          "score": null,
+          "completed": false
+        },
+        {
           "id": "401940818",
           "date": "2027-07-07T17:00Z",
           "round": "group-stage",
@@ -6885,7 +6895,7 @@
         },
         {
           "id": "401940817",
-          "date": "2027-07-07T18:00Z",
+          "date": "2027-07-07T20:00Z",
           "round": "group-stage",
           "name": "Cameroon at Iceland",
           "home": "Iceland",
@@ -6895,7 +6905,7 @@
         },
         {
           "id": "401940802",
-          "date": "2027-07-07T18:00Z",
+          "date": "2027-07-07T20:00Z",
           "round": "group-stage",
           "name": "France at Jamaica",
           "home": "Jamaica",
@@ -6904,18 +6914,8 @@
           "completed": false
         },
         {
-          "id": "401940819",
-          "date": "2027-07-07T18:00Z",
-          "round": "group-stage",
-          "name": "Germany at Norway",
-          "home": "Norway",
-          "away": "Germany",
-          "score": null,
-          "completed": false
-        },
-        {
           "id": "401940801",
-          "date": "2027-07-08T18:00Z",
+          "date": "2027-07-08T19:00Z",
           "round": "group-stage",
           "name": "Japan at Algeria",
           "home": "Algeria",
@@ -6925,7 +6925,7 @@
         },
         {
           "id": "401940837",
-          "date": "2027-07-08T18:00Z",
+          "date": "2027-07-08T19:00Z",
           "round": "group-stage",
           "name": "Netherlands at Mexico",
           "home": "Mexico",
@@ -6935,7 +6935,7 @@
         },
         {
           "id": "401940838",
-          "date": "2027-07-08T18:00Z",
+          "date": "2027-07-09T00:00Z",
           "round": "group-stage",
           "name": "Republic of Ireland at Philippines",
           "home": "Philippines",
@@ -6945,7 +6945,7 @@
         },
         {
           "id": "401940813",
-          "date": "2027-07-08T18:00Z",
+          "date": "2027-07-09T00:00Z",
           "round": "group-stage",
           "name": "United States at Sweden",
           "home": "Sweden",
@@ -6955,7 +6955,7 @@
         },
         {
           "id": "401940811",
-          "date": "2027-07-10T18:00Z",
+          "date": "2027-07-10T19:00Z",
           "round": "round-of-16",
           "name": "TBD Away at TBD Home",
           "home": "TBD Home",
@@ -6975,7 +6975,7 @@
         },
         {
           "id": "401940836",
-          "date": "2027-07-11T18:00Z",
+          "date": "2027-07-11T16:00Z",
           "round": "round-of-16",
           "name": "TBD Away at TBD Home",
           "home": "TBD Home",
@@ -6995,16 +6995,6 @@
         },
         {
           "id": "401940809",
-          "date": "2027-07-12T18:00Z",
-          "round": "round-of-16",
-          "name": "TBD Away at TBD Home",
-          "home": "TBD Home",
-          "away": "TBD Away",
-          "score": null,
-          "completed": false
-        },
-        {
-          "id": "401940835",
           "date": "2027-07-12T19:00Z",
           "round": "round-of-16",
           "name": "TBD Away at TBD Home",
@@ -7014,8 +7004,8 @@
           "completed": false
         },
         {
-          "id": "401940833",
-          "date": "2027-07-13T17:00Z",
+          "id": "401940835",
+          "date": "2027-07-12T23:00Z",
           "round": "round-of-16",
           "name": "TBD Away at TBD Home",
           "home": "TBD Home",
@@ -7025,7 +7015,7 @@
         },
         {
           "id": "401940834",
-          "date": "2027-07-13T18:00Z",
+          "date": "2027-07-13T17:00Z",
           "round": "round-of-16",
           "name": "TBD Away at TBD Home",
           "home": "TBD Home",
@@ -7034,9 +7024,9 @@
           "completed": false
         },
         {
-          "id": "401940832",
-          "date": "2027-07-16T18:00Z",
-          "round": "quarterfinals",
+          "id": "401940833",
+          "date": "2027-07-13T21:00Z",
+          "round": "round-of-16",
           "name": "TBD Away at TBD Home",
           "home": "TBD Home",
           "away": "TBD Away",
@@ -7046,6 +7036,16 @@
         {
           "id": "401940831",
           "date": "2027-07-16T19:00Z",
+          "round": "quarterfinals",
+          "name": "TBD Away at TBD Home",
+          "home": "TBD Home",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940832",
+          "date": "2027-07-16T23:00Z",
           "round": "quarterfinals",
           "name": "TBD Away at TBD Home",
           "home": "TBD Home",
@@ -7065,7 +7065,7 @@
         },
         {
           "id": "401940830",
-          "date": "2027-07-17T18:00Z",
+          "date": "2027-07-17T20:00Z",
           "round": "quarterfinals",
           "name": "TBD Away at TBD Home",
           "home": "TBD Home",
@@ -7117,7 +7117,7 @@
       "archived": false,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/fifa.wwc",
-      "fetchedAt": "2026-12-12T05:48:11.923Z"
+      "fetchedAt": "2026-12-12T21:59:49.562Z"
     },
     "nations-vrouwen": {
       "season": "2027 UEFA Women's Nations League",
@@ -9299,7 +9299,7 @@
       "archived": false,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.w.nations",
-      "fetchedAt": "2026-12-12T05:48:11.937Z"
+      "fetchedAt": "2026-12-12T21:59:50.213Z"
     },
     "ek-vrouwen": {
       "season": "2025 Europees Kampioenschap Voetbal Vrouwen",
@@ -9801,7 +9801,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.weuro",
-      "fetchedAt": "2026-12-12T05:48:11.906Z"
+      "fetchedAt": "2026-12-12T21:59:50.165Z"
     },
     "f1-drivers": {
       "season": "2026",
@@ -10154,7 +10154,7 @@
       ],
       "source": "Jolpica",
       "sourceUrl": "https://api.jolpi.ca/ergast/f1/current/driverStandings.json",
-      "fetchedAt": "2026-12-12T05:48:11.910Z"
+      "fetchedAt": "2026-12-12T21:59:49.731Z"
     },
     "f1-constructors": {
       "season": "2026",
@@ -10409,7 +10409,7 @@
       ],
       "source": "Jolpica",
       "sourceUrl": "https://api.jolpi.ca/ergast/f1/current/constructorStandings.json",
-      "fetchedAt": "2026-12-12T05:48:12.060Z"
+      "fetchedAt": "2026-12-12T21:59:50.266Z"
     },
     "darts-premier": {
       "season": "2026",
@@ -10498,7 +10498,7 @@
       "archived": true,
       "source": "Mastercaller",
       "sourceUrl": "https://mastercaller.nl/toernooien/premier-league/2026/stand",
-      "fetchedAt": "2026-12-12T05:48:13.098Z"
+      "fetchedAt": "2026-12-12T21:59:51.297Z"
     },
     "darts-merit": {
       "season": "2026",
@@ -11660,7 +11660,7 @@
       "archived": false,
       "source": "Darts Rankings",
       "sourceUrl": "https://www.dartsrankings.com/lastranking",
-      "fetchedAt": "2026-12-12T05:48:12.853Z"
+      "fetchedAt": "2026-12-12T21:59:51.165Z"
     },
     "motogp-riders": {
       "season": "2026",
@@ -11875,7 +11875,7 @@
       "archived": false,
       "source": "MotoGP",
       "sourceUrl": "https://stats.motogp.com/en/world-standing",
-      "fetchedAt": "2026-12-12T05:48:13.240Z"
+      "fetchedAt": "2026-12-12T21:59:51.440Z"
     },
     "handbal-men": {
       "season": "2026/27",
@@ -12287,7 +12287,7 @@
       "archived": false,
       "source": "EHF",
       "sourceUrl": "https://ehfcl.eurohandball.com/men/2026-27/standings/",
-      "fetchedAt": "2026-12-12T05:48:14.348Z"
+      "fetchedAt": "2026-12-12T21:59:53.086Z"
     },
     "handbal-women": {
       "season": "2026/27",
@@ -12469,7 +12469,7 @@
       "archived": false,
       "source": "EHF",
       "sourceUrl": "https://ehfcl.eurohandball.com/women/2026-27/standings/",
-      "fetchedAt": "2026-12-12T05:48:15.961Z"
+      "fetchedAt": "2026-12-12T21:59:54.489Z"
     },
     "handbal-euro-men": {
       "season": "2026",
@@ -12881,7 +12881,7 @@
       "archived": true,
       "source": "EHF",
       "sourceUrl": "https://ehfeuro.eurohandball.com/men/2026/standings/Xg2Ubz1_S9dxy0p0unxCBg/final-tournament/",
-      "fetchedAt": "2026-12-12T05:48:14.602Z"
+      "fetchedAt": "2026-12-12T21:59:53.295Z"
     },
     "handbal-euro-women": {
       "season": "2024",
@@ -13293,7 +13293,7 @@
       "archived": true,
       "source": "EHF",
       "sourceUrl": "https://ehfeuro.eurohandball.com/women/2024/standings/R-saEwRJFutIKedhnRuDpg/FinalTournament/",
-      "fetchedAt": "2026-12-12T05:48:15.217Z"
+      "fetchedAt": "2026-12-12T21:59:53.722Z"
     },
     "handbal-world-men": {
       "season": "2025",
@@ -13470,7 +13470,7 @@
       "archived": true,
       "source": "IHF",
       "sourceUrl": "https://www.ihf.info/media-center/events/29th-ihf-mens-world-championship",
-      "fetchedAt": "2026-12-12T05:48:14.768Z"
+      "fetchedAt": "2026-12-12T21:59:53.376Z"
     },
     "handbal-world-women": {
       "season": "2025",
@@ -13647,7 +13647,7 @@
       "archived": true,
       "source": "IHF",
       "sourceUrl": "https://www.ihf.info/index.php/media-center/events/27th-ihf-womens-world-championship",
-      "fetchedAt": "2026-12-12T05:48:15.770Z"
+      "fetchedAt": "2026-12-12T21:59:54.541Z"
     }
   }
 }
