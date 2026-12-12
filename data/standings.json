@@ -213,7 +213,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/eng.1",
-      "fetchedAt": "2026-12-11T09:10:20.957Z"
+      "fetchedAt": "2026-12-12T05:48:11.555Z"
     },
     "eredivisie": {
       "season": "2026-27 VriendenLoterij Eredivisie",
@@ -407,7 +407,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/ned.1",
-      "fetchedAt": "2026-12-11T09:10:20.931Z"
+      "fetchedAt": "2026-12-12T05:48:11.519Z"
     },
     "champions": {
       "season": "2026-27 UEFA Champions League",
@@ -781,7 +781,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.champions",
-      "fetchedAt": "2026-12-11T09:10:21.012Z"
+      "fetchedAt": "2026-12-12T05:48:11.610Z"
     },
     "europa": {
       "season": "2026-27 UEFA Europa League",
@@ -1155,7 +1155,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.europa",
-      "fetchedAt": "2026-12-11T09:10:20.994Z"
+      "fetchedAt": "2026-12-12T05:48:11.636Z"
     },
     "conference": {
       "season": "2026-27 UEFA Conference League",
@@ -1529,7 +1529,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.europa.conf",
-      "fetchedAt": "2026-12-11T09:10:21.072Z"
+      "fetchedAt": "2026-12-12T05:48:11.716Z"
     },
     "wk": {
       "season": "2026 Wereldkampioenschap",
@@ -3121,7 +3121,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/fifa.world",
-      "fetchedAt": "2026-12-11T09:10:21.344Z"
+      "fetchedAt": "2026-12-12T05:48:11.784Z"
     },
     "ek": {
       "season": "2024 UEFA Europees Kampioenschap",
@@ -3913,7 +3913,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.euro",
-      "fetchedAt": "2026-12-11T09:10:21.177Z"
+      "fetchedAt": "2026-12-12T05:48:11.770Z"
     },
     "nations": {
       "season": "2026 UEFA Nations League",
@@ -6135,54 +6135,44 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.nations",
-      "fetchedAt": "2026-12-11T09:10:21.227Z"
+      "fetchedAt": "2026-12-12T05:48:11.811Z"
     },
     "wk-vrouwen": {
-      "season": "2023 FIFA Wereldkampioenschap Vrouwen",
-      "year": 2023,
+      "season": "2027 FIFA Wereldkampioenschap Vrouwen",
+      "year": 2027,
       "groups": [
         {
           "name": "Groep A",
           "rows": [
             {
               "rank": 1,
-              "name": "Zwitserland",
-              "played": 3,
-              "wins": 1,
-              "draws": 2,
+              "name": "Brazilië",
+              "played": 0,
+              "wins": 0,
+              "draws": 0,
               "losses": 0,
-              "diff": 2,
-              "points": 5
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 2,
-              "name": "Noorwegen",
-              "played": 3,
-              "wins": 1,
-              "draws": 1,
-              "losses": 1,
-              "diff": 5,
-              "points": 4
+              "name": "North Korea",
+              "played": 0,
+              "wins": 0,
+              "draws": 0,
+              "losses": 0,
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 3,
               "name": "Nieuw Zeeland",
-              "played": 3,
-              "wins": 1,
-              "draws": 1,
-              "losses": 1,
-              "diff": 0,
-              "points": 4
-            },
-            {
-              "rank": 4,
-              "name": "Philippines",
-              "played": 3,
-              "wins": 1,
+              "played": 0,
+              "wins": 0,
               "draws": 0,
-              "losses": 2,
-              "diff": -7,
-              "points": 3
+              "losses": 0,
+              "diff": 0,
+              "points": 0
             }
           ]
         },
@@ -6191,43 +6181,43 @@
           "rows": [
             {
               "rank": 1,
-              "name": "Australië",
-              "played": 3,
-              "wins": 2,
+              "name": "Colombia",
+              "played": 0,
+              "wins": 0,
               "draws": 0,
-              "losses": 1,
-              "diff": 4,
-              "points": 6
+              "losses": 0,
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 2,
-              "name": "Nigeria",
-              "played": 3,
-              "wins": 1,
-              "draws": 2,
+              "name": "Denemarken",
+              "played": 0,
+              "wins": 0,
+              "draws": 0,
               "losses": 0,
-              "diff": 1,
-              "points": 5
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 3,
-              "name": "Canada",
-              "played": 3,
-              "wins": 1,
-              "draws": 1,
-              "losses": 1,
-              "diff": -3,
-              "points": 4
+              "name": "Engeland",
+              "played": 0,
+              "wins": 0,
+              "draws": 0,
+              "losses": 0,
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 4,
-              "name": "Republic of Ireland",
-              "played": 3,
+              "name": "Morocco",
+              "played": 0,
               "wins": 0,
-              "draws": 1,
-              "losses": 2,
-              "diff": -2,
-              "points": 1
+              "draws": 0,
+              "losses": 0,
+              "diff": 0,
+              "points": 0
             }
           ]
         },
@@ -6236,42 +6226,42 @@
           "rows": [
             {
               "rank": 1,
-              "name": "Japan",
-              "played": 3,
-              "wins": 3,
+              "name": "Argentina",
+              "played": 0,
+              "wins": 0,
               "draws": 0,
               "losses": 0,
-              "diff": 11,
-              "points": 9
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 2,
-              "name": "Spanje",
-              "played": 3,
-              "wins": 2,
+              "name": "Australië",
+              "played": 0,
+              "wins": 0,
               "draws": 0,
-              "losses": 1,
-              "diff": 4,
-              "points": 6
+              "losses": 0,
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 3,
-              "name": "Zambia",
-              "played": 3,
-              "wins": 1,
+              "name": "Malawi",
+              "played": 0,
+              "wins": 0,
               "draws": 0,
-              "losses": 2,
-              "diff": -8,
-              "points": 3
+              "losses": 0,
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 4,
-              "name": "Costa Rica",
-              "played": 3,
+              "name": "Spanje",
+              "played": 0,
               "wins": 0,
               "draws": 0,
-              "losses": 3,
-              "diff": -7,
+              "losses": 0,
+              "diff": 0,
               "points": 0
             }
           ]
@@ -6281,42 +6271,32 @@
           "rows": [
             {
               "rank": 1,
-              "name": "Engeland",
-              "played": 3,
-              "wins": 3,
+              "name": "Canada",
+              "played": 0,
+              "wins": 0,
               "draws": 0,
               "losses": 0,
-              "diff": 7,
-              "points": 9
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 2,
-              "name": "Denemarken",
-              "played": 3,
-              "wins": 2,
+              "name": "China",
+              "played": 0,
+              "wins": 0,
               "draws": 0,
-              "losses": 1,
-              "diff": 2,
-              "points": 6
+              "losses": 0,
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 3,
-              "name": "China",
-              "played": 3,
-              "wins": 1,
-              "draws": 0,
-              "losses": 2,
-              "diff": -5,
-              "points": 3
-            },
-            {
-              "rank": 4,
-              "name": "Haiti",
-              "played": 3,
+              "name": "Italië",
+              "played": 0,
               "wins": 0,
               "draws": 0,
-              "losses": 3,
-              "diff": -4,
+              "losses": 0,
+              "diff": 0,
               "points": 0
             }
           ]
@@ -6326,42 +6306,32 @@
           "rows": [
             {
               "rank": 1,
-              "name": "Nederland",
-              "played": 3,
-              "wins": 2,
-              "draws": 1,
+              "name": "Duitsland",
+              "played": 0,
+              "wins": 0,
+              "draws": 0,
               "losses": 0,
-              "diff": 8,
-              "points": 7
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 2,
-              "name": "Verenigde Staten",
-              "played": 3,
-              "wins": 1,
-              "draws": 2,
+              "name": "South Korea",
+              "played": 0,
+              "wins": 0,
+              "draws": 0,
               "losses": 0,
-              "diff": 3,
-              "points": 5
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 3,
-              "name": "Portugal",
-              "played": 3,
-              "wins": 1,
-              "draws": 1,
-              "losses": 1,
-              "diff": 1,
-              "points": 4
-            },
-            {
-              "rank": 4,
-              "name": "Vietnam",
-              "played": 3,
+              "name": "Noorwegen",
+              "played": 0,
               "wins": 0,
               "draws": 0,
-              "losses": 3,
-              "diff": -12,
+              "losses": 0,
+              "diff": 0,
               "points": 0
             }
           ]
@@ -6371,42 +6341,42 @@
           "rows": [
             {
               "rank": 1,
-              "name": "Frankrijk",
-              "played": 3,
-              "wins": 2,
-              "draws": 1,
+              "name": "Cameroon",
+              "played": 0,
+              "wins": 0,
+              "draws": 0,
               "losses": 0,
-              "diff": 4,
-              "points": 7
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 2,
-              "name": "Jamaica",
-              "played": 3,
-              "wins": 1,
-              "draws": 2,
+              "name": "Frankrijk",
+              "played": 0,
+              "wins": 0,
+              "draws": 0,
               "losses": 0,
-              "diff": 1,
-              "points": 5
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 3,
-              "name": "Brazilië",
-              "played": 3,
-              "wins": 1,
-              "draws": 1,
-              "losses": 1,
-              "diff": 3,
-              "points": 4
+              "name": "IJsland",
+              "played": 0,
+              "wins": 0,
+              "draws": 0,
+              "losses": 0,
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 4,
-              "name": "Panama",
-              "played": 3,
+              "name": "Jamaica",
+              "played": 0,
               "wins": 0,
               "draws": 0,
-              "losses": 3,
-              "diff": -8,
+              "losses": 0,
+              "diff": 0,
               "points": 0
             }
           ]
@@ -6416,43 +6386,43 @@
           "rows": [
             {
               "rank": 1,
-              "name": "Zweden",
-              "played": 3,
-              "wins": 3,
+              "name": "Algeria",
+              "played": 0,
+              "wins": 0,
               "draws": 0,
               "losses": 0,
-              "diff": 8,
-              "points": 9
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 2,
-              "name": "South Africa",
-              "played": 3,
-              "wins": 1,
-              "draws": 1,
-              "losses": 1,
+              "name": "Japan",
+              "played": 0,
+              "wins": 0,
+              "draws": 0,
+              "losses": 0,
               "diff": 0,
-              "points": 4
+              "points": 0
             },
             {
               "rank": 3,
-              "name": "Italië",
-              "played": 3,
-              "wins": 1,
+              "name": "Mexico",
+              "played": 0,
+              "wins": 0,
               "draws": 0,
-              "losses": 2,
-              "diff": -5,
-              "points": 3
+              "losses": 0,
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 4,
-              "name": "Argentina",
-              "played": 3,
+              "name": "Nederland",
+              "played": 0,
               "wins": 0,
-              "draws": 1,
-              "losses": 2,
-              "diff": -3,
-              "points": 1
+              "draws": 0,
+              "losses": 0,
+              "diff": 0,
+              "points": 0
             }
           ]
         },
@@ -6461,693 +6431,693 @@
           "rows": [
             {
               "rank": 1,
-              "name": "Colombia",
-              "played": 3,
-              "wins": 2,
+              "name": "Philippines",
+              "played": 0,
+              "wins": 0,
               "draws": 0,
-              "losses": 1,
-              "diff": 2,
-              "points": 6
+              "losses": 0,
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 2,
-              "name": "Morocco",
-              "played": 3,
-              "wins": 2,
+              "name": "Republic of Ireland",
+              "played": 0,
+              "wins": 0,
               "draws": 0,
-              "losses": 1,
-              "diff": -4,
-              "points": 6
+              "losses": 0,
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 3,
-              "name": "Duitsland",
-              "played": 3,
-              "wins": 1,
-              "draws": 1,
-              "losses": 1,
-              "diff": 5,
-              "points": 4
+              "name": "Zweden",
+              "played": 0,
+              "wins": 0,
+              "draws": 0,
+              "losses": 0,
+              "diff": 0,
+              "points": 0
             },
             {
               "rank": 4,
-              "name": "South Korea",
-              "played": 3,
+              "name": "Verenigde Staten",
+              "played": 0,
               "wins": 0,
-              "draws": 1,
-              "losses": 2,
-              "diff": -3,
-              "points": 1
+              "draws": 0,
+              "losses": 0,
+              "diff": 0,
+              "points": 0
             }
           ]
         }
       ],
       "matches": [
         {
-          "id": "622584",
-          "date": "2023-07-20T07:00Z",
+          "id": "401940797",
+          "date": "2027-06-24T18:00Z",
           "round": "group-stage",
-          "name": "Norway at New Zealand",
-          "home": "New Zealand",
-          "away": "Norway",
-          "score": "1 – 0",
-          "completed": true
-        },
-        {
-          "id": "622585",
-          "date": "2023-07-20T10:00Z",
-          "round": "group-stage",
-          "name": "Republic of Ireland at Australia",
-          "home": "Australia",
-          "away": "Republic of Ireland",
-          "score": "1 – 0",
-          "completed": true
-        },
-        {
-          "id": "622582",
-          "date": "2023-07-21T02:30Z",
-          "round": "group-stage",
-          "name": "Canada at Nigeria",
-          "home": "Nigeria",
-          "away": "Canada",
-          "score": "0 – 0",
-          "completed": true
-        },
-        {
-          "id": "622581",
-          "date": "2023-07-21T05:00Z",
-          "round": "group-stage",
-          "name": "Switzerland at Philippines",
-          "home": "Philippines",
-          "away": "Switzerland",
-          "score": "0 – 2",
-          "completed": true
-        },
-        {
-          "id": "622583",
-          "date": "2023-07-21T07:30Z",
-          "round": "group-stage",
-          "name": "Costa Rica at Spain",
-          "home": "Spain",
-          "away": "Costa Rica",
-          "score": "3 – 0",
-          "completed": true
-        },
-        {
-          "id": "622580",
-          "date": "2023-07-22T01:00Z",
-          "round": "group-stage",
-          "name": "Vietnam at United States",
-          "home": "United States",
-          "away": "Vietnam",
-          "score": "3 – 0",
-          "completed": true
-        },
-        {
-          "id": "622577",
-          "date": "2023-07-22T07:00Z",
-          "round": "group-stage",
-          "name": "Japan at Zambia",
-          "home": "Zambia",
-          "away": "Japan",
-          "score": "0 – 5",
-          "completed": true
-        },
-        {
-          "id": "622578",
-          "date": "2023-07-22T09:30Z",
-          "round": "group-stage",
-          "name": "Haiti at England",
-          "home": "England",
-          "away": "Haiti",
-          "score": "1 – 0",
-          "completed": true
-        },
-        {
-          "id": "622579",
-          "date": "2023-07-22T12:00Z",
-          "round": "group-stage",
-          "name": "China at Denmark",
-          "home": "Denmark",
-          "away": "China",
-          "score": "1 – 0",
-          "completed": true
-        },
-        {
-          "id": "622576",
-          "date": "2023-07-23T05:00Z",
-          "round": "group-stage",
-          "name": "South Africa at Sweden",
-          "home": "Sweden",
-          "away": "South Africa",
-          "score": "2 – 1",
-          "completed": true
-        },
-        {
-          "id": "622574",
-          "date": "2023-07-23T07:30Z",
-          "round": "group-stage",
-          "name": "Portugal at Netherlands",
-          "home": "Netherlands",
-          "away": "Portugal",
-          "score": "1 – 0",
-          "completed": true
-        },
-        {
-          "id": "622575",
-          "date": "2023-07-23T10:00Z",
-          "round": "group-stage",
-          "name": "Jamaica at France",
-          "home": "France",
-          "away": "Jamaica",
-          "score": "0 – 0",
-          "completed": true
-        },
-        {
-          "id": "622572",
-          "date": "2023-07-24T06:00Z",
-          "round": "group-stage",
-          "name": "Argentina at Italy",
-          "home": "Italy",
-          "away": "Argentina",
-          "score": "1 – 0",
-          "completed": true
-        },
-        {
-          "id": "622573",
-          "date": "2023-07-24T08:30Z",
-          "round": "group-stage",
-          "name": "Morocco at Germany",
-          "home": "Germany",
-          "away": "Morocco",
-          "score": "6 – 0",
-          "completed": true
-        },
-        {
-          "id": "622571",
-          "date": "2023-07-24T11:00Z",
-          "round": "group-stage",
-          "name": "Panama at Brazil",
+          "name": "New Zealand at Brazil",
           "home": "Brazil",
-          "away": "Panama",
-          "score": "4 – 0",
-          "completed": true
-        },
-        {
-          "id": "622570",
-          "date": "2023-07-25T02:00Z",
-          "round": "group-stage",
-          "name": "South Korea at Colombia",
-          "home": "Colombia",
-          "away": "South Korea",
-          "score": "2 – 0",
-          "completed": true
-        },
-        {
-          "id": "622569",
-          "date": "2023-07-25T05:30Z",
-          "round": "group-stage",
-          "name": "Philippines at New Zealand",
-          "home": "New Zealand",
-          "away": "Philippines",
-          "score": "0 – 1",
-          "completed": true
-        },
-        {
-          "id": "622568",
-          "date": "2023-07-25T08:00Z",
-          "round": "group-stage",
-          "name": "Norway at Switzerland",
-          "home": "Switzerland",
-          "away": "Norway",
-          "score": "0 – 0",
-          "completed": true
-        },
-        {
-          "id": "622566",
-          "date": "2023-07-26T05:00Z",
-          "round": "group-stage",
-          "name": "Costa Rica at Japan",
-          "home": "Japan",
-          "away": "Costa Rica",
-          "score": "2 – 0",
-          "completed": true
-        },
-        {
-          "id": "622567",
-          "date": "2023-07-26T07:30Z",
-          "round": "group-stage",
-          "name": "Zambia at Spain",
-          "home": "Spain",
-          "away": "Zambia",
-          "score": "5 – 0",
-          "completed": true
-        },
-        {
-          "id": "622565",
-          "date": "2023-07-26T12:00Z",
-          "round": "group-stage",
-          "name": "Republic of Ireland at Canada",
-          "home": "Canada",
-          "away": "Republic of Ireland",
-          "score": "2 – 1",
-          "completed": true
-        },
-        {
-          "id": "622564",
-          "date": "2023-07-27T01:00Z",
-          "round": "group-stage",
-          "name": "Netherlands at United States",
-          "home": "United States",
-          "away": "Netherlands",
-          "score": "1 – 1",
-          "completed": true
-        },
-        {
-          "id": "622563",
-          "date": "2023-07-27T07:30Z",
-          "round": "group-stage",
-          "name": "Vietnam at Portugal",
-          "home": "Portugal",
-          "away": "Vietnam",
-          "score": "2 – 0",
-          "completed": true
-        },
-        {
-          "id": "622562",
-          "date": "2023-07-27T10:00Z",
-          "round": "group-stage",
-          "name": "Nigeria at Australia",
-          "home": "Australia",
-          "away": "Nigeria",
-          "score": "2 – 3",
-          "completed": true
-        },
-        {
-          "id": "622561",
-          "date": "2023-07-28T00:00Z",
-          "round": "group-stage",
-          "name": "South Africa at Argentina",
-          "home": "Argentina",
-          "away": "South Africa",
-          "score": "2 – 2",
-          "completed": true
-        },
-        {
-          "id": "622560",
-          "date": "2023-07-28T08:30Z",
-          "round": "group-stage",
-          "name": "Denmark at England",
-          "home": "England",
-          "away": "Denmark",
-          "score": "1 – 0",
-          "completed": true
-        },
-        {
-          "id": "622559",
-          "date": "2023-07-28T11:00Z",
-          "round": "group-stage",
-          "name": "Haiti at China",
-          "home": "China",
-          "away": "Haiti",
-          "score": "1 – 0",
-          "completed": true
-        },
-        {
-          "id": "622558",
-          "date": "2023-07-29T07:30Z",
-          "round": "group-stage",
-          "name": "Italy at Sweden",
-          "home": "Sweden",
-          "away": "Italy",
-          "score": "5 – 0",
-          "completed": true
-        },
-        {
-          "id": "622557",
-          "date": "2023-07-29T10:00Z",
-          "round": "group-stage",
-          "name": "Brazil at France",
-          "home": "France",
-          "away": "Brazil",
-          "score": "2 – 1",
-          "completed": true
-        },
-        {
-          "id": "622556",
-          "date": "2023-07-29T12:30Z",
-          "round": "group-stage",
-          "name": "Jamaica at Panama",
-          "home": "Panama",
-          "away": "Jamaica",
-          "score": "0 – 1",
-          "completed": true
-        },
-        {
-          "id": "622553",
-          "date": "2023-07-30T04:30Z",
-          "round": "group-stage",
-          "name": "Morocco at South Korea",
-          "home": "South Korea",
-          "away": "Morocco",
-          "score": "0 – 1",
-          "completed": true
-        },
-        {
-          "id": "622552",
-          "date": "2023-07-30T07:00Z",
-          "round": "group-stage",
-          "name": "Philippines at Norway",
-          "home": "Norway",
-          "away": "Philippines",
-          "score": "6 – 0",
-          "completed": true
-        },
-        {
-          "id": "622555",
-          "date": "2023-07-30T07:00Z",
-          "round": "group-stage",
-          "name": "New Zealand at Switzerland",
-          "home": "Switzerland",
           "away": "New Zealand",
-          "score": "0 – 0",
-          "completed": true
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622554",
-          "date": "2023-07-30T09:30Z",
+          "id": "401940796",
+          "date": "2027-06-25T18:00Z",
           "round": "group-stage",
-          "name": "Colombia at Germany",
-          "home": "Germany",
-          "away": "Colombia",
-          "score": "1 – 2",
-          "completed": true
-        },
-        {
-          "id": "622551",
-          "date": "2023-07-31T07:00Z",
-          "round": "group-stage",
-          "name": "Zambia at Costa Rica",
-          "home": "Costa Rica",
-          "away": "Zambia",
-          "score": "1 – 3",
-          "completed": true
-        },
-        {
-          "id": "622550",
-          "date": "2023-07-31T07:00Z",
-          "round": "group-stage",
-          "name": "Spain at Japan",
-          "home": "Japan",
-          "away": "Spain",
-          "score": "4 – 0",
-          "completed": true
-        },
-        {
-          "id": "622548",
-          "date": "2023-07-31T10:00Z",
-          "round": "group-stage",
-          "name": "Australia at Canada",
-          "home": "Canada",
-          "away": "Australia",
-          "score": "0 – 4",
-          "completed": true
-        },
-        {
-          "id": "622549",
-          "date": "2023-07-31T10:00Z",
-          "round": "group-stage",
-          "name": "Nigeria at Republic of Ireland",
-          "home": "Republic of Ireland",
-          "away": "Nigeria",
-          "score": "0 – 0",
-          "completed": true
-        },
-        {
-          "id": "622546",
-          "date": "2023-08-01T07:00Z",
-          "round": "group-stage",
-          "name": "United States at Portugal",
-          "home": "Portugal",
-          "away": "United States",
-          "score": "0 – 0",
-          "completed": true
-        },
-        {
-          "id": "622547",
-          "date": "2023-08-01T07:00Z",
-          "round": "group-stage",
-          "name": "Netherlands at Vietnam",
-          "home": "Vietnam",
-          "away": "Netherlands",
-          "score": "0 – 7",
-          "completed": true
-        },
-        {
-          "id": "622544",
-          "date": "2023-08-01T11:00Z",
-          "round": "group-stage",
-          "name": "England at China",
-          "home": "China",
-          "away": "England",
-          "score": "1 – 6",
-          "completed": true
-        },
-        {
-          "id": "622545",
-          "date": "2023-08-01T11:00Z",
-          "round": "group-stage",
-          "name": "Denmark at Haiti",
-          "home": "Haiti",
+          "name": "Denmark at Colombia",
+          "home": "Colombia",
           "away": "Denmark",
-          "score": "0 – 2",
-          "completed": true
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622542",
-          "date": "2023-08-02T07:00Z",
+          "id": "401940763",
+          "date": "2027-06-25T18:00Z",
           "round": "group-stage",
-          "name": "Sweden at Argentina",
-          "home": "Argentina",
+          "name": "Morocco at England",
+          "home": "England",
+          "away": "Morocco",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940764",
+          "date": "2027-06-25T23:00Z",
+          "round": "group-stage",
+          "name": "TBD Away at North Korea",
+          "home": "North Korea",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940773",
+          "date": "2027-06-26T15:30Z",
+          "round": "group-stage",
+          "name": "TBD Away at Italy",
+          "home": "Italy",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940774",
+          "date": "2027-06-26T18:00Z",
+          "round": "group-stage",
+          "name": "China at Canada",
+          "home": "Canada",
+          "away": "China",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940775",
+          "date": "2027-06-26T18:00Z",
+          "round": "group-stage",
+          "name": "Argentina at Malawi",
+          "home": "Malawi",
+          "away": "Argentina",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940816",
+          "date": "2027-06-26T18:00Z",
+          "round": "group-stage",
+          "name": "Australia at Spain",
+          "home": "Spain",
+          "away": "Australia",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940772",
+          "date": "2027-06-27T15:30Z",
+          "round": "group-stage",
+          "name": "TBD Away at Germany",
+          "home": "Germany",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940826",
+          "date": "2027-06-27T18:00Z",
+          "round": "group-stage",
+          "name": "Jamaica at Cameroon",
+          "home": "Cameroon",
+          "away": "Jamaica",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940827",
+          "date": "2027-06-27T18:00Z",
+          "round": "group-stage",
+          "name": "Iceland at France",
+          "home": "France",
+          "away": "Iceland",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940805",
+          "date": "2027-06-27T18:00Z",
+          "round": "group-stage",
+          "name": "Norway at South Korea",
+          "home": "South Korea",
+          "away": "Norway",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940825",
+          "date": "2027-06-28T18:00Z",
+          "round": "group-stage",
+          "name": "Mexico at Japan",
+          "home": "Japan",
+          "away": "Mexico",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940824",
+          "date": "2027-06-28T18:00Z",
+          "round": "group-stage",
+          "name": "Algeria at Netherlands",
+          "home": "Netherlands",
+          "away": "Algeria",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940840",
+          "date": "2027-06-28T18:00Z",
+          "round": "group-stage",
+          "name": "Philippines at United States",
+          "home": "United States",
+          "away": "Philippines",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940762",
+          "date": "2027-06-29T16:00Z",
+          "round": "group-stage",
+          "name": "New Zealand at TBD Home",
+          "home": "TBD Home",
+          "away": "New Zealand",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940795",
+          "date": "2027-06-29T18:00Z",
+          "round": "group-stage",
+          "name": "North Korea at Brazil",
+          "home": "Brazil",
+          "away": "North Korea",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940815",
+          "date": "2027-06-29T18:00Z",
+          "round": "group-stage",
+          "name": "Sweden at Republic of Ireland",
+          "home": "Republic of Ireland",
           "away": "Sweden",
-          "score": "0 – 2",
-          "completed": true
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622543",
-          "date": "2023-08-02T07:00Z",
+          "id": "401940794",
+          "date": "2027-06-30T18:00Z",
           "round": "group-stage",
-          "name": "Italy at South Africa",
-          "home": "South Africa",
+          "name": "Morocco at Denmark",
+          "home": "Denmark",
+          "away": "Morocco",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940761",
+          "date": "2027-06-30T18:00Z",
+          "round": "group-stage",
+          "name": "Colombia at England",
+          "home": "England",
+          "away": "Colombia",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940800",
+          "date": "2027-06-30T18:00Z",
+          "round": "group-stage",
+          "name": "Malawi at Spain",
+          "home": "Spain",
+          "away": "Malawi",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940798",
+          "date": "2027-07-01T18:00Z",
+          "round": "group-stage",
+          "name": "Australia at Argentina",
+          "home": "Argentina",
+          "away": "Australia",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940799",
+          "date": "2027-07-01T18:00Z",
+          "round": "group-stage",
+          "name": "Italy at Canada",
+          "home": "Canada",
           "away": "Italy",
-          "score": "3 – 2",
-          "completed": true
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622541",
-          "date": "2023-08-02T10:00Z",
+          "id": "401940771",
+          "date": "2027-07-01T23:00Z",
           "round": "group-stage",
-          "name": "Brazil at Jamaica",
+          "name": "China at TBD Home",
+          "home": "TBD Home",
+          "away": "China",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940823",
+          "date": "2027-07-02T18:00Z",
+          "round": "group-stage",
+          "name": "Cameroon at France",
+          "home": "France",
+          "away": "Cameroon",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940804",
+          "date": "2027-07-02T18:00Z",
+          "round": "group-stage",
+          "name": "South Korea at Germany",
+          "home": "Germany",
+          "away": "South Korea",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940822",
+          "date": "2027-07-02T22:00Z",
+          "round": "group-stage",
+          "name": "TBD Away at Norway",
+          "home": "Norway",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940803",
+          "date": "2027-07-03T18:00Z",
+          "round": "group-stage",
+          "name": "Mexico at Algeria",
+          "home": "Algeria",
+          "away": "Mexico",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940820",
+          "date": "2027-07-03T18:00Z",
+          "round": "group-stage",
+          "name": "Iceland at Jamaica",
           "home": "Jamaica",
-          "away": "Brazil",
-          "score": "0 – 0",
-          "completed": true
+          "away": "Iceland",
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622540",
-          "date": "2023-08-02T10:00Z",
+          "id": "401940821",
+          "date": "2027-07-03T18:00Z",
           "round": "group-stage",
-          "name": "France at Panama",
-          "home": "Panama",
-          "away": "France",
-          "score": "3 – 6",
-          "completed": true
+          "name": "Netherlands at Japan",
+          "home": "Japan",
+          "away": "Netherlands",
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622539",
-          "date": "2023-08-03T10:00Z",
+          "id": "401940760",
+          "date": "2027-07-04T18:00Z",
+          "round": "group-stage",
+          "name": "North Korea at New Zealand",
+          "home": "New Zealand",
+          "away": "North Korea",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940814",
+          "date": "2027-07-04T18:00Z",
+          "round": "group-stage",
+          "name": "Philippines at Sweden",
+          "home": "Sweden",
+          "away": "Philippines",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940839",
+          "date": "2027-07-04T18:00Z",
+          "round": "group-stage",
+          "name": "Republic of Ireland at United States",
+          "home": "United States",
+          "away": "Republic of Ireland",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940783",
+          "date": "2027-07-04T22:00Z",
+          "round": "group-stage",
+          "name": "Brazil at TBD Home",
+          "home": "TBD Home",
+          "away": "Brazil",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940768",
+          "date": "2027-07-05T18:00Z",
+          "round": "group-stage",
+          "name": "England at Denmark",
+          "home": "Denmark",
+          "away": "England",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940767",
+          "date": "2027-07-05T18:00Z",
           "round": "group-stage",
           "name": "Colombia at Morocco",
           "home": "Morocco",
           "away": "Colombia",
-          "score": "1 – 0",
-          "completed": true
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622538",
-          "date": "2023-08-03T10:00Z",
+          "id": "401940770",
+          "date": "2027-07-05T22:00Z",
           "round": "group-stage",
-          "name": "Germany at South Korea",
-          "home": "South Korea",
-          "away": "Germany",
-          "score": "1 – 1",
-          "completed": true
-        },
-        {
-          "id": "622601",
-          "date": "2023-08-05T05:00Z",
-          "round": "round-of-16",
-          "name": "Spain at Switzerland",
-          "home": "Switzerland",
+          "name": "Spain at Argentina",
+          "home": "Argentina",
           "away": "Spain",
-          "score": "1 – 5",
-          "completed": true
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622600",
-          "date": "2023-08-05T08:00Z",
-          "round": "round-of-16",
-          "name": "Norway at Japan",
-          "home": "Japan",
-          "away": "Norway",
-          "score": "3 – 1",
-          "completed": true
+          "id": "401940769",
+          "date": "2027-07-05T22:00Z",
+          "round": "group-stage",
+          "name": "Malawi at Australia",
+          "home": "Australia",
+          "away": "Malawi",
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622599",
-          "date": "2023-08-06T02:00Z",
-          "round": "round-of-16",
-          "name": "South Africa at Netherlands",
-          "home": "Netherlands",
-          "away": "South Africa",
-          "score": "2 – 0",
-          "completed": true
+          "id": "401940765",
+          "date": "2027-07-06T18:00Z",
+          "round": "group-stage",
+          "name": "Italy at China",
+          "home": "China",
+          "away": "Italy",
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622598",
-          "date": "2023-08-06T09:00Z",
-          "round": "round-of-16",
+          "id": "401940766",
+          "date": "2027-07-06T23:00Z",
+          "round": "group-stage",
+          "name": "Canada at TBD Home",
+          "home": "TBD Home",
+          "away": "Canada",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940818",
+          "date": "2027-07-07T17:00Z",
+          "round": "group-stage",
+          "name": "South Korea at TBD Home",
+          "home": "TBD Home",
+          "away": "South Korea",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940817",
+          "date": "2027-07-07T18:00Z",
+          "round": "group-stage",
+          "name": "Cameroon at Iceland",
+          "home": "Iceland",
+          "away": "Cameroon",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940802",
+          "date": "2027-07-07T18:00Z",
+          "round": "group-stage",
+          "name": "France at Jamaica",
+          "home": "Jamaica",
+          "away": "France",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940819",
+          "date": "2027-07-07T18:00Z",
+          "round": "group-stage",
+          "name": "Germany at Norway",
+          "home": "Norway",
+          "away": "Germany",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940801",
+          "date": "2027-07-08T18:00Z",
+          "round": "group-stage",
+          "name": "Japan at Algeria",
+          "home": "Algeria",
+          "away": "Japan",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940837",
+          "date": "2027-07-08T18:00Z",
+          "round": "group-stage",
+          "name": "Netherlands at Mexico",
+          "home": "Mexico",
+          "away": "Netherlands",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940838",
+          "date": "2027-07-08T18:00Z",
+          "round": "group-stage",
+          "name": "Republic of Ireland at Philippines",
+          "home": "Philippines",
+          "away": "Republic of Ireland",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940813",
+          "date": "2027-07-08T18:00Z",
+          "round": "group-stage",
           "name": "United States at Sweden",
           "home": "Sweden",
           "away": "United States",
-          "score": "0 – 0",
-          "completed": true
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622596",
-          "date": "2023-08-07T07:30Z",
+          "id": "401940811",
+          "date": "2027-07-10T18:00Z",
           "round": "round-of-16",
-          "name": "Nigeria at England",
-          "home": "England",
-          "away": "Nigeria",
-          "score": "0 – 0",
-          "completed": true
+          "name": "TBD Away at TBD Home",
+          "home": "TBD Home",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622597",
-          "date": "2023-08-07T10:30Z",
+          "id": "401940812",
+          "date": "2027-07-10T23:00Z",
           "round": "round-of-16",
-          "name": "Denmark at Australia",
-          "home": "Australia",
-          "away": "Denmark",
-          "score": "2 – 0",
-          "completed": true
+          "name": "TBD Away at TBD Home",
+          "home": "TBD Home",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622594",
-          "date": "2023-08-08T08:00Z",
+          "id": "401940836",
+          "date": "2027-07-11T18:00Z",
           "round": "round-of-16",
-          "name": "Jamaica at Colombia",
-          "home": "Colombia",
-          "away": "Jamaica",
-          "score": "1 – 0",
-          "completed": true
+          "name": "TBD Away at TBD Home",
+          "home": "TBD Home",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622595",
-          "date": "2023-08-08T11:00Z",
+          "id": "401940810",
+          "date": "2027-07-11T20:00Z",
           "round": "round-of-16",
-          "name": "Morocco at France",
-          "home": "France",
-          "away": "Morocco",
-          "score": "4 – 0",
-          "completed": true
+          "name": "TBD Away at TBD Home",
+          "home": "TBD Home",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622592",
-          "date": "2023-08-11T01:00Z",
+          "id": "401940809",
+          "date": "2027-07-12T18:00Z",
+          "round": "round-of-16",
+          "name": "TBD Away at TBD Home",
+          "home": "TBD Home",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940835",
+          "date": "2027-07-12T19:00Z",
+          "round": "round-of-16",
+          "name": "TBD Away at TBD Home",
+          "home": "TBD Home",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940833",
+          "date": "2027-07-13T17:00Z",
+          "round": "round-of-16",
+          "name": "TBD Away at TBD Home",
+          "home": "TBD Home",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940834",
+          "date": "2027-07-13T18:00Z",
+          "round": "round-of-16",
+          "name": "TBD Away at TBD Home",
+          "home": "TBD Home",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
+        },
+        {
+          "id": "401940832",
+          "date": "2027-07-16T18:00Z",
           "round": "quarterfinals",
-          "name": "Netherlands at Spain",
-          "home": "Spain",
-          "away": "Netherlands",
-          "score": "2 – 1",
-          "completed": true
+          "name": "TBD Away at TBD Home",
+          "home": "TBD Home",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622593",
-          "date": "2023-08-11T07:30Z",
+          "id": "401940831",
+          "date": "2027-07-16T19:00Z",
           "round": "quarterfinals",
-          "name": "Sweden at Japan",
-          "home": "Japan",
-          "away": "Sweden",
-          "score": "1 – 2",
-          "completed": true
+          "name": "TBD Away at TBD Home",
+          "home": "TBD Home",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622590",
-          "date": "2023-08-12T07:00Z",
+          "id": "401940808",
+          "date": "2027-07-17T16:00Z",
           "round": "quarterfinals",
-          "name": "France at Australia",
-          "home": "Australia",
-          "away": "France",
-          "score": "0 – 0",
-          "completed": true
+          "name": "TBD Away at TBD Home",
+          "home": "TBD Home",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622591",
-          "date": "2023-08-12T10:30Z",
+          "id": "401940830",
+          "date": "2027-07-17T18:00Z",
           "round": "quarterfinals",
-          "name": "Colombia at England",
-          "home": "England",
-          "away": "Colombia",
-          "score": "2 – 1",
-          "completed": true
+          "name": "TBD Away at TBD Home",
+          "home": "TBD Home",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622589",
-          "date": "2023-08-15T08:00Z",
+          "id": "401940807",
+          "date": "2027-07-20T19:00Z",
           "round": "semifinals",
-          "name": "Sweden at Spain",
-          "home": "Spain",
-          "away": "Sweden",
-          "score": "2 – 1",
-          "completed": true
+          "name": "TBD Away at TBD Home",
+          "home": "TBD Home",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622588",
-          "date": "2023-08-16T10:00Z",
+          "id": "401940806",
+          "date": "2027-07-21T19:00Z",
           "round": "semifinals",
-          "name": "England at Australia",
-          "home": "Australia",
-          "away": "England",
-          "score": "1 – 3",
-          "completed": true
+          "name": "TBD Away at TBD Home",
+          "home": "TBD Home",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622587",
-          "date": "2023-08-19T08:00Z",
-          "round": "3rd-place-match",
-          "name": "Australia at Sweden",
-          "home": "Sweden",
-          "away": "Australia",
-          "score": "2 – 0",
-          "completed": true
+          "id": "401940829",
+          "date": "2027-07-24T19:00Z",
+          "round": "bronze-final",
+          "name": "TBD Away at TBD Home",
+          "home": "TBD Home",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
         },
         {
-          "id": "622586",
-          "date": "2023-08-20T10:00Z",
+          "id": "401940828",
+          "date": "2027-07-25T19:00Z",
           "round": "final",
-          "name": "England at Spain",
-          "home": "Spain",
-          "away": "England",
-          "score": "1 – 0",
-          "completed": true
+          "name": "TBD Away at TBD Home",
+          "home": "TBD Home",
+          "away": "TBD Away",
+          "score": null,
+          "completed": false
         }
       ],
-      "archived": true,
+      "archived": false,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/fifa.wwc",
-      "fetchedAt": "2026-12-11T09:10:21.530Z"
+      "fetchedAt": "2026-12-12T05:48:11.923Z"
     },
     "nations-vrouwen": {
       "season": "2027 UEFA Women's Nations League",
@@ -9329,7 +9299,7 @@
       "archived": false,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.w.nations",
-      "fetchedAt": "2026-12-11T09:10:21.554Z"
+      "fetchedAt": "2026-12-12T05:48:11.937Z"
     },
     "ek-vrouwen": {
       "season": "2025 Europees Kampioenschap Voetbal Vrouwen",
@@ -9831,7 +9801,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.weuro",
-      "fetchedAt": "2026-12-11T09:10:21.639Z"
+      "fetchedAt": "2026-12-12T05:48:11.906Z"
     },
     "f1-drivers": {
       "season": "2026",
@@ -10184,7 +10154,7 @@
       ],
       "source": "Jolpica",
       "sourceUrl": "https://api.jolpi.ca/ergast/f1/current/driverStandings.json",
-      "fetchedAt": "2026-12-11T09:10:22.176Z"
+      "fetchedAt": "2026-12-12T05:48:11.910Z"
     },
     "f1-constructors": {
       "season": "2026",
@@ -10439,7 +10409,7 @@
       ],
       "source": "Jolpica",
       "sourceUrl": "https://api.jolpi.ca/ergast/f1/current/constructorStandings.json",
-      "fetchedAt": "2026-12-11T09:10:22.565Z"
+      "fetchedAt": "2026-12-12T05:48:12.060Z"
     },
     "darts-premier": {
       "season": "2026",
@@ -10528,7 +10498,7 @@
       "archived": true,
       "source": "Mastercaller",
       "sourceUrl": "https://mastercaller.nl/toernooien/premier-league/2026/stand",
-      "fetchedAt": "2026-12-11T09:10:23.361Z"
+      "fetchedAt": "2026-12-12T05:48:13.098Z"
     },
     "darts-merit": {
       "season": "2026",
@@ -10545,37 +10515,37 @@
             {
               "rank": 2,
               "name": "Gian van Veen",
-              "points": 1127250
+              "points": 1131250
             },
             {
               "rank": 3,
               "name": "Gerwyn Price",
-              "points": 1030500
+              "points": 1034500
             },
             {
               "rank": 4,
               "name": "Luke Humphries",
-              "points": 954500
+              "points": 969500
             },
             {
               "rank": 5,
               "name": "Jonny Clayton",
-              "points": 719250
+              "points": 746750
             },
             {
               "rank": 6,
-              "name": "Ross Smith",
-              "points": 678000
+              "name": "Michael van Gerwen",
+              "points": 684500
             },
             {
               "rank": 7,
-              "name": "James Wade",
-              "points": 674000
+              "name": "Ross Smith",
+              "points": 682000
             },
             {
               "rank": 8,
-              "name": "Michael van Gerwen",
-              "points": 644500
+              "name": "James Wade",
+              "points": 678000
             },
             {
               "rank": 9,
@@ -10584,123 +10554,123 @@
             },
             {
               "rank": 10,
-              "name": "Wessel Nijman",
-              "points": 595250
+              "name": "Stephen Bunting",
+              "points": 622750
             },
             {
-              "rank": 10,
-              "name": "Stephen Bunting",
-              "points": 595250
+              "rank": 11,
+              "name": "Wessel Nijman",
+              "points": 599250
             },
             {
               "rank": 12,
+              "name": "Martin Schindler",
+              "points": 598000
+            },
+            {
+              "rank": 13,
               "name": "Josh Rock",
               "points": 594250
             },
             {
-              "rank": 13,
-              "name": "Ryan Searle",
-              "points": 576000
-            },
-            {
               "rank": 14,
-              "name": "Danny Noppert",
-              "points": 570000
+              "name": "Ryan Searle",
+              "points": 591000
             },
             {
               "rank": 15,
-              "name": "Chris Dobey",
-              "points": 560000
+              "name": "Danny Noppert",
+              "points": 577000
             },
             {
               "rank": 16,
-              "name": "Gary Anderson",
-              "points": 515500
+              "name": "Chris Dobey",
+              "points": 575000
             },
             {
               "rank": 17,
-              "name": "Luke Woodhouse",
-              "points": 511000
+              "name": "Kevin Doets",
+              "points": 526750
             },
             {
               "rank": 18,
-              "name": "Jermaine Wattimena",
-              "points": 504000
+              "name": "Gary Anderson",
+              "points": 519500
             },
             {
               "rank": 19,
-              "name": "Krzysztof Ratajski",
-              "points": 498750
+              "name": "Luke Woodhouse",
+              "points": 518000
             },
             {
               "rank": 20,
-              "name": "Martin Schindler",
-              "points": 468000
+              "name": "Jermaine Wattimena",
+              "points": 511000
             },
             {
               "rank": 21,
-              "name": "Kevin Doets",
-              "points": 456750
+              "name": "Krzysztof Ratajski",
+              "points": 502750
             },
             {
               "rank": 22,
               "name": "Damon Heta",
-              "points": 416750
+              "points": 423750
             },
             {
               "rank": 23,
               "name": "Dirk van Duijvenbode",
-              "points": 396750
+              "points": 403750
             },
             {
               "rank": 24,
               "name": "Rob Cross",
-              "points": 390250
+              "points": 394250
             },
             {
               "rank": 25,
               "name": "Cameron Menzies",
-              "points": 375500
+              "points": 382500
             },
             {
               "rank": 26,
+              "name": "Niels Zonneveld",
+              "points": 366250
+            },
+            {
+              "rank": 27,
               "name": "Ryan Joyce",
               "points": 365250
             },
             {
-              "rank": 27,
-              "name": "Andrew Gilding",
-              "points": 355500
-            },
-            {
               "rank": 28,
-              "name": "Niels Zonneveld",
-              "points": 338750
+              "name": "Andrew Gilding",
+              "points": 359500
             },
             {
               "rank": 29,
               "name": "William O'Connor",
-              "points": 287500
+              "points": 291500
             },
             {
               "rank": 30,
               "name": "Niko Springer",
-              "points": 286750
+              "points": 290750
             },
             {
               "rank": 31,
               "name": "Daryl Gurney",
-              "points": 280500
+              "points": 284500
             },
             {
               "rank": 32,
-              "name": "Dave Chisnall",
-              "points": 276250
+              "name": "Joe Cullen",
+              "points": 282500
             },
             {
               "rank": 33,
-              "name": "Joe Cullen",
-              "points": 275500
+              "name": "Dave Chisnall",
+              "points": 280250
             },
             {
               "rank": 34,
@@ -10710,7 +10680,7 @@
             {
               "rank": 35,
               "name": "Mike De Decker",
-              "points": 220250
+              "points": 224250
             },
             {
               "rank": 36,
@@ -10720,157 +10690,157 @@
             {
               "rank": 37,
               "name": "Michael Smith",
-              "points": 208250
+              "points": 215250
             },
             {
               "rank": 38,
               "name": "Karel Sedlacek",
-              "points": 198500
+              "points": 205500
             },
             {
               "rank": 38,
               "name": "Justin Hood",
-              "points": 198500
+              "points": 205500
             },
             {
               "rank": 40,
-              "name": "Callan Rydz",
-              "points": 191250
+              "name": "Jeffrey de Graaf",
+              "points": 197000
             },
             {
               "rank": 41,
-              "name": "Jeffrey de Graaf",
-              "points": 190000
+              "name": "Sebastian Bialecki",
+              "points": 196250
             },
             {
               "rank": 42,
-              "name": "Sebastian Bialecki",
-              "points": 181250
+              "name": "Callan Rydz",
+              "points": 195250
             },
             {
               "rank": 43,
               "name": "Gabriel Clemens",
-              "points": 177000
+              "points": 192000
             },
             {
-              "rank": 43,
-              "name": "Ricky Evans",
-              "points": 177000
+              "rank": 44,
+              "name": "Kim Huybrechts",
+              "points": 189000
             },
             {
               "rank": 45,
               "name": "James Hurrell",
-              "points": 174500
+              "points": 181500
             },
             {
               "rank": 46,
-              "name": "Kim Huybrechts",
-              "points": 174000
+              "name": "Ricky Evans",
+              "points": 177000
             },
             {
               "rank": 47,
               "name": "Brendan Dolan",
-              "points": 169250
+              "points": 173250
             },
             {
               "rank": 48,
+              "name": "Mickey Mansell",
+              "points": 171250
+            },
+            {
+              "rank": 49,
               "name": "Madars Razma",
               "points": 168750
             },
             {
-              "rank": 49,
+              "rank": 50,
               "name": "Raymond van Barneveld",
               "points": 166500
             },
             {
-              "rank": 50,
-              "name": "Scott Williams",
-              "points": 157750
-            },
-            {
               "rank": 51,
-              "name": "Bradley Brooks",
-              "points": 148250
+              "name": "Scott Williams",
+              "points": 161750
             },
             {
               "rank": 52,
-              "name": "Mensur Suljovic",
-              "points": 147750
+              "name": "Bradley Brooks",
+              "points": 155250
             },
             {
               "rank": 53,
-              "name": "Mickey Mansell",
-              "points": 143750
+              "name": "Mensur Suljovic",
+              "points": 151750
             },
             {
               "rank": 54,
               "name": "Keane Barry",
-              "points": 143000
+              "points": 147000
             },
             {
               "rank": 55,
               "name": "Connor Scutt",
-              "points": 141750
+              "points": 145750
             },
             {
               "rank": 56,
               "name": "Alan Soutar",
-              "points": 140000
+              "points": 144000
             },
             {
               "rank": 57,
               "name": "Richard Veenstra",
-              "points": 137250
+              "points": 141250
             },
             {
-              "rank": 57,
+              "rank": 58,
+              "name": "Ritchie Edhouse",
+              "points": 138000
+            },
+            {
+              "rank": 59,
               "name": "Ian White",
               "points": 137250
             },
             {
-              "rank": 59,
-              "name": "Ritchie Edhouse",
-              "points": 134000
-            },
-            {
               "rank": 60,
               "name": "Rob Owen",
-              "points": 128250
+              "points": 135250
             },
             {
               "rank": 61,
+              "name": "Maik Kuivenhoven",
+              "points": 126250
+            },
+            {
+              "rank": 62,
+              "name": "Cristo Reyes",
+              "points": 121250
+            },
+            {
+              "rank": 63,
+              "name": "Max Hopp",
+              "points": 120250
+            },
+            {
+              "rank": 63,
               "name": "Dimitri Van den Bergh",
               "points": 120250
             },
             {
-              "rank": 62,
+              "rank": 65,
               "name": "Lukas Wenig",
               "points": 119500
             },
             {
-              "rank": 63,
-              "name": "Cristo Reyes",
-              "points": 117250
-            },
-            {
-              "rank": 64,
-              "name": "Max Hopp",
-              "points": 116250
-            },
-            {
-              "rank": 65,
+              "rank": 66,
               "name": "Nick Kenny",
               "points": 116000
             },
             {
-              "rank": 66,
+              "rank": 67,
               "name": "Cam Crabtree",
               "points": 112750
-            },
-            {
-              "rank": 67,
-              "name": "Maik Kuivenhoven",
-              "points": 111250
             },
             {
               "rank": 68,
@@ -10879,58 +10849,58 @@
             },
             {
               "rank": 69,
+              "name": "Tommy Morris",
+              "points": 109750
+            },
+            {
+              "rank": 70,
               "name": "Ryan Meikle",
               "points": 109250
             },
             {
-              "rank": 70,
+              "rank": 71,
               "name": "Mario Vandenbogaerde",
               "points": 107500
             },
             {
-              "rank": 71,
+              "rank": 72,
               "name": "Wesley Plaisier",
               "points": 103500
             },
             {
-              "rank": 72,
-              "name": "Tom Sykes",
-              "points": 97250
+              "rank": 73,
+              "name": "Beau Greaves",
+              "points": 101750
             },
             {
-              "rank": 73,
+              "rank": 74,
+              "name": "Tom Sykes",
+              "points": 101250
+            },
+            {
+              "rank": 75,
               "name": "Thibault Tricole",
               "points": 92000
             },
             {
-              "rank": 74,
-              "name": "Beau Greaves",
-              "points": 86750
-            },
-            {
-              "rank": 75,
-              "name": "Tom Bissell",
-              "points": 84250
-            },
-            {
               "rank": 76,
+              "name": "Tom Bissell",
+              "points": 88250
+            },
+            {
+              "rank": 77,
               "name": "Adam Lipscombe",
               "points": 81250
             },
             {
-              "rank": 77,
-              "name": "Charlie Manby",
-              "points": 74250
-            },
-            {
               "rank": 78,
-              "name": "Darryl Pilgrim",
-              "points": 72000
+              "name": "Charlie Manby",
+              "points": 78250
             },
             {
               "rank": 79,
-              "name": "Tommy Morris",
-              "points": 69750
+              "name": "Darryl Pilgrim",
+              "points": 76000
             },
             {
               "rank": 80,
@@ -10939,13 +10909,13 @@
             },
             {
               "rank": 81,
-              "name": "Dominik Gruellich",
-              "points": 65250
+              "name": "Christian Kist",
+              "points": 67000
             },
             {
               "rank": 82,
-              "name": "Christian Kist",
-              "points": 63000
+              "name": "Dominik Gruellich",
+              "points": 65250
             },
             {
               "rank": 83,
@@ -10954,31 +10924,31 @@
             },
             {
               "rank": 84,
+              "name": "Joe Hunt",
+              "points": 57000
+            },
+            {
+              "rank": 85,
+              "name": "Henry Coates",
+              "points": 56750
+            },
+            {
+              "rank": 86,
               "name": "Jim Long",
               "points": 56500
             },
             {
-              "rank": 85,
-              "name": "Joe Hunt",
-              "points": 53000
+              "rank": 87,
+              "name": "Darius Labanauskas",
+              "points": 53250
             },
             {
-              "rank": 86,
-              "name": "Henry Coates",
-              "points": 49750
-            },
-            {
-              "rank": 86,
+              "rank": 88,
               "name": "Oskar Lukasiak",
               "points": 49750
             },
             {
-              "rank": 88,
-              "name": "Darius Labanauskas",
-              "points": 46250
-            },
-            {
-              "rank": 88,
+              "rank": 89,
               "name": "Jimmy van Schie",
               "points": 46250
             },
@@ -10989,28 +10959,28 @@
             },
             {
               "rank": 91,
+              "name": "Alexander Merkx",
+              "points": 42000
+            },
+            {
+              "rank": 92,
               "name": "Leon Weber",
               "points": 41250
             },
             {
-              "rank": 92,
+              "rank": 93,
               "name": "Viktor Tingstrom",
               "points": 41000
             },
             {
-              "rank": 93,
+              "rank": 94,
               "name": "Shane McGuirk",
               "points": 39250
             },
             {
-              "rank": 94,
+              "rank": 95,
               "name": "Marvin van Velzen",
               "points": 39000
-            },
-            {
-              "rank": 95,
-              "name": "Alexander Merkx",
-              "points": 38000
             },
             {
               "rank": 96,
@@ -11685,12 +11655,12 @@
           ]
         }
       ],
-      "asOf": "November 22, 2026",
+      "asOf": "November 29, 2026",
       "note": "Prijzengeld over twee jaar. Laatst gepubliceerde ranking; geen live prognose.",
       "archived": false,
       "source": "Darts Rankings",
       "sourceUrl": "https://www.dartsrankings.com/lastranking",
-      "fetchedAt": "2026-12-11T09:10:23.422Z"
+      "fetchedAt": "2026-12-12T05:48:12.853Z"
     },
     "motogp-riders": {
       "season": "2026",
@@ -11905,7 +11875,7 @@
       "archived": false,
       "source": "MotoGP",
       "sourceUrl": "https://stats.motogp.com/en/world-standing",
-      "fetchedAt": "2026-12-11T09:10:23.082Z"
+      "fetchedAt": "2026-12-12T05:48:13.240Z"
     },
     "handbal-men": {
       "season": "2026/27",
@@ -12317,7 +12287,7 @@
       "archived": false,
       "source": "EHF",
       "sourceUrl": "https://ehfcl.eurohandball.com/men/2026-27/standings/",
-      "fetchedAt": "2026-12-11T09:10:25.148Z"
+      "fetchedAt": "2026-12-12T05:48:14.348Z"
     },
     "handbal-women": {
       "season": "2026/27",
@@ -12499,7 +12469,7 @@
       "archived": false,
       "source": "EHF",
       "sourceUrl": "https://ehfcl.eurohandball.com/women/2026-27/standings/",
-      "fetchedAt": "2026-12-11T09:10:29.109Z"
+      "fetchedAt": "2026-12-12T05:48:15.961Z"
     },
     "handbal-euro-men": {
       "season": "2026",
@@ -12911,7 +12881,7 @@
       "archived": true,
       "source": "EHF",
       "sourceUrl": "https://ehfeuro.eurohandball.com/men/2026/standings/Xg2Ubz1_S9dxy0p0unxCBg/final-tournament/",
-      "fetchedAt": "2026-12-11T09:10:24.781Z"
+      "fetchedAt": "2026-12-12T05:48:14.602Z"
     },
     "handbal-euro-women": {
       "season": "2024",
@@ -13323,7 +13293,7 @@
       "archived": true,
       "source": "EHF",
       "sourceUrl": "https://ehfeuro.eurohandball.com/women/2024/standings/R-saEwRJFutIKedhnRuDpg/FinalTournament/",
-      "fetchedAt": "2026-12-11T09:10:25.448Z"
+      "fetchedAt": "2026-12-12T05:48:15.217Z"
     },
     "handbal-world-men": {
       "season": "2025",
@@ -13500,7 +13470,7 @@
       "archived": true,
       "source": "IHF",
       "sourceUrl": "https://www.ihf.info/media-center/events/29th-ihf-mens-world-championship",
-      "fetchedAt": "2026-12-11T09:10:28.223Z"
+      "fetchedAt": "2026-12-12T05:48:14.768Z"
     },
     "handbal-world-women": {
       "season": "2025",
@@ -13677,7 +13647,7 @@
       "archived": true,
       "source": "IHF",
       "sourceUrl": "https://www.ihf.info/index.php/media-center/events/27th-ihf-womens-world-championship",
-      "fetchedAt": "2026-12-11T09:10:29.039Z"
+      "fetchedAt": "2026-12-12T05:48:15.770Z"
     }
   }
 }
