@@ -1,3 +1,7 @@
+## 3.22.1 — 13 december 2026
+
+- Eigen icoon (Bob: elke app een eigen icoon): `favicon.svg` (tv met voetbal op donkergroen #1a472a-tint) en `apple-touch-icon.png` (180 px, vol vlak). Bouwstenen "Tv" en "Soccer ball" van Delapouite, game-icons.net, CC BY 3.0 (vermeld in favicon.svg).
+
 ## 3.22.0 — 11 december 2026
 
 - WK Darts glashelder (verzoek Bob, na zijn tv-foto "Eerste ronde – Nederlanders"). Nieuw bestand `wk-darts.js` + `wk-darts.css`:
