@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "sourceUrl": "https://api.motogp.pulselive.com/motogp/v1/events",
-  "fetchedAt": "2026-11-22T19:58:46.463Z",
+  "fetchedAt": "2026-12-15T14:27:30.449Z",
   "sessions": [
     {
       "id": "364a0bd9-d3c2-4ab3-a4cd-211ff469953e-FP1",
@@ -2143,6 +2143,90 @@
       "date": "2026-11-29",
       "time": "14:00",
       "utc": "2026-11-29T13:00:00.000Z",
+      "end": null
+    },
+    {
+      "id": "8ab8c4e8-5069-499c-a330-42176595b117-FP1",
+      "eventId": "8ab8c4e8-5069-499c-a330-42176595b117",
+      "eventStart": "2027-03-05",
+      "eventName": "GRAND PRIX OF THAILAND",
+      "country": "THAILAND",
+      "circuit": "Chang International Circuit",
+      "session": "FP1",
+      "label": "Vrije training 1",
+      "date": "2027-03-05",
+      "time": "06:00",
+      "utc": "2027-03-05T05:00:00.000Z",
+      "end": "2027-03-05T05:45:00.000Z"
+    },
+    {
+      "id": "8ab8c4e8-5069-499c-a330-42176595b117-FP2",
+      "eventId": "8ab8c4e8-5069-499c-a330-42176595b117",
+      "eventStart": "2027-03-05",
+      "eventName": "GRAND PRIX OF THAILAND",
+      "country": "THAILAND",
+      "circuit": "Chang International Circuit",
+      "session": "FP2",
+      "label": "Vrije training 2",
+      "date": "2027-03-05",
+      "time": "09:15",
+      "utc": "2027-03-05T08:15:00.000Z",
+      "end": "2027-03-05T08:45:00.000Z"
+    },
+    {
+      "id": "8ab8c4e8-5069-499c-a330-42176595b117-Q1",
+      "eventId": "8ab8c4e8-5069-499c-a330-42176595b117",
+      "eventStart": "2027-03-05",
+      "eventName": "GRAND PRIX OF THAILAND",
+      "country": "THAILAND",
+      "circuit": "Chang International Circuit",
+      "session": "Q1",
+      "label": "Kwalificatie 1",
+      "date": "2027-03-06",
+      "time": "06:00",
+      "utc": "2027-03-06T05:00:00.000Z",
+      "end": "2027-03-06T05:15:00.000Z"
+    },
+    {
+      "id": "8ab8c4e8-5069-499c-a330-42176595b117-Q2",
+      "eventId": "8ab8c4e8-5069-499c-a330-42176595b117",
+      "eventStart": "2027-03-05",
+      "eventName": "GRAND PRIX OF THAILAND",
+      "country": "THAILAND",
+      "circuit": "Chang International Circuit",
+      "session": "Q2",
+      "label": "Kwalificatie 2",
+      "date": "2027-03-06",
+      "time": "06:25",
+      "utc": "2027-03-06T05:25:00.000Z",
+      "end": "2027-03-06T05:40:00.000Z"
+    },
+    {
+      "id": "8ab8c4e8-5069-499c-a330-42176595b117-SPR",
+      "eventId": "8ab8c4e8-5069-499c-a330-42176595b117",
+      "eventStart": "2027-03-05",
+      "eventName": "GRAND PRIX OF THAILAND",
+      "country": "THAILAND",
+      "circuit": "Chang International Circuit",
+      "session": "SPR",
+      "label": "Sprint",
+      "date": "2027-03-06",
+      "time": "10:00",
+      "utc": "2027-03-06T09:00:00.000Z",
+      "end": null
+    },
+    {
+      "id": "8ab8c4e8-5069-499c-a330-42176595b117-RAC",
+      "eventId": "8ab8c4e8-5069-499c-a330-42176595b117",
+      "eventStart": "2027-03-05",
+      "eventName": "GRAND PRIX OF THAILAND",
+      "country": "THAILAND",
+      "circuit": "Chang International Circuit",
+      "session": "RAC",
+      "label": "Race",
+      "date": "2027-03-07",
+      "time": "09:00",
+      "utc": "2027-03-07T08:00:00.000Z",
       "end": null
     }
   ]
