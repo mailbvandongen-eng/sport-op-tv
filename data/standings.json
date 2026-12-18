@@ -213,7 +213,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/eng.1",
-      "fetchedAt": "2026-12-17T21:59:17.070Z"
+      "fetchedAt": "2026-12-18T05:11:35.889Z"
     },
     "eredivisie": {
       "season": "2026-27 VriendenLoterij Eredivisie",
@@ -407,7 +407,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/ned.1",
-      "fetchedAt": "2026-12-17T21:59:17.046Z"
+      "fetchedAt": "2026-12-18T05:11:35.845Z"
     },
     "champions": {
       "season": "2026-27 UEFA Champions League",
@@ -781,7 +781,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.champions",
-      "fetchedAt": "2026-12-17T21:59:17.048Z"
+      "fetchedAt": "2026-12-18T05:11:35.912Z"
     },
     "europa": {
       "season": "2026-27 UEFA Europa League",
@@ -1155,7 +1155,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.europa",
-      "fetchedAt": "2026-12-17T21:59:17.087Z"
+      "fetchedAt": "2026-12-18T05:11:35.887Z"
     },
     "conference": {
       "season": "2026-27 UEFA Conference League",
@@ -1167,361 +1167,361 @@
             {
               "rank": 1,
               "name": "AS Monaco",
-              "played": 5,
-              "wins": 4,
+              "played": 6,
+              "wins": 5,
               "draws": 1,
               "losses": 0,
-              "diff": 7,
-              "points": 13
+              "diff": 13,
+              "points": 16
             },
             {
               "rank": 2,
-              "name": "Sint-Truidense",
-              "played": 5,
+              "name": "SC Freiburg",
+              "played": 6,
+              "wins": 5,
+              "draws": 0,
+              "losses": 1,
+              "diff": 4,
+              "points": 15
+            },
+            {
+              "rank": 3,
+              "name": "Atalanta",
+              "played": 6,
               "wins": 4,
               "draws": 1,
-              "losses": 0,
+              "losses": 1,
+              "diff": 10,
+              "points": 13
+            },
+            {
+              "rank": 4,
+              "name": "FC Lugano",
+              "played": 6,
+              "wins": 4,
+              "draws": 1,
+              "losses": 1,
               "diff": 7,
               "points": 13
             },
             {
-              "rank": 3,
-              "name": "Trabzonspor",
-              "played": 5,
-              "wins": 4,
-              "draws": 0,
-              "losses": 1,
-              "diff": 6,
-              "points": 12
-            },
-            {
-              "rank": 4,
-              "name": "SC Freiburg",
-              "played": 5,
-              "wins": 4,
-              "draws": 0,
-              "losses": 1,
-              "diff": 1,
-              "points": 12
-            },
-            {
               "rank": 5,
-              "name": "Brighton & Hove Albion",
-              "played": 5,
-              "wins": 3,
-              "draws": 2,
-              "losses": 0,
-              "diff": 9,
-              "points": 11
-            },
-            {
-              "rank": 6,
-              "name": "Atalanta",
-              "played": 5,
-              "wins": 3,
-              "draws": 1,
-              "losses": 1,
-              "diff": 6,
-              "points": 10
-            },
-            {
-              "rank": 7,
-              "name": "FC Lugano",
-              "played": 5,
-              "wins": 3,
+              "name": "Sint-Truidense",
+              "played": 6,
+              "wins": 4,
               "draws": 1,
               "losses": 1,
               "diff": 5,
-              "points": 10
+              "points": 13
+            },
+            {
+              "rank": 6,
+              "name": "Brighton & Hove Albion",
+              "played": 6,
+              "wins": 3,
+              "draws": 3,
+              "losses": 0,
+              "diff": 9,
+              "points": 12
+            },
+            {
+              "rank": 7,
+              "name": "Trabzonspor",
+              "played": 6,
+              "wins": 4,
+              "draws": 0,
+              "losses": 2,
+              "diff": 5,
+              "points": 12
             },
             {
               "rank": 8,
-              "name": "Universitatea Craiova",
-              "played": 5,
-              "wins": 3,
-              "draws": 1,
-              "losses": 1,
-              "diff": 3,
-              "points": 10
+              "name": "FC Twente",
+              "played": 6,
+              "wins": 4,
+              "draws": 0,
+              "losses": 2,
+              "diff": 5,
+              "points": 12
             },
             {
               "rank": 9,
-              "name": "SK Brann",
-              "played": 5,
+              "name": "FC Nordsjælland",
+              "played": 6,
               "wins": 3,
-              "draws": 1,
+              "draws": 2,
               "losses": 1,
-              "diff": 2,
-              "points": 10
+              "diff": 7,
+              "points": 11
             },
             {
               "rank": 10,
-              "name": "Ajax",
-              "played": 5,
+              "name": "FC Kopenhagen",
+              "played": 6,
               "wins": 3,
-              "draws": 0,
-              "losses": 2,
-              "diff": 8,
-              "points": 9
+              "draws": 2,
+              "losses": 1,
+              "diff": 5,
+              "points": 11
             },
             {
               "rank": 11,
-              "name": "Panathinaikos",
-              "played": 5,
+              "name": "Rode Ster Belgrado",
+              "played": 6,
               "wins": 3,
-              "draws": 0,
-              "losses": 2,
-              "diff": 4,
-              "points": 9
+              "draws": 2,
+              "losses": 1,
+              "diff": 2,
+              "points": 11
             },
             {
               "rank": 12,
-              "name": "FC Twente",
-              "played": 5,
+              "name": "KAA Gent",
+              "played": 6,
               "wins": 3,
-              "draws": 0,
-              "losses": 2,
-              "diff": 4,
-              "points": 9
+              "draws": 2,
+              "losses": 1,
+              "diff": 2,
+              "points": 11
             },
             {
               "rank": 13,
-              "name": "FC Nordsjælland",
-              "played": 5,
-              "wins": 2,
-              "draws": 2,
-              "losses": 1,
-              "diff": 3,
-              "points": 8
+              "name": "Panathinaikos",
+              "played": 6,
+              "wins": 3,
+              "draws": 1,
+              "losses": 2,
+              "diff": 4,
+              "points": 10
             },
             {
               "rank": 14,
-              "name": "AGF",
-              "played": 5,
-              "wins": 2,
-              "draws": 2,
-              "losses": 1,
-              "diff": 3,
-              "points": 8
+              "name": "Braga",
+              "played": 6,
+              "wins": 3,
+              "draws": 1,
+              "losses": 2,
+              "diff": 4,
+              "points": 10
             },
             {
               "rank": 15,
-              "name": "FC Kopenhagen",
-              "played": 5,
-              "wins": 2,
-              "draws": 2,
-              "losses": 1,
-              "diff": 2,
-              "points": 8
+              "name": "Universitatea Craiova",
+              "played": 6,
+              "wins": 3,
+              "draws": 1,
+              "losses": 2,
+              "diff": 0,
+              "points": 10
             },
             {
               "rank": 16,
-              "name": "Rode Ster Belgrado",
-              "played": 5,
-              "wins": 2,
-              "draws": 2,
-              "losses": 1,
-              "diff": 1,
-              "points": 8
+              "name": "SK Brann",
+              "played": 6,
+              "wins": 3,
+              "draws": 1,
+              "losses": 2,
+              "diff": 0,
+              "points": 10
             },
             {
               "rank": 17,
-              "name": "Egnatia",
-              "played": 5,
-              "wins": 2,
-              "draws": 2,
-              "losses": 1,
-              "diff": 1,
-              "points": 8
+              "name": "Ajax",
+              "played": 6,
+              "wins": 3,
+              "draws": 0,
+              "losses": 3,
+              "diff": 7,
+              "points": 9
             },
             {
               "rank": 18,
-              "name": "KAA Gent",
-              "played": 5,
+              "name": "AGF",
+              "played": 6,
+              "wins": 2,
+              "draws": 3,
+              "losses": 1,
+              "diff": 3,
+              "points": 9
+            },
+            {
+              "rank": 19,
+              "name": "FC Midtjylland",
+              "played": 6,
               "wins": 2,
               "draws": 2,
-              "losses": 1,
+              "losses": 2,
               "diff": 0,
               "points": 8
             },
             {
-              "rank": 19,
-              "name": "Braga",
-              "played": 5,
-              "wins": 2,
-              "draws": 1,
-              "losses": 2,
-              "diff": 2,
-              "points": 7
-            },
-            {
               "rank": 20,
-              "name": "Mjällby AIF",
-              "played": 5,
+              "name": "Jablonec",
+              "played": 6,
               "wins": 2,
-              "draws": 1,
+              "draws": 2,
               "losses": 2,
-              "diff": 2,
-              "points": 7
+              "diff": 0,
+              "points": 8
             },
             {
               "rank": 21,
-              "name": "FC Midtjylland",
-              "played": 5,
+              "name": "Egnatia",
+              "played": 6,
               "wins": 2,
-              "draws": 1,
-              "losses": 2,
-              "diff": 0,
-              "points": 7
-            },
-            {
-              "rank": 22,
-              "name": "Hajduk Split",
-              "played": 5,
-              "wins": 2,
-              "draws": 0,
-              "losses": 3,
-              "diff": -5,
-              "points": 6
-            },
-            {
-              "rank": 23,
-              "name": "Jablonec",
-              "played": 5,
-              "wins": 1,
               "draws": 2,
               "losses": 2,
               "diff": -1,
-              "points": 5
+              "points": 8
+            },
+            {
+              "rank": 22,
+              "name": "CSKA Sofia",
+              "played": 6,
+              "wins": 2,
+              "draws": 1,
+              "losses": 3,
+              "diff": 1,
+              "points": 7
+            },
+            {
+              "rank": 23,
+              "name": "Getafe",
+              "played": 6,
+              "wins": 2,
+              "draws": 1,
+              "losses": 3,
+              "diff": -1,
+              "points": 7
             },
             {
               "rank": 24,
-              "name": "Kairat Almaty",
-              "played": 5,
-              "wins": 1,
-              "draws": 2,
-              "losses": 2,
-              "diff": -6,
-              "points": 5
+              "name": "Heart of Midlothian",
+              "played": 6,
+              "wins": 2,
+              "draws": 1,
+              "losses": 3,
+              "diff": -2,
+              "points": 7
             },
             {
               "rank": 25,
-              "name": "Getafe",
-              "played": 5,
-              "wins": 1,
+              "name": "Mjällby AIF",
+              "played": 6,
+              "wins": 2,
               "draws": 1,
               "losses": 3,
               "diff": -2,
-              "points": 4
+              "points": 7
             },
             {
               "rank": 26,
-              "name": "CSKA Sofia",
-              "played": 5,
-              "wins": 1,
+              "name": "Hajduk Split",
+              "played": 6,
+              "wins": 2,
               "draws": 1,
               "losses": 3,
-              "diff": -2,
-              "points": 4
+              "diff": -5,
+              "points": 7
             },
             {
               "rank": 27,
-              "name": "Iberia 1999",
-              "played": 5,
+              "name": "Riga FC",
+              "played": 6,
               "wins": 1,
-              "draws": 1,
-              "losses": 3,
-              "diff": -3,
-              "points": 4
+              "draws": 3,
+              "losses": 2,
+              "diff": -1,
+              "points": 6
             },
             {
               "rank": 28,
-              "name": "Heart of Midlothian",
-              "played": 5,
+              "name": "Kairat Almaty",
+              "played": 6,
+              "wins": 1,
+              "draws": 2,
+              "losses": 3,
+              "diff": -7,
+              "points": 5
+            },
+            {
+              "rank": 29,
+              "name": "Iberia 1999",
+              "played": 6,
               "wins": 1,
               "draws": 1,
-              "losses": 3,
+              "losses": 4,
               "diff": -4,
               "points": 4
             },
             {
-              "rank": 29,
-              "name": "Pafos",
-              "played": 5,
+              "rank": 30,
+              "name": "Inter D'Escaldes",
+              "played": 6,
               "wins": 1,
               "draws": 1,
-              "losses": 3,
-              "diff": -5,
+              "losses": 4,
+              "diff": -6,
               "points": 4
             },
             {
-              "rank": 30,
-              "name": "Borac Banja Luka",
-              "played": 5,
-              "wins": 1,
-              "draws": 0,
-              "losses": 4,
-              "diff": -3,
-              "points": 3
-            },
-            {
               "rank": 31,
-              "name": "FC Thun",
-              "played": 5,
+              "name": "Pafos",
+              "played": 6,
               "wins": 1,
-              "draws": 0,
+              "draws": 1,
               "losses": 4,
-              "diff": -5,
-              "points": 3
+              "diff": -7,
+              "points": 4
             },
             {
               "rank": 32,
-              "name": "Inter D'Escaldes",
-              "played": 5,
+              "name": "FC Thun",
+              "played": 6,
               "wins": 1,
               "draws": 0,
-              "losses": 4,
-              "diff": -6,
-              "points": 3
-            },
-            {
-              "rank": 33,
-              "name": "Riga FC",
-              "played": 5,
-              "wins": 0,
-              "draws": 3,
-              "losses": 2,
-              "diff": -7,
-              "points": 3
-            },
-            {
-              "rank": 34,
-              "name": "Lincoln Red Imps",
-              "played": 5,
-              "wins": 1,
-              "draws": 0,
-              "losses": 4,
+              "losses": 5,
               "diff": -8,
               "points": 3
             },
             {
-              "rank": 35,
-              "name": "Kauno Zalgiris",
-              "played": 5,
+              "rank": 33,
+              "name": "Borac Banja Luka",
+              "played": 6,
               "wins": 1,
               "draws": 0,
-              "losses": 4,
-              "diff": -10,
+              "losses": 5,
+              "diff": -9,
+              "points": 3
+            },
+            {
+              "rank": 34,
+              "name": "Kauno Zalgiris",
+              "played": 6,
+              "wins": 1,
+              "draws": 0,
+              "losses": 5,
+              "diff": -13,
+              "points": 3
+            },
+            {
+              "rank": 35,
+              "name": "Lincoln Red Imps",
+              "played": 6,
+              "wins": 1,
+              "draws": 0,
+              "losses": 5,
+              "diff": -14,
               "points": 3
             },
             {
               "rank": 36,
               "name": "KuPS Kuopio",
-              "played": 5,
+              "played": 6,
               "wins": 0,
               "draws": 1,
-              "losses": 4,
-              "diff": -9,
+              "losses": 5,
+              "diff": -13,
               "points": 1
             }
           ]
@@ -1529,7 +1529,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.europa.conf",
-      "fetchedAt": "2026-12-17T21:59:17.221Z"
+      "fetchedAt": "2026-12-18T05:11:36.114Z"
     },
     "wk": {
       "season": "2026 Wereldkampioenschap",
@@ -3121,7 +3121,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/fifa.world",
-      "fetchedAt": "2026-12-17T21:59:17.235Z"
+      "fetchedAt": "2026-12-18T05:11:36.139Z"
     },
     "ek": {
       "season": "2024 UEFA Europees Kampioenschap",
@@ -3913,7 +3913,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.euro",
-      "fetchedAt": "2026-12-17T21:59:17.258Z"
+      "fetchedAt": "2026-12-18T05:11:36.172Z"
     },
     "nations": {
       "season": "2026 UEFA Nations League",
@@ -6135,7 +6135,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.nations",
-      "fetchedAt": "2026-12-17T21:59:17.284Z"
+      "fetchedAt": "2026-12-18T05:11:36.129Z"
     },
     "wk-vrouwen": {
       "season": "2027 FIFA Wereldkampioenschap Vrouwen",
@@ -7117,7 +7117,7 @@
       "archived": false,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/fifa.wwc",
-      "fetchedAt": "2026-12-17T21:59:17.412Z"
+      "fetchedAt": "2026-12-18T05:11:36.356Z"
     },
     "nations-vrouwen": {
       "season": "2027 UEFA Women's Nations League",
@@ -9299,7 +9299,7 @@
       "archived": false,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.w.nations",
-      "fetchedAt": "2026-12-17T21:59:17.454Z"
+      "fetchedAt": "2026-12-18T05:11:36.388Z"
     },
     "ek-vrouwen": {
       "season": "2025 Europees Kampioenschap Voetbal Vrouwen",
@@ -9801,7 +9801,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.weuro",
-      "fetchedAt": "2026-12-17T21:59:17.425Z"
+      "fetchedAt": "2026-12-18T05:11:36.426Z"
     },
     "f1-drivers": {
       "season": "2026",
@@ -10154,7 +10154,7 @@
       ],
       "source": "Jolpica",
       "sourceUrl": "https://api.jolpi.ca/ergast/f1/current/driverStandings.json",
-      "fetchedAt": "2026-12-17T21:59:17.867Z"
+      "fetchedAt": "2026-12-18T05:11:36.338Z"
     },
     "f1-constructors": {
       "season": "2026",
@@ -10409,7 +10409,7 @@
       ],
       "source": "Jolpica",
       "sourceUrl": "https://api.jolpi.ca/ergast/f1/current/constructorStandings.json",
-      "fetchedAt": "2026-12-17T21:59:17.971Z"
+      "fetchedAt": "2026-12-18T05:11:36.944Z"
     },
     "darts-premier": {
       "season": "2026",
@@ -10498,7 +10498,7 @@
       "archived": true,
       "source": "Mastercaller",
       "sourceUrl": "https://mastercaller.nl/toernooien/premier-league/2026/stand",
-      "fetchedAt": "2026-12-17T21:59:18.992Z"
+      "fetchedAt": "2026-12-18T05:11:37.891Z"
     },
     "darts-merit": {
       "season": "2026",
@@ -11660,7 +11660,7 @@
       "archived": false,
       "source": "Darts Rankings",
       "sourceUrl": "https://www.dartsrankings.com/lastranking",
-      "fetchedAt": "2026-12-17T21:59:18.853Z"
+      "fetchedAt": "2026-12-18T05:11:37.707Z"
     },
     "motogp-riders": {
       "season": "2026",
@@ -11875,7 +11875,7 @@
       "archived": false,
       "source": "MotoGP",
       "sourceUrl": "https://stats.motogp.com/en/world-standing",
-      "fetchedAt": "2026-12-17T21:59:19.186Z"
+      "fetchedAt": "2026-12-18T05:11:37.546Z"
     },
     "handbal-men": {
       "season": "2026/27",
@@ -12287,7 +12287,7 @@
       "archived": false,
       "source": "EHF",
       "sourceUrl": "https://ehfcl.eurohandball.com/men/2026-27/standings/",
-      "fetchedAt": "2026-12-17T21:59:20.842Z"
+      "fetchedAt": "2026-12-18T05:11:39.578Z"
     },
     "handbal-women": {
       "season": "2026/27",
@@ -12469,7 +12469,7 @@
       "archived": false,
       "source": "EHF",
       "sourceUrl": "https://ehfcl.eurohandball.com/women/2026-27/standings/",
-      "fetchedAt": "2026-12-17T21:59:21.902Z"
+      "fetchedAt": "2026-12-18T05:11:41.059Z"
     },
     "handbal-euro-men": {
       "season": "2026",
@@ -12881,7 +12881,7 @@
       "archived": true,
       "source": "EHF",
       "sourceUrl": "https://ehfeuro.eurohandball.com/men/2026/standings/Xg2Ubz1_S9dxy0p0unxCBg/final-tournament/",
-      "fetchedAt": "2026-12-17T21:59:20.516Z"
+      "fetchedAt": "2026-12-18T05:11:39.472Z"
     },
     "handbal-euro-women": {
       "season": "2024",
@@ -13293,7 +13293,7 @@
       "archived": true,
       "source": "EHF",
       "sourceUrl": "https://ehfeuro.eurohandball.com/women/2024/standings/R-saEwRJFutIKedhnRuDpg/FinalTournament/",
-      "fetchedAt": "2026-12-17T21:59:21.147Z"
+      "fetchedAt": "2026-12-18T05:11:40.326Z"
     },
     "handbal-world-men": {
       "season": "2025",
@@ -13470,7 +13470,7 @@
       "archived": true,
       "source": "IHF",
       "sourceUrl": "https://www.ihf.info/media-center/events/29th-ihf-mens-world-championship",
-      "fetchedAt": "2026-12-17T21:59:20.599Z"
+      "fetchedAt": "2026-12-18T05:11:39.746Z"
     },
     "handbal-world-women": {
       "season": "2025",
@@ -13647,7 +13647,7 @@
       "archived": true,
       "source": "IHF",
       "sourceUrl": "https://www.ihf.info/index.php/media-center/events/27th-ihf-womens-world-championship",
-      "fetchedAt": "2026-12-17T21:59:21.954Z"
+      "fetchedAt": "2026-12-18T05:11:40.989Z"
     }
   }
 }
