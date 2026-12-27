@@ -65,7 +65,10 @@ assert.doesNotMatch(evil, /<b>/);
 const html = wk.renderOverview({ fixtures: feed, todayKey: '2026-12-29', availableDates: ['2026-12-29', '2026-12-30', '2027-01-01'] });
 assert.equal((html.match(/wk-chip wk-now/g) || []).length, 2, 'op 29 dec lopen derde ronde en achtste finales');
 assert.match(html, /data-wk-date="2026-12-29"/);
-assert.match(html, /2 van 4 nog in de race/);
+// Regressie (Bob 27-12, kijkt terug): kop zonder aantal of kampioen, lijst altijd dicht.
+assert.doesNotMatch(html, /nog in de race|wereldkampioen/);
+assert.match(html, /<details class="wk-dutch" id="wk-dutch">/);
+assert.doesNotMatch(wk.renderOverview({ fixtures: feed, todayKey: '2026-12-29', open: true }), /wk-dutch"[^>]* open/);
 assert.equal(wk.renderOverview({ fixtures: feed, todayKey: '2026-11-20' }), '', 'buiten de WK-periode niets');
 assert.equal(wk.renderOverview({ fixtures: feed, todayKey: '2027-01-04' }), '');
 assert.match(wk.renderOverview({ fixtures: feed, todayKey: '2026-12-11', availableDates: [] }), /wk-chip wk-now" disabled/, 'zonder datumtab niet tikbaar');

@@ -1,3 +1,8 @@
+## 3.22.2 — 27 december 2026
+
+- WK Darts zonder verklappen (Bob kijkt vaak terug en hield zijn hand voor het scherm): de lijst Nederlanders start altijd dicht (open/dicht wordt niet meer onthouden; `wkDartsDutchOpen` wordt niet meer gelezen) en de kop toont geen "x van y nog in de race" of kampioen meer.
+- Regressietest in `scripts/test-wk-darts.cjs`.
+
 ## 3.22.1 — 13 december 2026
 
 - Eigen icoon (Bob: elke app een eigen icoon): `favicon.svg` (tv met voetbal op donkergroen #1a472a-tint) en `apple-touch-icon.png` (180 px, vol vlak). Bouwstenen "Tv" en "Soccer ball" van Delapouite, game-icons.net, CC BY 3.0 (vermeld in favicon.svg).

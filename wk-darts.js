@@ -226,7 +226,7 @@
             + `</button>`;
     }
 
-    function renderOverview({ fixtures = [], todayKey, open = false, availableDates = [] } = {}) {
+    function renderOverview({ fixtures = [], todayKey, availableDates = [] } = {}) {
         if (!todayKey || !isWkPeriod(todayKey)) return '';
         const current = new Set(activeRounds(todayKey).map(round => round.key));
         const dates = new Set(availableDates);
@@ -254,11 +254,9 @@
         if (dutch.total > 0) {
             const upcoming = dutch.rows.filter(row => !row.score);
             const played = dutch.rows.filter(row => row.score).reverse();
-            const summary = dutch.champion
-                ? `${escapeHtml(dutch.champion)} is wereldkampioen`
-                : `${dutch.stillIn} van ${dutch.total} nog in de race`;
-            dutchHtml = `<details class="wk-dutch" id="wk-dutch"${open ? ' open' : ''}>`
-                + `<summary><span class="wk-dutch-title"><img src="logos/flags/nl.svg" alt="" class="wk-flag">Nederlanders</span><span class="wk-dutch-count">${summary}</span></summary>`
+            // Geen aantal of kampioen in de kop: Bob kijkt vaak terug en wil niets verklappen.
+            dutchHtml = `<details class="wk-dutch" id="wk-dutch">`
+                + `<summary><span class="wk-dutch-title"><img src="logos/flags/nl.svg" alt="" class="wk-flag">Nederlanders</span></summary>`
                 + (upcoming.length || dutch.pending.length ? `<div class="wk-list-title">Komt nog</div>${upcoming.map(rowHtml).join('')}${dutch.pending.map(pendingHtml).join('')}` : '')
                 + (played.length ? `<div class="wk-list-title">Gespeeld</div>${played.map(rowHtml).join('')}` : '')
                 + `</details>`;
