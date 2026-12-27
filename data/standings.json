@@ -20,6 +20,16 @@
             },
             {
               "rank": 2,
+              "name": "Manchester City",
+              "played": 17,
+              "wins": 10,
+              "draws": 4,
+              "losses": 3,
+              "diff": 12,
+              "points": 34
+            },
+            {
+              "rank": 3,
               "name": "Brighton & Hove Albion",
               "played": 17,
               "wins": 10,
@@ -27,16 +37,6 @@
               "losses": 4,
               "diff": 25,
               "points": 33
-            },
-            {
-              "rank": 3,
-              "name": "Manchester City",
-              "played": 16,
-              "wins": 9,
-              "draws": 4,
-              "losses": 3,
-              "diff": 11,
-              "points": 31
             },
             {
               "rank": 4,
@@ -91,11 +91,11 @@
             {
               "rank": 9,
               "name": "Newcastle United",
-              "played": 16,
+              "played": 17,
               "wins": 7,
               "draws": 4,
-              "losses": 5,
-              "diff": 4,
+              "losses": 6,
+              "diff": 3,
               "points": 25
             },
             {
@@ -213,7 +213,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/eng.1",
-      "fetchedAt": "2026-12-26T21:43:38.181Z"
+      "fetchedAt": "2026-12-27T05:35:20.567Z"
     },
     "eredivisie": {
       "season": "2026-27 VriendenLoterij Eredivisie",
@@ -407,7 +407,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/ned.1",
-      "fetchedAt": "2026-12-26T21:43:38.180Z"
+      "fetchedAt": "2026-12-27T05:35:20.535Z"
     },
     "champions": {
       "season": "2026-27 UEFA Champions League",
@@ -781,7 +781,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.champions",
-      "fetchedAt": "2026-12-26T21:43:38.166Z"
+      "fetchedAt": "2026-12-27T05:35:20.613Z"
     },
     "europa": {
       "season": "2026-27 UEFA Europa League",
@@ -1155,7 +1155,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.europa",
-      "fetchedAt": "2026-12-26T21:43:38.187Z"
+      "fetchedAt": "2026-12-27T05:35:20.598Z"
     },
     "conference": {
       "season": "2026-27 UEFA Conference League",
@@ -1529,7 +1529,7 @@
       ],
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.europa.conf",
-      "fetchedAt": "2026-12-26T21:43:38.321Z"
+      "fetchedAt": "2026-12-27T05:35:20.688Z"
     },
     "wk": {
       "season": "2026 Wereldkampioenschap",
@@ -3121,7 +3121,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/fifa.world",
-      "fetchedAt": "2026-12-26T21:43:38.648Z"
+      "fetchedAt": "2026-12-27T05:35:20.841Z"
     },
     "ek": {
       "season": "2024 UEFA Europees Kampioenschap",
@@ -3913,7 +3913,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.euro",
-      "fetchedAt": "2026-12-26T21:43:38.478Z"
+      "fetchedAt": "2026-12-27T05:35:20.830Z"
     },
     "nations": {
       "season": "2026 UEFA Nations League",
@@ -6135,7 +6135,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.nations",
-      "fetchedAt": "2026-12-26T21:43:38.583Z"
+      "fetchedAt": "2026-12-27T05:35:20.863Z"
     },
     "wk-vrouwen": {
       "season": "2027 FIFA Wereldkampioenschap Vrouwen",
@@ -7117,7 +7117,7 @@
       "archived": false,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/fifa.wwc",
-      "fetchedAt": "2026-12-26T21:43:38.913Z"
+      "fetchedAt": "2026-12-27T05:35:21.136Z"
     },
     "nations-vrouwen": {
       "season": "2027 UEFA Women's Nations League",
@@ -9299,7 +9299,7 @@
       "archived": false,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.w.nations",
-      "fetchedAt": "2026-12-26T21:43:38.878Z"
+      "fetchedAt": "2026-12-27T05:35:21.277Z"
     },
     "ek-vrouwen": {
       "season": "2025 Europees Kampioenschap Voetbal Vrouwen",
@@ -9801,7 +9801,7 @@
       "archived": true,
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/standings/_/league/uefa.weuro",
-      "fetchedAt": "2026-12-26T21:43:38.884Z"
+      "fetchedAt": "2026-12-27T05:35:21.070Z"
     },
     "f1-drivers": {
       "season": "2026",
@@ -10154,7 +10154,7 @@
       ],
       "source": "Jolpica",
       "sourceUrl": "https://api.jolpi.ca/ergast/f1/current/driverStandings.json",
-      "fetchedAt": "2026-12-26T21:43:38.787Z"
+      "fetchedAt": "2026-12-27T05:35:20.986Z"
     },
     "f1-constructors": {
       "season": "2026",
@@ -10409,7 +10409,7 @@
       ],
       "source": "Jolpica",
       "sourceUrl": "https://api.jolpi.ca/ergast/f1/current/constructorStandings.json",
-      "fetchedAt": "2026-12-26T21:43:38.986Z"
+      "fetchedAt": "2026-12-27T05:35:21.349Z"
     },
     "darts-premier": {
       "season": "2026",
@@ -10498,7 +10498,7 @@
       "archived": true,
       "source": "Mastercaller",
       "sourceUrl": "https://mastercaller.nl/toernooien/premier-league/2026/stand",
-      "fetchedAt": "2026-12-26T21:43:40.132Z"
+      "fetchedAt": "2026-12-27T05:35:22.653Z"
     },
     "darts-merit": {
       "season": "2026",
@@ -11660,7 +11660,7 @@
       "archived": false,
       "source": "Darts Rankings",
       "sourceUrl": "https://www.dartsrankings.com/lastranking",
-      "fetchedAt": "2026-12-26T21:43:40.243Z"
+      "fetchedAt": "2026-12-27T05:35:22.518Z"
     },
     "motogp-riders": {
       "season": "2026",
@@ -11875,7 +11875,7 @@
       "archived": false,
       "source": "MotoGP",
       "sourceUrl": "https://stats.motogp.com/en/world-standing",
-      "fetchedAt": "2026-12-26T21:43:40.443Z"
+      "fetchedAt": "2026-12-27T05:35:22.897Z"
     },
     "handbal-men": {
       "season": "2026/27",
@@ -12287,7 +12287,7 @@
       "archived": false,
       "source": "EHF",
       "sourceUrl": "https://ehfcl.eurohandball.com/men/2026-27/standings/",
-      "fetchedAt": "2026-12-26T21:43:42.356Z"
+      "fetchedAt": "2026-12-27T05:35:24.760Z"
     },
     "handbal-women": {
       "season": "2026/27",
@@ -12469,7 +12469,7 @@
       "archived": false,
       "source": "EHF",
       "sourceUrl": "https://ehfcl.eurohandball.com/women/2026-27/standings/",
-      "fetchedAt": "2026-12-26T21:43:44.392Z"
+      "fetchedAt": "2026-12-27T05:35:26.426Z"
     },
     "handbal-euro-men": {
       "season": "2026",
@@ -12881,7 +12881,7 @@
       "archived": true,
       "source": "EHF",
       "sourceUrl": "https://ehfeuro.eurohandball.com/men/2026/standings/Xg2Ubz1_S9dxy0p0unxCBg/final-tournament/",
-      "fetchedAt": "2026-12-26T21:43:42.220Z"
+      "fetchedAt": "2026-12-27T05:35:24.898Z"
     },
     "handbal-euro-women": {
       "season": "2024",
@@ -13293,7 +13293,7 @@
       "archived": true,
       "source": "EHF",
       "sourceUrl": "https://ehfeuro.eurohandball.com/women/2024/standings/R-saEwRJFutIKedhnRuDpg/FinalTournament/",
-      "fetchedAt": "2026-12-26T21:43:43.649Z"
+      "fetchedAt": "2026-12-27T05:35:25.591Z"
     },
     "handbal-world-men": {
       "season": "2025",
@@ -13470,7 +13470,7 @@
       "archived": true,
       "source": "IHF",
       "sourceUrl": "https://www.ihf.info/media-center/events/29th-ihf-mens-world-championship",
-      "fetchedAt": "2026-12-26T21:43:42.606Z"
+      "fetchedAt": "2026-12-27T05:35:24.980Z"
     },
     "handbal-world-women": {
       "season": "2025",
@@ -13647,7 +13647,7 @@
       "archived": true,
       "source": "IHF",
       "sourceUrl": "https://www.ihf.info/index.php/media-center/events/27th-ihf-womens-world-championship",
-      "fetchedAt": "2026-12-26T21:43:44.257Z"
+      "fetchedAt": "2026-12-27T05:35:26.621Z"
     }
   }
 }
