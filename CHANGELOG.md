@@ -1,3 +1,12 @@
+## 3.24.0 — 2 januari 2027
+
+- Toernooien als één bouwsteen (`toernooien.js` + `toernooien.css`, akkoord Bob "Bouw maar" op het advies van 1-1):
+  - Toernooistrook boven het dagprogramma per sport: per lopend toernooi één regel (naam, fase van vandaag of "begint over x dagen", data, zender); tik = blok met fases en overzicht. Steeds één kaart open. Kaart, overzicht en gekozen tab blijven open bij opnieuw tekenen (verversen, sport wisselen), maar starten dicht na herladen (niet opgeslagen: niets verklappen). Bij openen schuift de fasenrij naar de fase van vandaag.
+  - WK Darts en WK Handbal leveren nu `TOURNAMENT.describe()` (fases + overzichtstabs) in plaats van een eigen blok; gedrag en gegevens ongewijzigd.
+  - Menu Meer: bovenaan "Toernooien" met alle lopende en komende toernooien (alle sporten, data, zender, "nu bezig/over x dagen"). Tik op een lopend toernooi = naar die sport met de kaart open. Komende toernooien zonder blok alleen met officiële data (UEFA-kalender 2027, FIFA, KNVB, UEFA EURO 2028, EHF); zender alleen waar bevestigd (Ziggo Sport voor CL/EL/ECL t/m 2031).
+- Tests: `scripts/test-toernooien.cjs` (nieuw, in `test:ui`); `test-wk-darts` en `test-handball-wk` naar de nieuwe strook.
+- Tests die van de klok afhingen gerepareerd: `test-guide.cjs` (faalde vóór 12:00; nu vaste klok 18:00) en `test-sport-loading.cjs` (faalde in de winterstop van de handbal-CL; nu altijd een testduel op de testdag).
+
 ## 3.23.0 — 1 januari 2027
 
 - WK Handbal mannen 2027 (13–31 jan, Duitsland), net als het WK Darts (verzoek Bob):

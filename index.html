@@ -7,14 +7,14 @@
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
     <title>Sport op TV Vanavond</title>
-    <link rel="icon" href="favicon.svg?v=3.23.0" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3.23.0">
+    <link rel="icon" href="favicon.svg?v=3.24.0" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3.24.0">
     <meta name="apple-mobile-web-app-title" content="Sport op TV">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
-    <script src="football-policy.js?v=3.23.0"></script>
+    <script src="football-policy.js?v=3.24.0"></script>
     <style>
         * {
             margin: 0;
@@ -2837,14 +2837,16 @@
             background: var(--text-secondary);
         }
     </style>
-    <link rel="stylesheet" href="search-ui.css?v=3.23.0">
-    <link rel="stylesheet" href="guide-ui.css?v=3.23.0">
-    <script src="search-enhancements.js?v=3.23.0"></script>
-    <link rel="stylesheet" href="wk-darts.css?v=3.23.0">
-    <script src="wk-darts.js?v=3.23.0"></script>
-    <link rel="stylesheet" href="wk-handbal.css?v=3.23.0">
-    <script src="wk-handbal.js?v=3.23.0"></script>
-    <link rel="stylesheet" href="standings-menu.css?v=3.23.0">
+    <link rel="stylesheet" href="search-ui.css?v=3.24.0">
+    <link rel="stylesheet" href="guide-ui.css?v=3.24.0">
+    <script src="search-enhancements.js?v=3.24.0"></script>
+    <link rel="stylesheet" href="toernooien.css?v=3.24.0">
+    <script src="toernooien.js?v=3.24.0"></script>
+    <link rel="stylesheet" href="wk-darts.css?v=3.24.0">
+    <script src="wk-darts.js?v=3.24.0"></script>
+    <link rel="stylesheet" href="wk-handbal.css?v=3.24.0">
+    <script src="wk-handbal.js?v=3.24.0"></script>
+    <link rel="stylesheet" href="standings-menu.css?v=3.24.0">
 </head>
 <body>
     <a class="skip-link" href="#events-container">Naar wedstrijden</a>
@@ -2908,6 +2910,10 @@
                 <button class="close-menu-btn" id="close-menu-btn" aria-label="Sluit menu">×</button>
             </div>
             <div class="side-menu-content">
+                <div class="menu-section tn-menu">
+                    <div class="menu-section-header"><h3 class="menu-section-title">Toernooien</h3></div>
+                    <div id="tournaments-menu" class="tn-list"></div>
+                </div>
                 <div class="menu-section">
                     <div class="menu-section-header"><h3 class="menu-section-title">Standen & toernooien</h3><button class="refresh-standings-btn" id="refresh-standings" type="button" aria-label="Ververs deze stand" title="Ververs deze stand">↻</button></div>
                     <div id="standings-favorites"></div>
@@ -6655,20 +6661,15 @@
 
             let html = '';
 
-            // WK Darts: overzicht met rondes en Nederlanders boven het dagprogramma.
-            if (currentSportFilter === 'darts' && globalThis.SPORT_OP_TV_WK) {
-                html += globalThis.SPORT_OP_TV_WK.renderOverview({
-                    fixtures: cachedData.dartsFixtures || readDartsSnapshots() || [],
+            // Toernooistrook (toernooien.js): per lopend toernooi één regel, tik = blok open.
+            if (currentSportFilter && globalThis.SPORT_OP_TV_TOERNOOIEN) {
+                html += globalThis.SPORT_OP_TV_TOERNOOIEN.renderStrip(currentSportFilter, {
                     todayKey: getLocalDateKey(today),
-                    availableDates: sortedDates
-                });
-            }
-            // WK handbal: fases en WK-overzicht (altijd dicht: niets verklappen).
-            if (currentSportFilter === 'handbal' && globalThis.SPORT_OP_TV_HANDBAL_WK) {
-                html += globalThis.SPORT_OP_TV_HANDBAL_WK.renderOverview({
-                    matches: cachedData.handbalWk || [],
-                    todayKey: getLocalDateKey(today),
-                    availableDates: sortedDates
+                    availableDates: sortedDates,
+                    data: {
+                        dartsFixtures: currentSportFilter === 'darts' ? (cachedData.dartsFixtures || readDartsSnapshots() || []) : [],
+                        handbalWk: cachedData.handbalWk || []
+                    }
                 });
             }
 
@@ -7103,28 +7104,14 @@
         }
 
         // Setup darts accordion click handlers
-        // WK-overzicht: tik op een ronde of partij = naar die dag. De lijst Nederlanders start altijd dicht.
+        // Toernooiblok: tik op een fase of partij = naar die dag.
         document.getElementById('events-container').addEventListener('click', event => {
-            const tab = event.target.closest('[data-hwk-tab]');
-            if (tab) {
-                const box = tab.closest('.hwk-overview-list');
-                box.querySelectorAll('[data-hwk-tab]').forEach(node => node.setAttribute('aria-selected', String(node === tab)));
-                box.querySelectorAll('[data-hwk-panel]').forEach(node => { node.hidden = node.dataset.hwkPanel !== tab.dataset.hwkTab; });
-                return;
-            }
+            const tab = event.target.closest('[data-tn-tab]');
+            if (tab) { globalThis.SPORT_OP_TV_TOERNOOIEN?.handleTab(tab); return; }
             const target = event.target.closest('[data-wk-date]');
             if (!target || target.disabled) return;
             chooseGuideDate(target.dataset.wkDate);
-            if (target.classList.contains('hwk-match')) {
-                setTimeout(() => {
-                    const section = document.querySelector('.day-section.current-guide-day');
-                    if (!section) return;
-                    const barBottom = document.querySelector('.guide-date-bar')?.getBoundingClientRect().bottom || 0;
-                    window.scrollTo({ top: Math.max(0, section.getBoundingClientRect().top + window.pageYOffset - barBottom - 8), behavior: 'auto' });
-                }, 60);
-            }
-            // Staat de lijst Nederlanders open, dan het dagprogramma in beeld brengen.
-            if (target.classList.contains('wk-row')) {
+            if (target.classList.contains('hwk-match') || target.classList.contains('wk-row')) {
                 setTimeout(() => {
                     const section = document.querySelector('.day-section.current-guide-day');
                     if (!section) return;
@@ -7133,6 +7120,10 @@
                 }, 60);
             }
         });
+        // Toernooistrook: één kaart tegelijk open; open/dicht onthouden tot herladen.
+        document.getElementById('events-container').addEventListener('toggle', event => {
+            globalThis.SPORT_OP_TV_TOERNOOIEN?.handleToggle(event.target);
+        }, true);
 
         function setupDartsAccordion() {
             document.querySelectorAll('.darts-expandable').forEach(row => {
@@ -7389,8 +7380,26 @@
             menuOverlay.classList.add('show');
             document.body.style.overflow = 'hidden';
             renderStandingsInMenu();
+            renderTournamentsInMenu();
             closeMenuBtn.focus();
         }
+
+        // Toernooien in het menu: lopend en komend; tik = naar het toernooi in zijn sport.
+        function renderTournamentsInMenu() {
+            const box = document.getElementById('tournaments-menu');
+            if (!box || !globalThis.SPORT_OP_TV_TOERNOOIEN) return;
+            box.innerHTML = globalThis.SPORT_OP_TV_TOERNOOIEN.renderMenuList(getLocalDateKey(new Date()));
+        }
+        document.getElementById('tournaments-menu')?.addEventListener('click', event => {
+            const item = event.target.closest('[data-tn-open]');
+            if (!item) return;
+            globalThis.SPORT_OP_TV_TOERNOOIEN.openCard(item.dataset.tnOpen);
+            closeMenu();
+            resultsMode = false;
+            const sport = item.dataset.tnSport;
+            const done = currentSportFilter === sport ? renderEvents() : (document.querySelector(`.sport-filter-btn[data-sport="${sport}"]`)?.click(), Promise.resolve());
+            Promise.resolve(done).then(() => setTimeout(() => window.scrollTo({ top: 0, behavior: 'auto' }), 200));
+        });
 
         function closeMenu() {
             sideMenu.inert = true;
@@ -7482,10 +7491,10 @@
         // op verzoek van de gebruiker; zo springt of knippert de agenda niet
         // tijdens lezen en lijkt de app niet spontaan te herstarten.
     </script>
-    <script src="standings-config.js?v=3.23.0" defer></script>
-    <script src="standings-menu.js?v=3.23.0" defer></script>
-    <script src="release-notes.js?v=3.23.0" defer></script>
-    <script src="app-update.js?v=3.23.0" defer></script>
+    <script src="standings-config.js?v=3.24.0" defer></script>
+    <script src="standings-menu.js?v=3.24.0" defer></script>
+    <script src="release-notes.js?v=3.24.0" defer></script>
+    <script src="app-update.js?v=3.24.0" defer></script>
 </body>
 </html>
 

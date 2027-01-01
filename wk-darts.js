@@ -226,52 +226,40 @@
             + `</button>`;
     }
 
-    function renderOverview({ fixtures = [], todayKey, availableDates = [] } = {}) {
-        if (!todayKey || !isWkPeriod(todayKey)) return '';
-        const current = new Set(activeRounds(todayKey).map(round => round.key));
-        const dates = new Set(availableDates);
-        const firstDate = round => {
-            if (current.has(round.key) && dates.has(todayKey)) return todayKey;
-            for (let d = new Date(`${round.from}T12:00:00`); ; d.setDate(d.getDate() + 1)) {
-                const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-                if (key > round.to) return '';
-                if (dates.has(key)) return key;
-            }
-        };
-
-        const chips = WK.rounds.map(round => {
-            const done = todayKey > round.to;
-            const target = firstDate(round);
-            const cls = `wk-chip${current.has(round.key) ? ' wk-now' : ''}${done ? ' wk-done' : ''}`;
-            const attrs = target ? ` data-wk-date="${target}"` : ' disabled';
-            return `<button type="button" class="${cls}"${attrs}${current.has(round.key) ? ' aria-current="date"' : ''}>`
-                + `<span class="wk-chip-name">${escapeHtml(round.short)}</span>`
-                + `<span class="wk-chip-date">${escapeHtml(formatRange(round.from, round.to))}</span></button>`;
-        }).join('');
-
+    // Lijst Nederlanders (zonder kop; de kop maakt de toernooi-bouwsteen).
+    function dutchListHtml(fixtures) {
         const dutch = dutchOverview(fixtures);
-        let dutchHtml = '';
-        if (dutch.total > 0) {
-            const upcoming = dutch.rows.filter(row => !row.score);
-            const played = dutch.rows.filter(row => row.score).reverse();
-            // Geen aantal of kampioen in de kop: Bob kijkt vaak terug en wil niets verklappen.
-            dutchHtml = `<details class="wk-dutch" id="wk-dutch">`
-                + `<summary><span class="wk-dutch-title"><img src="logos/flags/nl.svg" alt="" class="wk-flag">Nederlanders</span></summary>`
-                + (upcoming.length || dutch.pending.length ? `<div class="wk-list-title">Komt nog</div>${upcoming.map(rowHtml).join('')}${dutch.pending.map(pendingHtml).join('')}` : '')
-                + (played.length ? `<div class="wk-list-title">Gespeeld</div>${played.map(rowHtml).join('')}` : '')
-                + `</details>`;
-        }
-
-        return `<section class="wk-overview" aria-label="${escapeHtml(WK.name)}">`
-            + `<div class="wk-head"><div><h2 class="wk-title">${escapeHtml(WK.name)}</h2><p class="wk-sub">${escapeHtml(formatRange(WK.rounds[0].from, WK.rounds.at(-1).to))}<br>${escapeHtml(WK.venue)}</p></div>`
-            + `<span class="wk-channel">${escapeHtml(WK.channel)}</span></div>`
-            + `<div class="wk-rounds" role="list">${chips}</div>`
-            + dutchHtml
-            + `</section>`;
+        if (!dutch.total) return '';
+        const upcoming = dutch.rows.filter(row => !row.score);
+        const played = dutch.rows.filter(row => row.score).reverse();
+        return (upcoming.length || dutch.pending.length ? `<div class="wk-list-title">Komt nog</div>${upcoming.map(rowHtml).join('')}${dutch.pending.map(pendingHtml).join('')}` : '')
+            + (played.length ? `<div class="wk-list-title">Gespeeld</div>${played.map(rowHtml).join('')}` : '');
     }
+
+    // Voor de toernooi-bouwsteen (toernooien.js).
+    const TOURNAMENT = {
+        id: 'wk-darts-2026-27',
+        sport: 'darts',
+        name: WK.name,
+        channel: WK.channel,
+        from: WK.rounds[0].from,
+        to: WK.rounds.at(-1).to,
+        showFrom: WK.showFrom,
+        showTo: WK.showTo,
+        describe({ data = {} } = {}) {
+            return {
+                sub: WK.venue,
+                phases: WK.rounds.map(round => ({ key: round.key, name: round.short, from: round.from, to: round.to })),
+                overviewTitle: 'Nederlanders',
+                overviewIcon: 'logos/flags/nl.svg',
+                panels: [{ key: 'nl', name: 'Nederlanders', html: dutchListHtml(data.dartsFixtures || []) }]
+            };
+        }
+    };
+    window.SPORT_OP_TV_TOERNOOIEN?.register(TOURNAMENT);
 
     window.SPORT_OP_TV_WK = {
         WK, isWkTournament, roundName, getRound, players, placeholderSlots, isPlaceholder,
-        scheduleItemHtml, dutchOverview, renderOverview, isWkPeriod, activeRounds, formatRange
+        scheduleItemHtml, dutchOverview, dutchListHtml, TOURNAMENT, isWkPeriod, activeRounds, formatRange
     };
 })();

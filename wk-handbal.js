@@ -196,51 +196,45 @@
         return next ? next.key : ranges.at(-1)?.key || 'prelim';
     }
 
-    function renderOverview({ matches = [], todayKey, availableDates = [] } = {}) {
-        if (!todayKey || !isWkPeriod(todayKey) || !matches.length) return '';
-        const ranges = phaseRanges(matches);
-        const dates = new Set(availableDates);
-        const current = currentPhaseKey(ranges, todayKey);
-        const chips = ranges.map(range => {
-            const running = todayKey >= range.from && todayKey <= range.to;
-            const target = running && dates.has(todayKey) ? todayKey
-                : [...new Set(matches.filter(m => range.phases.includes(m.phase)).map(m => m.date))].sort().find(d => dates.has(d)) || '';
-            const cls = `wk-chip${running ? ' wk-now' : ''}${todayKey > range.to ? ' wk-done' : ''}`;
-            return `<button type="button" class="${cls}"${target ? ` data-wk-date="${target}"` : ' disabled'}${running ? ' aria-current="date"' : ''}>`
-                + `<span class="wk-chip-name">${escapeHtml(range.name)}</span><span class="wk-chip-date">${escapeHtml(formatRange(range.from, range.to))}</span></button>`;
-        }).join('');
-
-        const { prelim, main } = groupTables(matches);
-        const prelimHtml = prelim.map(g => tableHtml(`Groep ${g.group}`, g.rows, 3)).join('');
-        const mainHtml = main.map(g => g.rows.length
-            ? tableHtml(`Groep ${g.group}`, g.rows, 2)
-            : `<div class="hwk-table"><div class="hwk-table-title">Groep ${g.group}</div><p class="hwk-note">nrs. 1–3 van groep ${g.sources[0]} en ${g.sources[1]}</p></div>`).join('');
-        const order = { qf: 0, sf: 1, bronze: 2, final: 3 };
-        const finals = matches.filter(m => m.phase in order)
-            .sort((a, b) => order[a.phase] - order[b.phase] || a.date.localeCompare(b.date) || (a.time || '').localeCompare(b.time || ''));
-        const finalsHtml = finals.map(matchLineHtml).join('');
-        const tabs = [
-            { key: 'prelim', name: 'Voorronde', html: `<div class="hwk-grid">${prelimHtml}</div>` },
-            { key: 'main', name: 'Hoofdronde', html: `<div class="hwk-grid">${mainHtml}</div>` },
-            { key: 'finals', name: 'Finales', html: finalsHtml }
-        ];
-        const activeTab = current === 'prelim' ? 'prelim' : current === 'main' ? 'main' : 'finals';
-
-        const overview = `<details class="wk-dutch hwk-overview-list" id="hwk-overview">`
-            + `<summary><span class="wk-dutch-title">WK-overzicht</span></summary>`
-            + `<div class="hwk-tabs" role="tablist">${tabs.map(t => `<button type="button" role="tab" class="hwk-tab" data-hwk-tab="${t.key}" aria-selected="${t.key === activeTab}">${t.name}</button>`).join('')}</div>`
-            + tabs.map(t => `<div class="hwk-panel" data-hwk-panel="${t.key}"${t.key === activeTab ? '' : ' hidden'}>${t.html}</div>`).join('')
-            + `</details>`;
-
-        const first = ranges[0]?.from || '2027-01-13';
-        const last = ranges.at(-1)?.to || '2027-01-31';
-        return `<section class="wk-overview hwk" aria-label="${escapeHtml(WK.name)}">`
-            + `<div class="wk-head"><div><h2 class="wk-title">${escapeHtml(WK.name)}</h2><p class="wk-sub">${escapeHtml(formatRange(first, last))}<br>${escapeHtml(WK.host)} · 32 landen</p></div>`
-            + `<span class="wk-channel">${escapeHtml(WK.channel)}</span></div>`
-            + `<div class="wk-rounds" role="list">${chips}</div>`
-            + overview
-            + `</section>`;
+    function currentTab(ranges, todayKey) {
+        const key = currentPhaseKey(ranges, todayKey);
+        return key === 'prelim' ? 'prelim' : key === 'main' ? 'main' : 'finals';
     }
+
+    // Voor de toernooi-bouwsteen (toernooien.js).
+    const TOURNAMENT = {
+        id: 'wk-handbal-mannen-2027',
+        sport: 'handbal',
+        name: WK.name,
+        channel: WK.channel,
+        from: '2027-01-13',
+        to: '2027-01-31',
+        showFrom: WK.showFrom,
+        showTo: WK.showTo,
+        describe({ todayKey = '', data = {} } = {}) {
+            const matches = data.handbalWk || [];
+            if (!matches.length) return { sub: `${WK.host} · 32 landen`, phases: [], panels: [] };
+            const ranges = phaseRanges(matches);
+            const { prelim, main } = groupTables(matches);
+            const order = { qf: 0, sf: 1, bronze: 2, final: 3 };
+            const finals = matches.filter(m => m.phase in order)
+                .sort((a, b) => order[a.phase] - order[b.phase] || a.date.localeCompare(b.date) || (a.time || '').localeCompare(b.time || ''));
+            return {
+                sub: `${WK.host} · 32 landen`,
+                phases: ranges.map(r => ({ key: r.key, name: r.name, from: r.from, to: r.to, dates: [...new Set(matches.filter(m => r.phases.includes(m.phase)).map(m => m.date))] })),
+                overviewTitle: 'WK-overzicht',
+                defaultPanel: currentTab(ranges, todayKey),
+                panels: [
+                    { key: 'prelim', name: 'Voorronde', html: `<div class="hwk-grid">${prelim.map(g => tableHtml(`Groep ${g.group}`, g.rows, 3)).join('')}</div>` },
+                    { key: 'main', name: 'Hoofdronde', html: `<div class="hwk-grid">${main.map(g => g.rows.length
+                        ? tableHtml(`Groep ${g.group}`, g.rows, 2)
+                        : `<div class="hwk-table"><div class="hwk-table-title">Groep ${g.group}</div><p class="hwk-note">nrs. 1–3 van groep ${g.sources[0]} en ${g.sources[1]}</p></div>`).join('')}</div>` },
+                    { key: 'finals', name: 'Finales', html: finals.map(matchLineHtml).join('') }
+                ]
+            };
+        }
+    };
+    window.SPORT_OP_TV_TOERNOOIEN?.register(TOURNAMENT);
 
     // WK-wedstrijden als agenda-items voor de handbaldag.
     function toEvents(matches = [], { isLiveNow = () => false } = {}) {
@@ -267,5 +261,5 @@
         });
     }
 
-    window.SPORT_OP_TV_HANDBAL_WK = { WK, TEAMS, placeholderName, teamInfo, phaseLabel, phaseRanges, table, groupTables, renderOverview, toEvents, isWkPeriod };
+    window.SPORT_OP_TV_HANDBAL_WK = { WK, TEAMS, placeholderName, teamInfo, phaseLabel, phaseRanges, table, groupTables, TOURNAMENT, toEvents, isWkPeriod };
 })();

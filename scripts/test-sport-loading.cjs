@@ -55,7 +55,11 @@ async function testLazySportSelection() {
   const { dom, errors } = createApp(async url => {
     const address = String(url);
     requests.push(address);
-    if (address.includes('handball-men.json')) return jsonResponse(handball);
+    // Altijd een Champions League-duel op de testdag (anders faalt de test in de winterstop).
+    if (address.includes('handball-men.json')) {
+      const key = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Amsterdam' }).format(new Date());
+      return jsonResponse({ ...handball, matches: [...handball.matches, { ...handball.matches[0], id: 'test-vandaag', date: key, utc: null, time: '20:45', completed: false }] });
+    }
     if (address.includes('openf1')) return jsonResponse([]);
     if (address.includes('nos-highlights')) return jsonResponse({ items: [] });
     if (address.includes('pdcservices')) return jsonResponse({ data: [] });

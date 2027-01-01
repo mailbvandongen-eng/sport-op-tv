@@ -1,0 +1,55 @@
+/* Toernooistrook en toernooilijst (toernooien.js). Bouwt voort op wk-darts.css. */
+.tn-strip { display: flex; flex-direction: column; gap: 8px; margin: 12px 0 16px; }
+.tn-card {
+    --tn-color: var(--primary);
+    border: 1px solid var(--card-border);
+    border-left: 4px solid var(--tn-color);
+    border-radius: var(--radius);
+    background: var(--card-bg);
+    box-shadow: var(--shadow);
+}
+.tn-card.tn-darts { --tn-color: var(--darts); }
+.tn-card.tn-handbal { --tn-color: var(--handbal); }
+.tn-card.tn-voetbal { --tn-color: var(--football); }
+.tn-card.tn-f1 { --tn-color: var(--f1); }
+.tn-card.tn-motogp { --tn-color: var(--motogp); }
+
+.tn-summary {
+    list-style: none; display: flex; align-items: center; gap: 10px;
+    min-height: 60px; padding: 8px 12px 8px 14px; cursor: pointer; border-radius: var(--radius);
+}
+.tn-summary::-webkit-details-marker { display: none; }
+.tn-summary::after { content: '›'; flex: none; font-size: 1.4rem; line-height: 1; color: var(--text-secondary); transition: transform 0.2s ease; }
+.tn-card[open] > .tn-summary::after { transform: rotate(90deg); }
+.tn-summary:focus-visible { outline: 2px solid var(--tn-color); outline-offset: 2px; }
+.tn-text { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.tn-name { font-weight: 800; font-size: 1.02rem; line-height: 1.25; color: var(--text); }
+.tn-status { font-size: 0.82rem; line-height: 1.3; color: var(--text-secondary); }
+.tn-card .tn-channel { background: var(--tn-color); }
+.tn-body { padding: 0 14px 10px; }
+.tn-sub { margin: 0 0 2px; }
+.tn-card .wk-chip.wk-now { border-color: var(--tn-color); background: var(--tn-color); color: #fff; }
+.tn-card .wk-chip:focus-visible, .tn-card .hwk-tab:focus-visible, .tn-card .hwk-match:focus-visible, .tn-card .wk-row:focus-visible { outline: 2px solid var(--tn-color); outline-offset: 2px; }
+.tn-card .hwk-tab[aria-selected="true"] { border-color: var(--tn-color); background: var(--tn-color); color: #fff; }
+.tn-card .wk-rounds { margin-top: 8px; }
+
+/* Lijst in het menu Meer */
+.tn-list { display: flex; flex-direction: column; gap: 6px; }
+.tn-item {
+    --tn-color: var(--primary);
+    display: grid; grid-template-columns: auto 1fr; column-gap: 8px; align-items: baseline;
+    width: 100%; min-height: 48px; padding: 8px 10px; border: 1px solid var(--card-border);
+    border-left: 4px solid var(--tn-color); border-radius: 10px; background: var(--card-bg);
+    color: var(--text); font: inherit; text-align: left;
+}
+button.tn-item { cursor: pointer; }
+button.tn-item:focus-visible { outline: 2px solid var(--tn-color); outline-offset: 2px; }
+.tn-item.tn-darts { --tn-color: var(--darts); }
+.tn-item.tn-handbal { --tn-color: var(--handbal); }
+.tn-item.tn-voetbal { --tn-color: var(--football); }
+.tn-item-sport { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--tn-color); }
+.tn-item-name { font-weight: 700; line-height: 1.3; }
+.tn-item-meta { grid-column: 1 / -1; font-size: 0.8rem; color: var(--text-secondary); }
+.tn-item-meta strong { color: var(--text); font-weight: 700; }
+button.tn-item .tn-item-name::after { content: ' ›'; color: var(--text-secondary); }
+.tn-empty { margin: 0; color: var(--text-secondary); font-size: 0.9rem; }

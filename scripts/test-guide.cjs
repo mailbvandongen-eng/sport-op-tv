@@ -17,10 +17,13 @@ fetch(url){const name=new URL(url).pathname.split('/').pop();if(['football-polic
 }
 const vc=new VirtualConsole();vc.on('jsdomError',e=>errors.push(e.message));
 const dom=new JSDOM(fs.readFileSync(`${root}/index.html`,'utf8'),{url:'https://test.sport.local/',runScripts:'dangerously',resources:new Local(),pretendToBeVisual:true,virtualConsole:vc,beforeParse(w){
+// Vaste klok om 18:00: de testwedstrijden (12:00) zijn dan gespeeld, ook als de test 's ochtends draait.
+const frozenNow=new Date(today);frozenNow.setHours(18,0,0,0);const RealDate=w.Date;w.Date=class extends RealDate{constructor(...a){super(...(a.length?a:[frozenNow.getTime()]));}static now(){return frozenNow.getTime();}};
+
 w.scrollTo=()=>{};w.HTMLElement.prototype.scrollIntoView=function(){};w.IntersectionObserver=class{observe(){}disconnect(){}};
 w.fetch=async url=>{requests.push(String(url));return{ok:true,json:async()=>String(url).includes('openf1')?[]:String(url).includes('nos-highlights')?{highlights:[]}:{data:[],events:[],matches:[]}};};
 w.localStorage.setItem('cacheVersion','3.12.8');w.localStorage.setItem('sportOpTvSeenRelease',releaseVersion);
-w.localStorage.setItem('footballCache',JSON.stringify(fixtures));w.localStorage.setItem('footballCacheTime',String(Date.now()));
+w.localStorage.setItem('footballCache',JSON.stringify(fixtures));w.localStorage.setItem('footballCacheTime',String(frozenNow.getTime()));
 }});
 const w=dom.window,d=w.document,$=s=>d.querySelector(s);
 const settle=()=>new Promise(resolve=>setTimeout(resolve,80));

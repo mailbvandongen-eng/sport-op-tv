@@ -4,7 +4,9 @@ const fs = require('node:fs');
 const vm = require('node:vm');
 const root = require('node:path').resolve(__dirname, '..');
 const context = { window: {}, Intl, Date, Map, Set, Number, String };
+vm.runInNewContext(fs.readFileSync(`${root}/toernooien.js`, 'utf8'), context);
 vm.runInNewContext(fs.readFileSync(`${root}/wk-darts.js`, 'utf8'), context);
+const tn = context.window.SPORT_OP_TV_TOERNOOIEN;
 const wk = context.window.SPORT_OP_TV_WK;
 
 const T = { name: '2026/27 World Championship', venue: 'Alexandra Palace, London', city: 'London' };
@@ -61,16 +63,18 @@ assert.match(line, /wk-nl"><img src="logos\/flags\/nl.svg"[^>]*>Michael van Gerw
 const evil = wk.scheduleItemHtml(fx('<b>X</b>', 'EN', 'Y Z', 'EN', '2026-12-12', '12:00:00', 'Last 128').attributes, '13:00');
 assert.doesNotMatch(evil, /<b>/);
 
-// 6. Overzicht: huidige ronde, alleen in de WK-periode, tikbare data.
-const html = wk.renderOverview({ fixtures: feed, todayKey: '2026-12-29', availableDates: ['2026-12-29', '2026-12-30', '2027-01-01'] });
+// 6. Toernooistrook: huidige ronde, alleen in de WK-periode, tikbare data, alles dicht.
+const strip = (todayKey, availableDates = []) => tn.renderStrip('darts', { todayKey, availableDates, data: { dartsFixtures: feed } });
+const html = strip('2026-12-29', ['2026-12-29', '2026-12-30', '2027-01-01']);
 assert.equal((html.match(/wk-chip wk-now/g) || []).length, 2, 'op 29 dec lopen derde ronde en achtste finales');
 assert.match(html, /data-wk-date="2026-12-29"/);
-// Regressie (Bob 27-12, kijkt terug): kop zonder aantal of kampioen, lijst altijd dicht.
+assert.match(html, /<details class="tn-card tn-darts" data-tn="wk-darts-2026-27">/, 'kaart dicht');
+assert.match(html, /<details class="wk-dutch tn-overview" data-tn-overview="wk-darts-2026-27">/, 'Nederlanders dicht');
+// Regressie (Bob 27-12, kijkt terug): kop zonder aantal of kampioen.
 assert.doesNotMatch(html, /nog in de race|wereldkampioen/);
-assert.match(html, /<details class="wk-dutch" id="wk-dutch">/);
-assert.doesNotMatch(wk.renderOverview({ fixtures: feed, todayKey: '2026-12-29', open: true }), /wk-dutch"[^>]* open/);
-assert.equal(wk.renderOverview({ fixtures: feed, todayKey: '2026-11-20' }), '', 'buiten de WK-periode niets');
-assert.equal(wk.renderOverview({ fixtures: feed, todayKey: '2027-01-04' }), '');
-assert.match(wk.renderOverview({ fixtures: feed, todayKey: '2026-12-11', availableDates: [] }), /wk-chip wk-now" disabled/, 'zonder datumtab niet tikbaar');
+assert.match(html, /Derde ronde|3e ronde/);
+assert.equal(strip('2026-11-20'), '', 'buiten de WK-periode niets');
+assert.equal(strip('2027-01-04'), '');
+assert.match(strip('2026-12-11'), /wk-chip wk-now" disabled/, 'zonder datumtab niet tikbaar');
 
 console.log('WK Darts: rondes, Nederlanders (PDC-landcode), voorlopige data, dagregels en overzicht geslaagd.');

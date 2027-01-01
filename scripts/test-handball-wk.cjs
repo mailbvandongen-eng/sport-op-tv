@@ -32,7 +32,9 @@ assert.equal(scored.score.join('-'), '28-25'); assert.equal(scored.finished, tru
 
 // 4. App-module.
 const context = { window: {}, Date, Intl, Map, Set, Number, String };
+vm.runInNewContext(fs.readFileSync(`${root}/toernooien.js`, 'utf8'), context);
 vm.runInNewContext(fs.readFileSync(`${root}/wk-handbal.js`, 'utf8'), context);
+const tn = context.window.SPORT_OP_TV_TOERNOOIEN;
 const wk = context.window.SPORT_OP_TV_HANDBAL_WK;
 assert.equal(wk.placeholderName('F1'), 'nr. 1 groep F');
 assert.equal(wk.placeholderName('MRIII2'), 'nr. 2 hoofdronde III');
@@ -52,15 +54,17 @@ assert.equal(two[0].team, 'Serbia');
 
 // 5. WK-blok: alleen in de WK-periode, overzicht altijd dicht, fases uit het schema.
 const all = [...day13, ...day20, ...day31, { ...day13[0], id: 'qf', phase: 'qf', group: '', date: '2027-01-26', home: 'MRI1', away: 'MRIII2' }, { ...day13[0], id: 'sf', phase: 'sf', group: '', date: '2027-01-29', home: 'W QF1', away: 'W QF3' }];
-const html = wk.renderOverview({ matches: all, todayKey: '2027-01-13', availableDates: ['2027-01-13', '2027-01-20', '2027-01-26'] });
+const strip = (todayKey, matches = all, availableDates = []) => tn.renderStrip('handbal', { todayKey, availableDates, data: { handbalWk: matches } });
+const html = strip('2027-01-13', all, ['2027-01-13', '2027-01-20', '2027-01-26']);
 assert.match(html, /WK Handbal 2027/); assert.match(html, /Viaplay/);
-assert.match(html, /<details class="wk-dutch hwk-overview-list" id="hwk-overview">/, 'dicht');
+assert.match(html, /<details class="wk-dutch tn-overview" data-tn-overview="wk-handbal-mannen-2027">/, 'overzicht dicht');
 assert.match(html, /wk-chip wk-now"[^>]*data-wk-date="2027-01-13"/);
 assert.match(html, /Hoofdronde<\/span><span class="wk-chip-date">20 jan/);
+assert.match(html, /data-tn-tab="prelim" aria-selected="true"/);
 assert.doesNotMatch(html, /<script|undefined|NaN/);
-assert.equal(wk.renderOverview({ matches: all, todayKey: '2027-01-05' }), '');
-assert.equal(wk.renderOverview({ matches: all, todayKey: '2027-02-01' }), '');
-assert.equal(wk.renderOverview({ matches: [], todayKey: '2027-01-13' }), '', 'zonder schema niets');
+assert.equal(strip('2027-01-05'), '');
+assert.equal(strip('2027-02-01'), '');
+assert.match(strip('2027-01-08', []), /begint over 5 dagen/, 'zonder schema alleen de kaart');
 
 // 6. Dagregels: Nederlandse namen, vlag, fase, plaatshouder zonder verzonnen tijd.
 const events = wk.toEvents([opener, day20[0]]);
