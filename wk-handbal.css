@@ -1,0 +1,46 @@
+/* WK Handbal (wk-handbal.js); bouwt voort op de WK-stijl van darts (wk-darts.css). */
+.wk-overview.hwk { border-left-color: var(--handbal); }
+.hwk .wk-chip.wk-now { border-color: var(--handbal); background: var(--handbal); }
+.hwk .wk-chip:focus-visible, .hwk .hwk-tab:focus-visible, .hwk .hwk-match:focus-visible { outline: 2px solid var(--handbal); outline-offset: 2px; }
+
+.hwk-tabs { display: flex; gap: 6px; margin: 2px 0 10px; }
+.hwk-tab {
+    flex: 1; min-height: 44px; padding: 0 8px; border: 1px solid var(--card-border); border-radius: 10px;
+    background: var(--bg-secondary); color: var(--text); font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer;
+}
+.hwk-tab[aria-selected="true"] { border-color: var(--handbal); background: var(--handbal); color: #fff; }
+
+.hwk-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+@media (min-width: 640px) { .hwk-grid { grid-template-columns: 1fr 1fr; } }
+.hwk-table { padding: 8px 10px; border: 1px solid var(--card-border); border-radius: 10px; background: var(--bg-secondary); }
+.hwk-table-title { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-secondary); margin-bottom: 2px; }
+.hwk-row {
+    display: grid; grid-template-columns: 1fr 2.2em 3em 2.2em; align-items: center; gap: 4px;
+    min-height: 32px; font-size: 0.9rem; font-variant-numeric: tabular-nums; border-top: 1px solid var(--card-border);
+}
+.hwk-row > span:not(.hwk-name) { text-align: right; }
+.hwk-row.hwk-head { min-height: 22px; border-top: 0; font-size: 0.72rem; color: var(--text-secondary); }
+.hwk-row.hwk-through { box-shadow: inset 3px 0 0 var(--handbal); padding-left: 6px; margin-left: -10px; padding-left: 7px; }
+.hwk-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hwk-pts { font-weight: 800; }
+.hwk-note { margin: 4px 0 2px; font-size: 0.85rem; color: var(--text-secondary); }
+
+.hwk-team { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.hwk-flag { width: 18px; height: 12px; border-radius: 2px; object-fit: cover; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15); flex: none; }
+.hwk-tbd { color: var(--text-secondary); font-style: italic; }
+.hwk-dash { color: var(--text-secondary); }
+.hwk-score { display: inline-block; min-width: 3em; text-align: center; font-weight: 800; font-variant-numeric: tabular-nums; }
+.hwk-live { display: inline-block; padding: 0 6px; border-radius: 4px; background: #dc2626; color: #fff; font-size: 0.72rem; font-weight: 800; }
+
+.hwk-match {
+    display: block; width: 100%; min-height: 48px; padding: 8px 0; border: 0; border-bottom: 1px solid var(--card-border);
+    background: none; color: var(--text); font: inherit; text-align: left; cursor: pointer;
+}
+.hwk-match:last-child { border-bottom: 0; }
+.hwk-when { display: flex; justify-content: space-between; gap: 8px; font-size: 0.78rem; color: var(--text-secondary); }
+.hwk-line { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin-top: 2px; font-size: 0.95rem; }
+
+/* Dagprogramma: vlaggen naast de landen. */
+.handbal-row .event-title .hwk-team { gap: 5px; }
+.handbal-row .event-title { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; }
+.hwk .wk-channel { background: var(--handbal); }

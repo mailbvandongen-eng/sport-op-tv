@@ -1,0 +1,42 @@
+name: Update WK handbal
+on:
+  schedule:
+    # Elk uur tijdens het WK (januari); daarbuiten doet het script niets nieuws.
+    - cron: '35 * 1-31 1 *'
+    - cron: '35 6 1 2 *'
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [scripts/update-handball-wk.cjs, .github/workflows/update-handball-wk.yml]
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: handball-wk-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/update-handball-wk.cjs
+      - name: Save schedule
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # fetchedAt verandert altijd; alleen committen als de wedstrijden veranderden.
+          if git diff --quiet -I'"fetchedAt"' -- data/handball-wk.json; then
+            git checkout -- data/handball-wk.json
+            exit 0
+          fi
+          git add data/handball-wk.json
+          git commit -m 'Update WK handbal schedule'
+          git pull --rebase origin master
+          git push origin HEAD:master
+      - name: Publish refreshed data to Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST repos/${{ github.repository }}/pages/builds

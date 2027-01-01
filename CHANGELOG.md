@@ -1,3 +1,12 @@
+## 3.23.0 — 1 januari 2027
+
+- WK Handbal mannen 2027 (13–31 jan, Duitsland), net als het WK Darts (verzoek Bob):
+  - `scripts/update-handball-wk.cjs` leest de IHF-dagpagina's (geen open API, geen CORS) en schrijft `data/handball-wk.json`; workflow `update-handball-wk.yml` elk uur in januari. Bij een fout blijft de vorige kopie staan. De IHF zet "Z" achter Duitse tijd: de tijd wordt als Europe/Berlin gelezen. Tijd 00:00 = nog niet bekend (geen verzonnen tijd). Hoofdronde-/President's Cup-groep wordt uit plaatshouders (F1, A4) afgeleid zolang de IHF geen groepsnaam geeft.
+  - `wk-handbal.js` + `wk-handbal.css`: WK-blok bij Handbal (6–31 jan) met fases uit het schema (voorronde 13–19, hoofdronde 20–25, kwartfinales 26–27, halve finales 29, finale 31 jan), Viaplay, en een WK-overzicht (altijd dicht, geen aantallen in de kop) met tabs Voorronde (standen A–H), Hoofdronde (I–IV, met meegenomen punten) en Finales. Stand: punten, dan onderlinge stand tussen gelijke ploegen, dan doelsaldo en doelpunten.
+  - Dagprogramma: alle WK-duels met vlag, Nederlandse landnaam, fase (bijv. "Voorronde · groep A") en plaatshouders in gewone taal ("nr. 1 groep F", "winnaar kwartfinale 3").
+  - Nederland is niet geplaatst (verloren play-off van Griekenland). Uitzender: Viaplay (handbalinside.nl; Videoland neemt Viaplay NL over, nog zonder gevolgen voor het WK).
+- Test `scripts/test-handball-wk.cjs` met vastgelegde IHF-pagina's (in `test:ui`).
+
 ## 3.22.2 — 27 december 2026
 
 - WK Darts zonder verklappen (Bob kijkt vaak terug en hield zijn hand voor het scherm): de lijst Nederlanders start altijd dicht (open/dicht wordt niet meer onthouden; `wkDartsDutchOpen` wordt niet meer gelezen) en de kop toont geen "x van y nog in de race" of kampioen meer.
