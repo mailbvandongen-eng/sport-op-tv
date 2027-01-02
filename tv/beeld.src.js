@@ -7,7 +7,7 @@
   var DUUR = { voetbal: 2, darts: 3, f1: 2, motogp: 2, handbal: 2 };   // zo lang houdt de gewone app een uitzending voor "bezig"
   // Alleen zenders waarvan zeker is dat ze in die app zitten. ESPN heeft geen eigen app op deze tv en blijft dus alleen een naam.
   var APPS = [[/^Viaplay$/i, "Viaplay", "niYSnzL6h1.Viaplay"], [/^Ziggo Sport/i, "Ziggo GO", "CU6377fENL.player"], [/^NPO [123]$/i, "NPO Start", "iquaePhaki.npostart"], [/^Disney\+$/i, "Disney+", "MCmYXNxgcu.DisneyPlus"]];
-  var sport = "alles", plek = "rijen", dagen = [], dag = 0, rij = 0, chip = 0, luik = null, klaar = {}, fout = {}, laatst = 0;
+  var sport = "alles", plek = "rijen", dagen = [], dag = 0, rij = 0, chip = 0, luik = null, klaar = {}, fout = {}, laatst = 0, vorig = {};
   function maak(t, k, tekst) { var e = document.createElement(t); if (k) e.className = k; if (tekst !== undefined) e.textContent = tekst; return e; }
   function lees(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function bewaar(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* mag niet: dan onthoudt hij het niet */ } }
@@ -20,7 +20,7 @@
   function voorbij(e, nu) { return heeftTijd(e) ? tijd(e) + DUUR[e.sportType] * UUR < nu : S.dag(new Date(e.date)) < S.dag(new Date(nu)); }
   function programma() {
     var nu = Date.now(), grens = nu + D * 24 * UUR, per = {}, l = [];
-    ECHT.forEach(function (s) { if (sport !== "alles" && sport !== s) return; (S.gegevens[s] || []).forEach(function (e) { if (!e.sportType) e.sportType = s; if (voorbij(e, nu) || tijd(e) > grens || (s === "voetbal" && !S.past(e))) return; l.push(e); }); });
+    ECHT.forEach(function (s) { if (sport !== "alles" && sport !== s) return; (klaar[s] && S.gegevens[s] || vorig[s] || S.gegevens[s] || []).forEach(function (e) { if (!e.sportType) e.sportType = s; if (voorbij(e, nu) || tijd(e) > grens || (s === "voetbal" && !S.past(e))) return; l.push(e); }); });
     l.sort(function (a, b) { return tijd(a) - tijd(b) || ECHT.indexOf(a.sportType) - ECHT.indexOf(b.sportType) || String(a.competition).localeCompare(String(b.competition)) || String(a.home || a.title).localeCompare(String(b.home || b.title)); });
     l.forEach(function (e) { var k = S.dag(new Date(e.date)), v = S.dag(new Date(nu)); if (k < v) k = v; (per[k] = per[k] || []).push(e); });
     return Object.keys(per).sort().map(function (k) { return { dag: k, lijst: per[k] }; });
@@ -110,7 +110,12 @@
   })(0);
 
   // ---------- laden ----------
-  function haal(opnieuw) { laatst = Date.now(); ECHT.forEach(function (s) { var af = function () { klaar[s] = 1; if (!luik) teken(bewogen); }; S.laad(s, opnieuw).then(af, function (e) { fout[s] = String(e); af(); }); }); }
+  // het programma van de vorige keer staat er meteen; daarna wordt het sport voor sport ververst, zodat de tv blijft reageren
+  var VELDEN = ["date", "time", "sportType", "competition", "home", "away", "homeCrest", "awayCrest", "title", "subLabel", "location", "channel"];
+  try { var b = JSON.parse(lees("tvProgramma")); if (b && Date.now() - b.t < 3 * 24 * UUR) vorig = b.s; } catch (e) { /* kapot: gewoon ophalen */ }
+  function bewaarProgramma() { var nu = Date.now(), o = {}; ECHT.forEach(function (s) { o[s] = ((klaar[s] && !fout[s] ? S.gegevens[s] : vorig[s]) || []).filter(function (e) { return tijd(e) > nu - 12 * UUR && tijd(e) < nu + D * 24 * UUR; }).map(function (e) { var k = {}; VELDEN.forEach(function (n) { if (e[n] !== undefined) k[n] = e[n]; }); if (e.matches && e.matches.length === 1) k.matches = [{ label: e.matches[0].label }]; return k; }); }); bewaar("tvProgramma", JSON.stringify({ t: nu, s: o })); }
+  function haal(opnieuw) { laatst = Date.now(); var l = ECHT.slice(); if (l.indexOf(sport) > 0) l.unshift(l.splice(l.indexOf(sport), 1)[0]);
+    (function volgende() { var s = l.shift(); if (!s) return setTimeout(bewaarProgramma, 500); var af = function () { klaar[s] = 1; if (!luik) teken(bewogen); setTimeout(volgende, 150); }; setTimeout(function () { S.laad(s, opnieuw).then(function () { delete fout[s]; af(); }, function (e) { fout[s] = String(e); af(); }); }, 30); })(); }
   var bewogen = false; document.addEventListener("keydown", function () { bewogen = true; });
   S.nieuw = function () { if (!luik) teken(true); };   // darts komt soms na
   function klok() { var d = new Date(); $("klok").textContent = d.getHours() + ":" + ("0" + d.getMinutes()).slice(-2); }

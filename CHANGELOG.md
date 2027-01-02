@@ -1,6 +1,7 @@
 ## Tv-versie — 2 januari 2027 (geen nieuw versienummer, de gewone app is niet veranderd)
 
 - `tv.html` + `tv/`: programma per dag voor de app "Bob vindt" op Bobs Samsung-tv (Chrome 63). OK op een wedstrijd vraagt de tv-app om Viaplay, NPO Start, Ziggo GO of Disney+ te openen. Geen uitslagen of standen.
+- Hersteld: de tv liep een minuut vast bij het openen. Datums en clubnamen worden nu één keer omgezet en onthouden (`ONTHOUD` in `tv/vangnet.js`), en het vorige programma staat meteen in beeld.
 - Het ophalen van gegevens komt uit `index.html` en de modules: na een wijziging daar `node scripts/bouw-tv.mjs` draaien. Test `scripts/test-tv.cjs` (in `test:ui`) faalt als dat vergeten is.
 
 ## 3.25.0 — 2 januari 2027

@@ -8,7 +8,10 @@ const begin = html.indexOf("        const CONFIG = {"), eind = html.indexOf("   
 if (begin < 0 || eind < begin) throw Error("index.html is veranderd: pas scripts/bouw-tv.mjs aan");
 const kern = html.slice(begin, eind);
 const modules = ["football-policy.js", "search-enhancements.js", "wk-darts.js", "darts-pl.js", "wk-handbal.js"].map(lees).join("\n;\n");
-const bron = `${lees("tv/vangnet.js")}\n;${modules}\n;(function(){\n${kern}
+// voor de trage tv: namen omzetten en clubs opzoeken maar één keer per naam (ONTHOUD staat in tv/vangnet.js)
+const vlug = [["const normalize = (value = '') =>", "const normalize = window.ONTHOUD((v) => normalize0(v === undefined ? '' : v)), normalize0 = (value = '') =>"], ["function teamInfo(name, competition = '') {", "function teamInfo(name, competition = '') { return (teamInfo.kast || (teamInfo.kast = window.ONTHOUD(teamInfo0)))(name, competition); }\n    function teamInfo0(name, competition = '') {"]]
+  .reduce((t, [x, y]) => { if (t.split(x).length !== 2) throw Error("search-enhancements.js is veranderd, pas scripts/bouw-tv.mjs aan: " + x); return t.replace(x, () => y); }, modules);
+const bron = `${lees("tv/vangnet.js")}\n;${vlug}\n;(function(){\n${kern}
   function renderEvents() { window.SPORT_TV.nieuw && window.SPORT_TV.nieuw(); return Promise.resolve(); }
   var bezig = {};
   window.SPORT_TV = { nieuw: null, clubs: CONFIG.CLUB_LOGOS, vlaggen: CONFIG.COUNTRY_FLAGS, landcode: getTeamFlagCode, zenders: function (c) { return normalizeChannelList(c).split(" / ").filter(Boolean); }, dag: getLocalDateKey,

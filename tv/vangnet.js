@@ -17,4 +17,11 @@
     window.AbortSignal.timeout = function (ms) { return { ms: ms }; };
     window.fetch = function (u, o) { var ms = o && o.signal && o.signal.ms; if (o && o.signal) { o = Object.assign({}, o); delete o.signal; } return !ms ? echt(u, o) : Promise.race([echt(u, o), new Promise(function (_, nee) { setTimeout(function () { nee(new Error("te traag")); }, ms); })]); };
   }
+  // Een datumopmaak maken kost deze tv tientallen milliseconden, en dat gebeurde duizenden keren: de tv liep een minuut vast. Eén keer maken en bewaren.
+  var DTF = Intl.DateTimeFormat, kast = {}, maak = function (l, o) { var k = JSON.stringify([l, o]); return kast[k] || (kast[k] = new DTF(l, o)); };
+  var Snel = function (l, o) { return maak(l, o); }; Snel.prototype = DTF.prototype; Snel.supportedLocalesOf = DTF.supportedLocalesOf; Intl.DateTimeFormat = Snel;
+  var vlug = function (naam, velden) { var oud = Date.prototype[naam]; Date.prototype[naam] = function (l, o) { var ja = false; for (var k in o || {}) { if (velden.indexOf(k) >= 0) ja = true; else if (["timeZone", "hour12", "hourCycle"].indexOf(k) < 0) return oud.call(this, l, o); } return ja && !isNaN(this) ? maak(l, o).format(this) : oud.call(this, l, o); }; };
+  vlug("toLocaleDateString", ["weekday", "year", "month", "day"]); vlug("toLocaleTimeString", ["hour", "minute", "second"]);
+  /** Zelfde vraag, zelfde antwoord: uitkomsten van zware functies onthouden (gebruikt door scripts/bouw-tv.mjs). */
+  window.ONTHOUD = function (f) { var m = new Map(); return function (a, b) { var k = a + "\u0001" + (b === undefined ? "" : b), r = m.get(k); if (r === undefined) { r = f(a, b); m.set(k, r); } return r; }; };
 })();
