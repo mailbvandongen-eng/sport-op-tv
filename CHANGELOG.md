@@ -1,3 +1,8 @@
+## Tv-versie — 2 januari 2027 (geen nieuw versienummer, de gewone app is niet veranderd)
+
+- `tv.html` + `tv/`: programma per dag voor de app "Bob vindt" op Bobs Samsung-tv (Chrome 63). OK op een wedstrijd vraagt de tv-app om Viaplay, NPO Start, Ziggo GO of Disney+ te openen. Geen uitslagen of standen.
+- Het ophalen van gegevens komt uit `index.html` en de modules: na een wijziging daar `node scripts/bouw-tv.mjs` draaien. Test `scripts/test-tv.cjs` (in `test:ui`) faalt als dat vergeten is.
+
 ## 3.25.0 — 2 januari 2027
 
 - Premier League Darts 2027 als toernooiblok (stap 3 van het toernooienplan), `darts-pl.js`:
