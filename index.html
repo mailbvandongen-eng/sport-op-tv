@@ -7,14 +7,14 @@
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
     <title>Sport op TV Vanavond</title>
-    <link rel="icon" href="favicon.svg?v=3.24.0" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3.24.0">
+    <link rel="icon" href="favicon.svg?v=3.25.0" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3.25.0">
     <meta name="apple-mobile-web-app-title" content="Sport op TV">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
-    <script src="football-policy.js?v=3.24.0"></script>
+    <script src="football-policy.js?v=3.25.0"></script>
     <style>
         * {
             margin: 0;
@@ -2837,16 +2837,17 @@
             background: var(--text-secondary);
         }
     </style>
-    <link rel="stylesheet" href="search-ui.css?v=3.24.0">
-    <link rel="stylesheet" href="guide-ui.css?v=3.24.0">
-    <script src="search-enhancements.js?v=3.24.0"></script>
-    <link rel="stylesheet" href="toernooien.css?v=3.24.0">
-    <script src="toernooien.js?v=3.24.0"></script>
-    <link rel="stylesheet" href="wk-darts.css?v=3.24.0">
-    <script src="wk-darts.js?v=3.24.0"></script>
-    <link rel="stylesheet" href="wk-handbal.css?v=3.24.0">
-    <script src="wk-handbal.js?v=3.24.0"></script>
-    <link rel="stylesheet" href="standings-menu.css?v=3.24.0">
+    <link rel="stylesheet" href="search-ui.css?v=3.25.0">
+    <link rel="stylesheet" href="guide-ui.css?v=3.25.0">
+    <script src="search-enhancements.js?v=3.25.0"></script>
+    <link rel="stylesheet" href="toernooien.css?v=3.25.0">
+    <script src="toernooien.js?v=3.25.0"></script>
+    <link rel="stylesheet" href="wk-darts.css?v=3.25.0">
+    <script src="wk-darts.js?v=3.25.0"></script>
+    <script src="darts-pl.js?v=3.25.0"></script>
+    <link rel="stylesheet" href="wk-handbal.css?v=3.25.0">
+    <script src="wk-handbal.js?v=3.25.0"></script>
+    <link rel="stylesheet" href="standings-menu.css?v=3.25.0">
 </head>
 <body>
     <a class="skip-link" href="#events-container">Naar wedstrijden</a>
@@ -4277,6 +4278,8 @@
                 dartsSession('21:00', 'Finale')
             ]},
         ];
+        // Premier League Darts 2027: avonden uit darts-pl.js (ESPN-schema); de PDC-feed vervangt een avond zodra de partijen er zijn.
+        if (globalThis.SPORT_OP_TV_DARTS_PL) dartsCalendar.push(...globalThis.SPORT_OP_TV_DARTS_PL.calendarEntries());
 
         const motoGPCalendar = [
             { date: '2026-02-27', time: '12:00', event: 'GP Thailand - Buriram (27 februari-1 maart)', location: 'Buriram', channel: 'Ziggo Sport' },
@@ -5485,6 +5488,8 @@
 
         function cleanDartsTournamentName(name = '') {
             return String(name || '')
+                .replace(/^20\d{2}\s+Premier League Night (\d+)$/i, 'Premier League Darts - Avond $1')
+                .replace(/^20\d{2}\s+Premier League Finals$/i, 'Premier League Darts - Finaleavond')
                 .replace(/^20\d{2}\s+/i, '')
                 .replace(/^ET\d+\s*-\s*/i, '')
                 .replace(/\s*-\s*Finale$/i, '')
@@ -5921,6 +5926,23 @@
             }
         }
 
+        // Premier League Darts: alle partijen van het seizoen (scripts/update-darts-pl.cjs, elk uur).
+        async function fetchDartsPremierLeague() {
+            try {
+                const response = await fetch('data/darts-premier-league.json', { cache: 'no-store', signal: AbortSignal.timeout(8000) });
+                if (!response.ok) throw new Error('Premier League niet beschikbaar');
+                const data = await response.json();
+                if (data.schema !== 1 || !Array.isArray(data.fixtures)) throw new Error('Ongeldig bestand');
+                cachedData.dartsPl = data.fixtures;
+                try { localStorage.setItem('dartsPlSnapshot', JSON.stringify(data.fixtures)); } catch (_) { /* Werkt ook zonder opslag. */ }
+            } catch (_) {
+                if (!Array.isArray(cachedData.dartsPl)) {
+                    try { cachedData.dartsPl = JSON.parse(localStorage.getItem('dartsPlSnapshot') || 'null') || []; } catch (__) { cachedData.dartsPl = []; }
+                }
+            }
+            return cachedData.dartsPl;
+        }
+
         // Kopie van de PDC-feed op de eigen site (scripts/update-darts-pdc.cjs, elk uur).
         async function fetchPdcMirror() {
             try {
@@ -5981,7 +6003,7 @@
 
         function loadDartsFeed(force = false) {
             if (dartsFeedLoad) return dartsFeedLoad;
-            dartsFeedLoad = Promise.all([fetchPdcFixtures({ force }), fetchDartsStages()])
+            dartsFeedLoad = Promise.all([fetchPdcFixtures({ force }), fetchDartsStages(), fetchDartsPremierLeague()])
                 .then(([fixtures]) => {
                     cachedData.darts = buildDartsEvents(fixtures);
                     return cachedData.darts;
@@ -6668,7 +6690,8 @@
                     availableDates: sortedDates,
                     data: {
                         dartsFixtures: currentSportFilter === 'darts' ? (cachedData.dartsFixtures || readDartsSnapshots() || []) : [],
-                        handbalWk: cachedData.handbalWk || []
+                        handbalWk: cachedData.handbalWk || [],
+                        dartsPl: cachedData.dartsPl || []
                     }
                 });
             }
@@ -7491,10 +7514,10 @@
         // op verzoek van de gebruiker; zo springt of knippert de agenda niet
         // tijdens lezen en lijkt de app niet spontaan te herstarten.
     </script>
-    <script src="standings-config.js?v=3.24.0" defer></script>
-    <script src="standings-menu.js?v=3.24.0" defer></script>
-    <script src="release-notes.js?v=3.24.0" defer></script>
-    <script src="app-update.js?v=3.24.0" defer></script>
+    <script src="standings-config.js?v=3.25.0" defer></script>
+    <script src="standings-menu.js?v=3.25.0" defer></script>
+    <script src="release-notes.js?v=3.25.0" defer></script>
+    <script src="app-update.js?v=3.25.0" defer></script>
 </body>
 </html>
 

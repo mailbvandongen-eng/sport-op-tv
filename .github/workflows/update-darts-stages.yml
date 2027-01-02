@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [master]
-    paths: [scripts/update-darts-stages.cjs, scripts/update-darts-pdc.cjs, .github/workflows/update-darts-stages.yml]
+    paths: [scripts/update-darts-stages.cjs, scripts/update-darts-pdc.cjs, scripts/update-darts-pl.cjs, .github/workflows/update-darts-stages.yml]
 permissions:
   contents: write
   pages: write
@@ -22,6 +22,7 @@ jobs:
           node-version: 22
       - run: node scripts/update-darts-stages.cjs
       - run: node scripts/update-darts-pdc.cjs
+      - run: node scripts/update-darts-pl.cjs
       - name: Save schedule
         env:
           GH_TOKEN: ${{ github.token }}
@@ -30,14 +31,14 @@ jobs:
           # darts-pdc.json staat op één regel: vergelijk zonder fetchedAt.
           strip() { sed 's/"fetchedAt":"[^"]*"//; s/"fetchedAt": "[^"]*"//' "$1"; }
           changed=0
-          for f in data/darts-stages.json data/darts-pdc.json; do
+          for f in data/darts-stages.json data/darts-pdc.json data/darts-premier-league.json; do
             git ls-files --error-unmatch "$f" >/dev/null 2>&1 || { changed=1; continue; }
             cmp -s <(git show "HEAD:$f" > /tmp/old.json; strip /tmp/old.json) <(strip "$f") || changed=1
           done
           if [ "$changed" = 1 ]; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add data/darts-stages.json data/darts-pdc.json
+            git add data/darts-stages.json data/darts-pdc.json data/darts-premier-league.json
             git commit -m 'Update darts stages and PDC copy'
             git pull --rebase origin master
             git push origin HEAD:master

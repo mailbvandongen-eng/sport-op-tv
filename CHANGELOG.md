@@ -1,3 +1,12 @@
+## 3.25.0 — 2 januari 2027
+
+- Premier League Darts 2027 als toernooiblok (stap 3 van het toernooienplan), `darts-pl.js`:
+  - 17 avonden met plaats en zaal (ESPN 9-12 en 24-9-2026, LiveDarts gelijk): 4 feb Glasgow t/m finaleavond 27 mei Londen (The O2); Rotterdam 15 april. Chips per plaats, tik = naar die avond. Viaplay (rechten t/m 2032).
+  - Overzicht "Stand en avonden" (dicht): stand uit de PDC-uitslagen (5/3/2 punten, dan legsaldo) en per avond de winnaar. Nederlanders oranje met vlag.
+  - `scripts/update-darts-pl.cjs` bewaart elke partij van "2027 Premier League Night N"/"Finals" in `data/darts-premier-league.json` (de PDC-feed toont alleen de nieuwste ~500 partijen); draait elk uur in de darts-workflow.
+  - Dagprogramma: de 17 avonden staan in de vaste agenda (20:00, gebruikelijke aanvang); PDC-namen worden "Premier League Darts - Avond N" zodat de feed een avond vervangt zodra de partijen er zijn (geen dubbele regels).
+- Test `scripts/test-darts-pl.cjs` (in `test:ui`).
+
 ## 3.24.0 — 2 januari 2027
 
 - Toernooien als één bouwsteen (`toernooien.js` + `toernooien.css`, akkoord Bob "Bouw maar" op het advies van 1-1):
